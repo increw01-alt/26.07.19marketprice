@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:24:33+09:00",
+  "updatedAt": "2026-11-29T03:56:02+09:00",
   "markets": [
     {
       "id": "kospi",
@@ -112,10 +112,10 @@
       "name": "비트코인",
       "group": "coin",
       "unit": "KRW",
-      "price": 80561000,
-      "change": -679000,
-      "changePct": -0.8357951699999999,
-      "volume": 70485336807.74545,
+      "price": 80840000,
+      "change": -400000,
+      "changePct": -0.49236829000000004,
+      "volume": 43236855737.33512,
       "spark": [
         110377000,
         111977000,
@@ -156,7 +156,7 @@
         82005000,
         82226000,
         81240000,
-        80561000
+        80840000
       ]
     },
     {
@@ -164,7 +164,7 @@
       "name": "김치프리미엄",
       "group": "macro",
       "unit": "%",
-      "price": 1.87,
+      "price": 1.97,
       "change": null,
       "changePct": null,
       "volume": null,
@@ -384,23 +384,23 @@
   ],
   "giftcard": {
     "shop": "현대",
-    "buy": 96500
+    "buy": 96450
   },
   "lotto": {
-    "round": 1251,
-    "date": "2026-11-21",
+    "round": 1252,
+    "date": "2026-11-28",
     "numbers": [
-      14,
-      18,
+      9,
       19,
-      29,
-      40,
-      45
+      23,
+      28,
+      33,
+      44
     ],
-    "bonus": 1,
-    "sales": 116992886000,
-    "firstWinners": 14,
-    "firstPrize": 2068843286
+    "bonus": 43,
+    "sales": 118670143000,
+    "firstWinners": 16,
+    "firstPrize": 1759099758
   },
   "rate": {
     "price": 3,
@@ -438,8 +438,8 @@
       "color": "#c8102e",
       "href": "/giftcard/shinsegae",
       "name": "신세계상품권 10만원권",
-      "value": 96200,
-      "changePct": -0.2074688796680498
+      "value": 96400,
+      "changePct": 0.2079002079002079
     },
     {
       "chip": "롯데",
@@ -447,15 +447,15 @@
       "href": "/giftcard/lotte",
       "name": "롯데상품권 10만원권",
       "value": 96400,
-      "changePct": -0.02074258452603194
+      "changePct": 0
     },
     {
       "chip": "현대",
       "color": "#00805a",
       "href": "/giftcard/hyundai",
       "name": "현대상품권 10만원권",
-      "value": 96500,
-      "changePct": 0
+      "value": 96450,
+      "changePct": -0.05181347150259067
     }
   ],
   "seoul": {
