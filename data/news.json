@@ -1,57 +1,93 @@
 {
-  "updatedAt": "2026-11-29T03:59:41+09:00",
+  "updatedAt": "2026-11-29T09:38:25+09:00",
   "topics": {
     "coin": [
       {
-        "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 59,316달러, 이더리움 1,647달러",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HeG5TbUZrem5wczA3TkdGSWZXbFJYdEZ2ZE5PTEtKRDdNMGpidDRTOWV4ODVSdk5aSlMzMWJnbEFJNDZQOWdBUGEtYUh3TlhSSjZfOGV4ckvSAV5BVV95cUxOZjg1c2dGeE5kcE5wcWF5U25sOWo2S212X1dvSURqY1pZb0dtR2FhX1hYMHV2YzI1U2RsYktZVWJJYnBLTXBJOE00YTNfYzJKNDJDV0J5UE02T19sblln?oc=5",
-        "source": "토큰포스트",
-        "date": "2026-11-28T15:03:55.000Z"
-      },
-      {
-        "title": "암호화폐 거래소 바이비트, 14억 달러 해킹 사건에 대한 전체 보고서 공개 거부",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHdPWGktZ3NuYTNEaEYtd0dTX1VkOU5NLVVhY2syTGR5amVkb2VnM2dMaHNCM1doVWJPbU1WdEs5b3F0SXh4MGpLNmpWZ3ZDZnlXQnF6RG9vcjRPQlgxY29Ub0RDZ1RVWU44aVhwSExMN25FU3g2eXY3UjAwUXhhOFRjQWEzWHR6MU5ITmdweXM1STdaVklKOGxSQUFIX3VTVmFtYkEzY0FUcjVld2JUVHZnT2xJN1JEMnow?oc=5",
-        "source": "CoinDesk",
-        "date": "2026-11-28T14:00:00.000Z"
-      },
-      {
-        "title": "[시세] 스텔라(XLM) 4% 밀려났다…0.1198달러 지킬까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOakotb1NOdkhhckUwSXpvcmNiaWVpd2JGR3lHTEZWanJ3SUVaLVp3NHhKOXVabWpJZEhjNEp1YmVISTV2SWpxN2hR?oc=5",
+        "title": "[시세] 모네로(XMR) 거래소 악재 뒤 반등…419달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51SU8tenN2WjdxU3Y1aVZLM3pFR0tVejUtUm9qQW1WbC1LcWlobFVLTm5NUzd5ZkJFYWhrcmV6RnVObkd5M1lUblF3?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:09:03.000Z"
+        "date": "2026-11-29T00:14:08.000Z"
       },
       {
-        "title": "[시세] 니어프로토콜(NEAR) 밀렸다…2.94달러 지킬까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QRkxHcEZlZWlzb3ZlUW92dFk0eXBMYzBBLVZ1cEtKek5TVmZrdmtfcDdlRmVsRV9XdlN0WUtiVmVDeW10V1dKOE93?oc=5",
+        "title": "[시세] 맨틀(MNT) 거래량 2배 뛰었다…0.3920달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tYUJVTmVUMlpjNnVXbVhIN25pVjVIOE9HUms2LTh5Y2RxQjlyemhJWm0yRjk1UmlMNElmUkl5d3owOGRjdm5ORE5B?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:07:44.000Z"
+        "date": "2026-11-29T00:12:46.000Z"
       },
       {
-        "title": "[시세] 페페(PEPE) 24시간 5.76% 하락…0.000003530달러 회복 시험대",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBON1kyZDRtNGNicDFSVXVKTGtWX0pTZVlYX0tNSFAtVXRGU0FyYVNUVzRwQ3k5dTJUcUZzRUlDUkFCVE9sM3VaZ2Zn?oc=5",
+        "title": "[시세] 밈코어(M) 하루 새 15% 급락…0.7014달러로 밀렸다",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpU1RWM3FzZGstS3lmQzBwRDZkVDBURlUtNnZkUU03Yy1QTV9yWW54R3M4RUgya0c3THdrTmloWGJnT1ZDQUFKaEln?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:06:21.000Z"
+        "date": "2026-11-29T00:11:24.000Z"
       },
       {
-        "title": "[시세] 퀀트(QNT) 하루 새 6% 털렸다…142.70달러 되찾을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Za1k5cjk0MFZNX1c2OVhfVkszUEVfNG5ILVNOYkFUMHBDenlERGJiMy1ta01qb2pUcGJwbzFWTlR4bmphQkhKUnp3?oc=5",
+        "title": "[시세] 이더리움(ETH) 1,633.46달러 지킬까…포지션 줄었다",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15XzZzLW43dHhkUEEzdVVFa2xtMW1iN2k5RGowSmxJNjVfaXNaYktMa2ZUd0k4THB2ZGpSVzRiU3J0QWFoMWRhVnNB?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:04:41.000Z"
+        "date": "2026-11-29T00:10:04.000Z"
       },
       {
-        "title": "[시세] 스카이(SKY) 10% 뛰었다…0.0530달러 시험대",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fdXpiUDA4bFNVSjlqSFcyR1Q2M1VwZE16XzFndE4tSFhlVE5ON2FzeVBURzBNYkFyckxVa3RMREZqWXBPTjR4Z1ZB?oc=5",
+        "title": "[시세] 비트코인(BTC) 5만 8,759달러 지킬까…ETF 이탈 8일째",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNHpTVGd0TU1LU2lyZVZTRHdaR2dPaUw1V2dUUFlNYkx6alFyS252WnhtVFJQX1pDbVVERlRoaDQ2LVRDQUNCa2x3?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:03:19.000Z"
+        "date": "2026-11-29T00:08:41.000Z"
       },
       {
-        "title": "[시세] 하이퍼리퀴드(HYPE) 4% 밀렸다…63.62달러 회복할까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jaTJaellRd2xWOVVmYUs0LTQ5eFFJZnN3Y1A2SHpsSVpzYjhjdE9BZFRYZ0lvcW9GYkhRZVQ1Sm1POUpCY2RtMnNn?oc=5",
+        "title": "[시세] 리플(XRP) 0.94% 내린 0.9391달러…0.9000달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hZnRxc1ZDSXh4SkpRNXo0NGF3dmpEQm84emVOUjJwUHZYMHpHRDl0cFlWR2s3T3ktSTdtRFpvamhWY2ZCY3ZxdzBn?oc=5",
         "source": "코인리더스",
-        "date": "2026-11-28T13:01:46.000Z"
+        "date": "2026-11-29T00:07:17.000Z"
+      },
+      {
+        "title": "[시세] 솔라나(SOL) 시장 약세에 눌렸다…70.17달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vUTBsWF9ERDI4Q014VW9objhaTFhaUjkyTXdFazVYWjRmcGdYY1V4T2VyUFZGMkplMXR6Z2lTUzVLMDlORVNRTlpB?oc=5",
+        "source": "코인리더스",
+        "date": "2026-11-29T00:05:34.000Z"
+      },
+      {
+        "title": "[시세] 도지코인(DOGE) 밀렸다…0.0562달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84dC01UUFWR0tsTm8xZG8tSkYxQ0tzd1dGVmdtQVNMS241WElvR3JuSzgwallaT1FBS3RFOEhvQm45S1NoUmdXczFB?oc=5",
+        "source": "코인리더스",
+        "date": "2026-11-29T00:04:08.000Z"
       }
     ],
     "stock": [
+      {
+        "title": "[증시전망] 반등 불씨 살린 코스피...5000선 회복 열쇠는",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LcmhYaldscGg2clBkWHNHcXgzSnVtQTVELUFOeUhwRjMzVG83NEc2aEtIQlpvaVE2cEJGemRKdmVLVUVmSnV2dk8zRVNDYXVnZGdtcGJYaDh3cUxYZVc3clZ6MUR4dEJTLWxKYmtqNVFhSzQ?oc=5",
+        "source": "디지털투데이",
+        "date": "2026-11-28T23:57:00.000Z"
+      },
+      {
+        "title": "코스피 '운명의 일주일'…젠슨 황 청문회·증시안정펀드에 5,000선 탈환 달렸다",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55LVlWcml0SHI0c2M3Q05ldnhwZ2lXM0NTbFYzWEl6RDIybGk5dTZHY2Y5RWpnMUdKTkgzcXpxdno1Sm42em01eElB?oc=5",
+        "source": "코인리더스",
+        "date": "2026-11-28T23:47:00.000Z"
+      },
+      {
+        "title": "‘증안펀드’로 버틴 코스피…11월 韓 수출·美 고용 ‘촉각’[주간증시전망]",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUxQSUVROFFqM3FRbHplY2UySDg3aF9CMENNVWVPYWZZTU9Zb0FDTHFBU1FXdHlUVW9uQ215OERUT3hTUjNBODBva0dLcVF1QlY5cS1SZm9jWkNCU3JRVHdLSkc2UjN3WG9KQmp3aHM3cmw1SWNUbmVpMy13Q2MwUA?oc=5",
+        "source": "이데일리",
+        "date": "2026-11-28T23:29:28.000Z"
+      },
+      {
+        "title": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망]",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zaHMwd1g2YURZZlZGNy16cENJS2U5RHA0ekNDVEd3TmdaeFJURmc1X2ZJcnpaY0J5NS1aZ2VCV2VVNWpoRmtXSEY2RGt0ZW01Mm9Nb2RYV1BnWU50YVBadtIBeEFVX3lxTFBvQXhqd1lVYTlTOE1odUR1U1k1YXZEMDl0RGgxZkNzbzBPM0JuLXMwc1JuWmV5N3RkR3ZlTHVfSWdlTDdHbTVGQ2NtNnNQblY1Ql9QUzloeFlEaVJiYlUtNjZxMllCRTVjdzNFdGdFcjVBdTJ3V0pIUQ?oc=5",
+        "source": "뉴시스",
+        "date": "2026-11-28T22:00:00.000Z"
+      },
+      {
+        "title": "[주간증시전망] 증안펀드, 코스피 하단 지지할까… 젠슨 황 청문회 주목",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BcTBtOGJ6ZmZ4ZFlJTDlWdWpyd3VCMWIxVC1Bbnk5SmJlRV9rZ3pwLXB3b2tlYnZVelVXS1JzOXFZN0VBNTlsX1Nnc2pPODdKc0RPaGtzZzJrS3drajFIMGhGSERWbzFiYXRZcHpuMmPSAXRBVV95cUxNckpmdm1XN2RScnM5bUsxQ1M2dGFYOXVsVjhkaWZsZF94SFFVZm55empuMG1FTG9DZWlmb0g1RlhQLUM0UlZLTDVXOHpUQ3RSRGkwc3pWTXNORUhZeE11eWxLX0dfcEkzay1JUmVKeUdOTDJBNQ?oc=5",
+        "source": "IT조선",
+        "date": "2026-11-28T21:10:00.000Z"
+      },
+      {
+        "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scV9ZMHg4RFNmLW4zRXVLel9EZXl5LXVMbWYzQVljcVdxbnBPQ3Y0T1l4MElTREhQTmFFUzNtZ3ZheFh5ZHlsRDZ4MkZ5eHJzUGc?oc=5",
+        "source": "매일경제 마켓",
+        "date": "2026-11-28T21:00:03.000Z"
+      },
       {
         "title": "뉴욕증시 주간 5~7% 상승…코스피 4,915 회복, 새 주 향방은",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53dGt0Y1J3b0xjbmluNW51RG04a050LVNid2owdVhyanR0cE9Zc1N2S1V2T1RiX0lIME1fSGJxNFBvcUVrdThYRUJfckVPSjBzVFN5ZlZXVjlESGRIM1hkcmhWQkVLRWhl?oc=5",
@@ -63,49 +99,19 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVHI1RTZkU0F4NVRxT25qRjRqa3BPMzdBRDJ3LWU5QXJob1p5Y1FTRG9ubThOblNHLUUwZmJ4V3p1RHVOMTZ4S2I2ZndteUpONVdfSGRTQWJseGdwMTBaYdIBeEFVX3lxTE9XbElSRDlZSGptRjJxeWhkWnFoUng1R0h1WTVxaE9uS0czc0NwVkpqdEJmbTI4NjNYbWx1anhUVkNYNU96Vm9rMTY3Nlc3OEdERVNUZkp6WGJsXy1yUUNBanFqYXl3OTlWR25jYmdhR2Nib2UtSXRtSg?oc=5",
         "source": "뉴시스",
         "date": "2026-11-28T15:00:00.000Z"
-      },
-      {
-        "title": "코스피 폭락에 투자자들 “증시 정상화 대책 마련해달라”",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41TFlNV3hVcm1Lc3dGbjdjVHFuVjJ5UTV1TmFsS3V6Wk55cUN1SjVHX1F0bUNIaVV2Qktnb0ZxVENkcE1wX2dDcVBNazV3YmxPY1HSAVNBVV95cUxQTDluc0ZwUFZ6eG5TVUZtcFNtLXBxQmh0UnRLbVlMZTlRT0FhN0otM0tTRnlWVXoxUlo1NHJPLVJyYnZHc3ByYTFqMXlSVEk3c3N5NA?oc=5",
-        "source": "서울경제",
-        "date": "2026-11-28T11:28:16.000Z"
-      },
-      {
-        "title": "코스피 5천선도 무너졌다…개인투자자들 증시 대책 촉구 : 금융",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16dUlsU1lIOEdQQUtYOVlSZU45d0IzTXA0VmFoLW9JNGV4XzdKbjVpa3BMTkc3RVE5ekl1VXdRNkd3aWZWRnJLX2UtUQ?oc=5",
-        "source": "재경일보",
-        "date": "2026-11-28T10:56:10.000Z"
-      },
-      {
-        "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
-        "source": "매일경제 마켓",
-        "date": "2026-11-28T08:39:46.000Z"
-      },
-      {
-        "title": "\"증안펀드 증액 하려나\"…코스피 3%대·코스닥 6%대 상승 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZX2xzeGFFTkJOSmlUaGEtYVJNcHplVlVGNm5ybERBUy1QZVdsV1ZKemtpeF9QcjQxTGRVeXExZW54bVdFWk1hVzQ4b2xFblRZSHVBUU1aSzR4M21hTFMyUVBfVGQ2RmVN0gFuQVVfeXFMT1o5dzVDYThfZXpHWmcwclNjUjJZSndJUTVRbFRydXUxYmo3T0x6TFY0ckdGWHRLMmJXS3c0S0dMazhmbW9oOUpDSjdBdE01d2RHQk5pNmR2cjMzUG4zY0VCNndEaUF4d2ZReXBqUmc?oc=5",
-        "source": "머니투데이",
-        "date": "2026-11-28T08:24:10.000Z"
-      },
-      {
-        "title": "주식 투자자 10명 중 7명 손실…그래도 코스피 상승 기대는 여전",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01a3l6Ql9oQUZWaVI4aWF0NGVwbHo5ZjNJelZ4emRSOHBQZmNXRE9OZVdVd1A0d2djcE53RWxLSlVlOTZsSTQxcXIwR1JmbFA5bzQyVk5DY3ZCbEx2dkd1YdIBeEFVX3lxTE1mejVSRHNISHZ2Um8zLTB5ODFqVWxmZXlWRzNId1VuRFc2YmpXSXJKVndHS2RZUFc5MVZVZGdzaS1sektaaHhXSm5vc0RJS2dXQnNXYTJMazZOMjJzVkl4NFRxMmZkMUI1LW9mVEt1N283OEtwZ0s0Mg?oc=5",
-        "source": "뉴시스",
-        "date": "2026-11-28T07:12:00.000Z"
-      },
-      {
-        "title": "[주간 증시 전망] 코스피 4,900선 회복·코스닥 9.81% 상승…극심한 변동성 속 반등으로 마감",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heXJvbklUelFvQlZfbHFpSW90alI3Y3RBZS0zdW1SVEl1a0NOWTNGaV91dWZ0N000LUJMcTV4b2pmUm5uSXBjSmZ4ZEVmelAwVHNmbnNRc2Q5T1pwOGJCN0M1V2oyOUNXdUc5Ynhn?oc=5",
-        "source": "업코리아",
-        "date": "2026-11-28T06:42:21.000Z"
       }
     ],
     "kosdaq": [
       {
+        "title": "[위클리 재테크 레터] 코스닥 8% 급등 뒤에도 안심 못 한다…증안펀드·빚투·대출금리 점검",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pd3B3VDhReVNuaUp0c2dMRlNULVVkVmhzckVrZkU4aW1RYi1wMDV4bmZXenM2YWcxbHh3NkplN21QcXdNMW9IcXJtdVFlMlc5VF8yWHpZb1RoUkU4cERUSA?oc=5",
+        "source": "https://www.theconnectmoney.com/",
+        "date": "2026-11-28T23:53:00.000Z"
+      },
+      {
         "title": "증시 급락 속 30% ‘껑충’…코스닥 2위 오른 레인보우로보틱스 [이주의 Bull기둥]",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUXNfR0luRmJOd0ZLaW1qS0dUam8zbDFLcTY1LTlEYWs1aEc4Ml9sSWduLXlZaWlRcENneTNsVzI1LXA1M2g1ME1DLWZtSVBfNEE?oc=5",
-        "source": "매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2UTJOUzVKRVU2NXFoT0dfdkwxc091bzhtaWJZZWF2dnZNNU42REowU01mYlNIX0h4UUIta0dsZjNVNFJCWEVhSGx1T2FpclhvQkE?oc=5",
+        "source": "매일경제 마켓",
         "date": "2026-11-28T09:51:42.000Z"
       },
       {
@@ -121,28 +127,22 @@
         "date": "2026-11-28T08:18:12.000Z"
       },
       {
-        "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5",
-        "source": "머니투데이",
-        "date": "2026-11-28T08:09:05.000Z"
-      },
-      {
         "title": "[주간 증시 전망] 코스피 4,900선 회복·코스닥 9.81% 상승…극심한 변동성 속 반등으로 마감",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heXJvbklUelFvQlZfbHFpSW90alI3Y3RBZS0zdW1SVEl1a0NOWTNGaV91dWZ0N000LUJMcTV4b2pmUm5uSXBjSmZ4ZEVmelAwVHNmbnNRc2Q5T1pwOGJCN0M1V2oyOUNXdUc5Ynhn?oc=5",
         "source": "업코리아",
         "date": "2026-11-28T06:42:21.000Z"
       },
       {
-        "title": "이나인페이, 해킹에 25억 탈취 피해…코스닥 상장 '빨간불'",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01NkFjTzh2OUY5bGRsV3RRVDR1Qkh3amhRZmNQQXZMb01TQzA5OEZQX0FCM2NSaUJ1eE13M0xtamppSTVESU5ncVFWcFVIOTA4Smx0cXdCN0tZYWFPMzU0Y0lHUzlTUEdz?oc=5",
-        "source": "www.ebn.co.kr",
-        "date": "2026-11-28T06:39:08.000Z"
-      },
-      {
         "title": "IR 늘리라지만…작은 코스닥 기업들의 속사정[여의도는 지금]",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZRGVQY01qLVN6UndDNGtSSTRfWDh4amU5c1hIZVU4Q0EyaUlCS3licEFBSWk4bEhMRGsySUVsb3NQWkFGaFkxSGtsVW9JMEdmMTJJZjNJM3YwZw?oc=5",
         "source": "파이낸셜뉴스",
         "date": "2026-11-28T04:00:00.000Z"
+      },
+      {
+        "title": "연말 IPO 시장 '한파'···8개사 수요예측·유캐스트 코스닥 입성",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrM0xQRkROV2d3Wm1Md0p3aFRjckVaTElkbXpwOUdNV3JieGl0ZHBuZGs2TDNqcjUyT0dJZDRPVEVXU1B0WlFxY3F4MDgyS0I2WEJENHRlckJLd3FMc0NRX2FudlZyeGxIYXc?oc=5",
+        "source": "뉴스웨이",
+        "date": "2026-11-28T02:09:15.000Z"
       },
       {
         "title": "[11월 넷째 주 세계경제동향 브리핑] 코스닥 9.8% 급등…한미 증시 동반 반등",
@@ -153,22 +153,16 @@
     ],
     "fx": [
       {
+        "title": "역대급 배당에도 떨어진 환율…美 고용·외국인 수급 주시[주간외환전망]",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3JaNzZxNnQwZ0RFWEo4MFJoMHRZek9fRGlIWkhucTFqWjEyWDZaWGM3UC1PSVo0RlNvS1M5S1BMalhBMW1HUmFBX21vREhpWDhKLVNKcHYwdTY0ZEw1UXVtdlZyNUdFRU5CV3Vma0gta3FHSHc5Q3lTYktqMU9KTg?oc=5",
+        "source": "이데일리",
+        "date": "2026-11-28T20:00:03.000Z"
+      },
+      {
         "title": "국민銀 \"내년 평균 환율 1,320원…상고하저에 1,200원대도\"",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aNlZTNDZIVnVPT1U1ZlpyOTE4OUlZam1HMGtublZrVnVxblM0SUNudXpwZlZBWlRFUkxXVi13N1Q0YThadG85cFB2UWlvSGhjTUwtdGxJZC1FNVRZeDczV0lpWmtfLWFSNGFHUk9rRklPZw?oc=5",
         "source": "KB Think",
         "date": "2026-11-28T02:56:47.000Z"
-      },
-      {
-        "title": "삼전·하닉 44조 배당 풀렸다…증시 재투자냐, 달러 역송금이냐",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00bV94b1VoNXpzeGVJMXpjbURIYzcwaTRVSk1ybGx0QkRLaW1ES25kTEpMcFhSc0pMRGxpWk9RaGdySmNxWGtoTS15TnBrallOZ2p4RVhkZ2F6OGZXMDlDenRGQm5wOUExSnN3Rw?oc=5",
-        "source": "뉴시안",
-        "date": "2026-11-28T00:23:47.000Z"
-      },
-      {
-        "title": "역대 최대 15.8조 외국인 배당에도 환율 하락…연말 23조 고비 넘을까 [세모금]",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84dE1nYUluZTJfV1pGNGo2N0J3YmZjMVQ2TXhacDYtemsyMDNxTVZrcGR6YWxTeWxya3FXVkxWb1VBNXFZRHFXS0c4SWx3ZUctbUFyWEF3?oc=5",
-        "source": "헤럴드경제",
-        "date": "2026-11-28T00:00:00.000Z"
       },
       {
         "title": "[다음주 환율전망] 美 긴축 경계감 지속…원·달러 환율 1340원 전후 공방 예상",
@@ -189,19 +183,31 @@
         "date": "2026-11-27T08:52:41.000Z"
       },
       {
-        "title": "삼전닉스 연말 배당금만 44조…내수 불씨 살릴까",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiV0hNLXRIWG1YbFNtRDBPOG1hMWU2bUFEeWVyaWtlT3hlWEotYzViNk9wbFpOSldYazg0S24zaE5pODVCazJhVzNwbEVaRXdvMmREbUhSVlk0dw?oc=5",
-        "source": "한국경제",
-        "date": "2026-11-27T08:36:46.000Z"
-      },
-      {
         "title": "'증시 랠리·월말 네고' 원·달러 환율, 4.8원 하락 마감...1337.9원",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HNkxWYjRkTWc4UWllRlBLOXFKNE9ha0UtMXVULWlOOGpuZUtrZFZoelY0Tnk4NlBFSTY3dk1rVHZaZzRQWlBoT25HeDVUZFdvMG1Ob0VoRi1wTHNoTFBwSjhiZ3o?oc=5",
         "source": "베타뉴스",
         "date": "2026-11-27T08:33:37.000Z"
+      },
+      {
+        "title": "외국인 1조원 넘게 '사자'…환율 일주일 만에 1340원 밑돌아",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0UySXdWSFNKbGpfblY4YjM1N3ZrSEJ6UjJtTjFockoxTVIwMXhGMlN0UkFQTE5XUEtHM29zeXV2YUNJdTlVYXd6SGoyMGlyeUdNVVNNdXFlMzhTV203dmVfRDF6bUxiMVViRlowTVhvM211U2dvR0VmcjZJa2JOeQ?oc=5",
+        "source": "이데일리",
+        "date": "2026-11-27T07:53:03.000Z"
+      },
+      {
+        "title": "원·달러 환율, 증시 급등에 4.8원 하락…1,337.9원 마감",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNWdZc2FhYXB0U3BUMHJBQ1BjNWRGUHdISW9RbzZwUFUyQTRZXzJISEJtS21GNVZoaWUzTFJvTUpvZUNVRG5FSi1lT1luQ1VZRzhtX0QzVzg3ME1OdDBPZ1pDd1Z6RzExVHVMc09GWTDSAXRBVV95cUxOUUdkeEFlWGlsb21xS0tCeGp3bE5QX2M0QlZGQkpVbkpYZVMtX2dJd1Z2WHhzOC1PLTRuZFVQWmJkbmZab21FMnB2V01sVllTS1BLdFktQTRmbTVmc0VhY0c4RXVvN0k3SlZkakFRcDNldG9IaQ?oc=5",
+        "source": "산경투데이",
+        "date": "2026-11-27T07:40:45.000Z"
       }
     ],
     "metal": [
+      {
+        "title": "11월 넷째 주 금시세 반등 성공…순금 한 돈 68만9000원 '70만원 선 재탈환 눈앞'",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTZzBoXzBlVWNFV21qcEtMei1EX3VFYzhqVmhyUFNqektLcjFsWl96Z084Zjc1N0pyR2RFRWhDRnFza0RzZWo5Vkc1RVY1N2taU2tBdDBDYXJ2QVFDMDgtNlgzZFN5amJKSjNOVW1LMUPSAXRBVV95cUxPNjk3S0tpdC1wTnJuSWdTS0RnTjllTVgtcldSLVdYYjVOQW82TTVibjBHemNHM1EzZExKcnltYl9vb1Fadk5NTVlvcUg5SFRvQlpoUHRiUDFNZXpWeXJlUExQcDB1eURBMzlJOHRPVUQzVXZ4Vg?oc=5",
+        "source": "더페어",
+        "date": "2026-11-28T20:30:00.000Z"
+      },
       {
         "title": "금(금값, 금시세) 순금 등 가격은?…유럽중앙은행 추가 긴축 변수는",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IRmVpdkh1cXl4aXpmcEs4SThMb2lfRHo5eEQ2YXBMRm1WbEYxVG5oVG83NzZYcFJnS1lXNzJOMm5GLUVSNjVnWTg1MmJEdnAzTzV0a25ENEhkTGUyLUtJcUJOZUtrUzNE?oc=5",
@@ -237,12 +243,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaVZlQ3ZGRWQ3dnJOYnp6U21rNmVPOEdKbXFsOTZaTW5mOVU4ZmhCRmVYQnR3MHZfdHd2VG1IWnBSUHp1NkxsVWlyZ0MyZEZiangwV0dLVTJRVzFzaVppYUx3S3Q?oc=5",
         "source": "bnt뉴스",
         "date": "2026-11-28T00:18:59.000Z"
-      },
-      {
-        "title": "오늘(11월 28일) 금 시세: 세계 금값 급등, SJC 금괴 가격 150만 VND 상승.",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWo4d2lhLWx6N1IzdThobkdRS3dpVlJmVEpKYmJYVER5cFJiVWJ0eUFkamNpRGVfM09TVW9XQWRldmlEY1NRYUdYNk1Jek9FajloX3VhcngtR2FNRV8zcGRpLWUxQ24xTmc5bURFLWNIU0wxeVdpOVdUMmY0UkVfWWk5WExIOTAwMlN4UklGZnBQYWU1NFR4MTRiVXgwUWFZaXc0?oc=5",
-        "source": "Vietnam.vn",
-        "date": "2026-11-28T00:11:29.000Z"
       },
       {
         "title": "금 가격은 오늘(2026년 11월 28일) 매수세가 적시에 나타나면서 강하게 반등했고, 이로 인해 국내 금 가격은 일주일 만에 최고치를 기록했습니다.",
@@ -327,6 +327,12 @@
         "date": "2026-11-26T09:03:54.000Z"
       },
       {
+        "title": "도쿄 환시 달러-엔 159엔대 등락…미 지표·BOJ 매파 발언에 혼조",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ZVlqS1V0M0d3S0w0MzlmWVBnR3BqVy15UzlsSkdUZlFTTHZyMFhFV0J5Ym5JRUM4aDQtdV9TRW5OeWN6d3FRTmRHbUYtTDh0WUVRZXhsVkNWRkl0WXhKazBtcExodUR0THZiVzJrUjdWRlE?oc=5",
+        "source": "데이터투자",
+        "date": "2026-11-26T07:45:08.000Z"
+      },
+      {
         "title": "[환율 전망] 불안한 시장, 한은 금통위에 대한 작은 기대",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eGNPWG5kUHV4Y3ltSlRRaEtpaGxzTlBRWWdwRXZGMEk4bEVfR24xX2tCYVk3VExwYlhMaWIxdTFMXzNOZWd1UktXeEQ5QUtNb1NZV004WWlIRkU1d1FGZQ?oc=5",
         "source": "KB Think",
@@ -343,12 +349,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LR0Z3LTFQZjFLSng1RmFyckdrY1pIVlZzMjZ5eFQzWm5CVGhMajFlcEpXY3JpX3J3VUJyYjRQVC1HcUI4cXZmZERJUklLeFl6WTlzd05NdjZ2NXJrM0pPWg?oc=5",
         "source": "KB Think",
         "date": "2026-11-12T08:00:00.000Z"
-      },
-      {
-        "title": "[환율 전망] 변동성 줄어든 시장, 여전히 환율 하락에 무게",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hT1BUdWxOQTlETTdlS3hMWVVNRlJncFozYkNMM29QVWdnSzV5RC1EWm9JTnRMaXZkMVdTeW50T0NLUG5JQng2OTk0NG1tbUxWNkJUTGozbkw4d2xlakpmTw?oc=5",
-        "source": "KB Think",
-        "date": "2026-10-22T07:00:00.000Z"
       }
     ],
     "giftcard": [
@@ -360,14 +360,26 @@
       },
       {
         "title": "모바일 상품권 시장 확산 속 ‘스타벅스e카드·스타벅스 금액권 상품권 매입’ 안전 거래 가이드 주목",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZY24tUmJMazlmZGhUNFRqeDZXRFNhUFNGRnFURkJINlJLRmtXSEYxdXBBdFU2T2F6cmdHYmI3c0hkSF9QeDZnZmhn?oc=5",
-        "source": "얼리어답터뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qS2dkeXR5bXlXczlmVmlaaU1HTzlmbHhRVVkxZGNVN281Yjk2TGR5MVBMT0JkUnJuMU9ZUzI2WEE5YVFDVFFHWjNaMU8?oc=5",
+        "source": "한국IT산업뉴스",
         "date": "2026-11-25T15:28:54.000Z"
       },
       {
+        "title": "\"매우 중대 위법\"...CJ프레시웨이, 요양병원 상품권 로비 의혹",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WTi1LaFhhZU9lX3lJV0lYQmx5X3BEaVFtaldMODhyMVh2Nnh6OEI1clVuRHE5TEZUQXlOUXc4M1lHUGV3b2JTeEFxWnIyRVNVMFlxU2JR?oc=5",
+        "source": "지디넷코리아",
+        "date": "2026-11-25T03:00:04.000Z"
+      },
+      {
+        "title": "스마트핀, 모바일 소비 확산 발맞춰 쿠팡이츠·쿠팡기프트카드 금액권 상품권 매입 프로세스 고도화",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Gc2t1dEdKVFd5YnlFOXpDQkNGRGFDelg3RDhPSHc2cVVCX2J2VVZWQmFBTHdMN2JEOVhEcEp2ajVTdWZOM2Jwblp1NnJvZl9Iamxv?oc=5",
+        "source": "유스연합",
+        "date": "2026-11-24T08:29:31.000Z"
+      },
+      {
         "title": "컬쳐랜드 상품권 및 디지털 상품권 매입 전문 플랫폼 ‘스마트핀’, 안전하고 투명한 컬쳐랜드 상품권 매입 서비스 강화",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpWnVjN0s2TThqVnNpODh5N2E1UFJDMkpwNGRsR1o4aFhydkxIT2I4UDUwOHN2SzJ0NjNlTUZxOVAyeWNaTk5kNEpB?oc=5",
-        "source": "얼리어답터뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VUTBzWk1GRHhyUzBSejJjQkh6TlZuMzZkLURSOEF4ZDdWMUxnQ0U5WGhGRXotUDZrUkxLeHhPWlN3bDI4SHhQSUZya28?oc=5",
+        "source": "한국IT산업뉴스",
         "date": "2026-11-23T15:30:48.000Z"
       },
       {
@@ -377,42 +389,36 @@
         "date": "2026-11-23T09:38:42.000Z"
       },
       {
-        "title": "스마트핀, 사용하지 않는 틴캐시 금액권 및 상품권 매입 서비스 안내",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXd1BPNkJUbWJpQ05JWk9KbXYzb2dlQzBQR2pKaXhxdUxPWGFRbDdKRlQwcVY5Z0lUNU9nd01HZmtqOFVMRmwtblRheUl0MkE?oc=5",
-        "source": "https://www.didimkorea.net/",
-        "date": "2026-11-17T15:31:45.000Z"
+        "title": "스마트핀, 미사용 쿠팡기프트카드 및 쿠팡이츠 금액권 등 모바일 상품권 매입 프로세스 고도화",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13NDV5WlQ2Qzc5T1g5V2MyNE5Wd0xnMGFtQXQ4VzZwUWMzcmE3R0dVdi1kVXB4NkpENER4MzBtZkgxYXN6bEFNbkJ4cDk2Tnc0UFJB?oc=5",
+        "source": "유스연합",
+        "date": "2026-11-22T15:24:20.000Z"
       },
       {
-        "title": "스마트핀, 모바일 식음료 및 배달 플랫폼 상품권 매입 서비스 고도화 추진",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOem0ySll5azhVYkhaM2Z6cElveXlxbVFvNVF3WUxmcGJxeVpyTUtySTBYT2RMMG14SzJHN0xrZGxpN1RXeGdiVkxkZVU4N0N1T0tR?oc=5",
-        "source": "유스연합",
-        "date": "2026-11-16T15:44:11.000Z"
-      },
-      {
-        "title": "스마트핀, 컬쳐랜드·문화상품권 비대면 매입 프로세스 고도화로 투명한 디지털 상품권 거래 문화 선도",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0NXNGeGtCcVNXNFhTMVBGU2ZzZjZlc2RVaHdKYkZycTdGQW1Ebjd1Q3Q5eHQwTU03YTZVNHBiTkgxWHBFaks3NFdzRGZLeGYxVmFV?oc=5",
-        "source": "유스연합",
-        "date": "2026-11-15T15:35:45.000Z"
-      },
-      {
-        "title": "배달의민족 기프트카드 현명하게 매입한다 — 모바일 상품권 플랫폼 ‘스마트핀’, 안전하고 빠른 현금화 서비스 주목",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xcmQ1Zjh6S0dPb1pQWk1xUjBhVWNvdU5WSkpNY21nVjRCM19RMVQzRDhraDRXZGhtMTZHb1ExaTRWTndHUGpLR052Umd1WDM2TTlz?oc=5",
-        "source": "유스연합",
-        "date": "2026-10-28T07:00:00.000Z"
+        "title": "모바일 기프트 카드 활용 트렌드 확산, 미사용 스타벅스e카드·금액권 매입 시장에 쏠리는 관심",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pQURRWDByVWk0d0pWY3NsWVBCSlhOUVlDSjM0eDJ4SUtsU0p2NUhxSTFId3ROS3BUTktTNktVS2RvcGs3ZE04cHZnSUFpZHM?oc=5",
+        "source": "didimkorea.net",
+        "date": "2026-11-22T09:02:44.000Z"
       }
     ],
     "realestate": [
+      {
+        "title": "창밖에 호수·숲 보이면 집값도 다르다…조망 아파트 신고가 행진",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNN1pDZFhIU251WWdYeGVFaXlWeTV3dzBZU0syblU2cTZVdWFVUkEweXNrQV8zT09FTUViY3hlaDN5cHZkRjFWel9QS1A5dFFGNkNheUFvZWFBUm41blN1YnFjVnpPd09YRXF3REdQR0Q4UTNBeVNicTllTF9WZ1pIMEtYRFRqaDFrY3FxVFZJbWdZMUIzM1RIa2NWdGZaQ2lSQWMxWENmWUJoTUxqZWtjTmlPc3BSaHZCVG1CVmp6aHU4MUM4Vk81cl96dzA4V0xldXpoT1Rfb0s3YkxKZjJqYUtfX1pJLWtGbjAyMTRzSlhWVVdEbVlLcFZZVTh1TE14TzZqdGhDQ09GYndlTFcwTUt3ZVgyMXNwRTh1Z1p6Y0ZwMkE?oc=5",
+        "source": "데일리안",
+        "date": "2026-11-28T23:21:00.000Z"
+      },
+      {
+        "title": "보유세만 연 7600만원인데 4개월 새 27억 뛴 '그사세' 아파트 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRXozaHJQZ2ZhUHdDOG5ydk5OR29KcjNhYi12WjVEdFJYZHZDcTdMSW0zb2xMbG5LdGRGZ0tIRXJhdVNNTWo4VmlpQXNQQVdidnZWY3hodkVWZHRGMFdNclh0WU4xZzg2NEHSAW9BVV95cUxPZHd6RElIcThCdUtQOF9fMzFKRHdKb1pmUHF1UDNuRFc1M1BBdzZWLWtTOG1teEF4VmxXZ0ZCVEJvamlKLXB2UmlyYmYxYU1Zd1ZJV1IyV3NnWDliNTFVVWdCMmszcjVJb1NSQkpGejQ?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-28T19:45:00.000Z"
+      },
       {
         "title": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WSTMxYjhxQmpnSHlnbFdFUjllN0tPRzVoS2p1ZTNaRFRkV05aWnRYaDVqeUlweXNhWTFfNEVjOGl4czdvVklSTV9aWGNUQkJTNzkzeGF2NHdJVXdIUWhMYkdBMGFwcnZKNlVMMExwYnJrQQ?oc=5",
         "source": "매일경제",
         "date": "2026-11-28T11:35:00.000Z"
-      },
-      {
-        "title": "서울 아파트 갭투자금 최대 48억·최소 7억5500만원…단지별 격차",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTG1iS3U5YmM3Y3NkcHhOTnBBT2lndjRyYmM3dkh0c2t2YlFwd21iUk1JMHBDempDNWMxUnNvX05UT2o2cmpseTRjWFNEaGoydVdrUFBYM0pvT3FsUk9wcU0xUWFfMFJmbDcyNUt3?oc=5",
-        "source": "https://www.newfilenews.com/",
-        "date": "2026-11-28T05:37:00.000Z"
       },
       {
         "title": "같은 84㎡인데 4억 가까이 차이⋯산·호수 품은 아파트 인기",
@@ -427,31 +433,43 @@
         "date": "2026-11-28T03:56:52.000Z"
       },
       {
-        "title": "[랭킹연구소] \"좁아도 강남·잠실\" 10평대 아파트 20억 시대…서울 소형아파트 몸값 순위, 헬리오시티>삼성힐스2단지>리센츠>삼익대청>개포대치2>올파포>삼성힐스1단지>개포 디퍼아 順",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56TEZqU2Ytc1dLUkZtX3B5c3MxcjRLbHpKdmU1SkJ3RW9LQjdWYUpEeVdyMEQ0ak9iMHBaNG50Zm9ZWTZVbUtFUkFVeFpudU1TZzZmZTFjSGs4ZGpDY2xubQ?oc=5",
-        "source": "뉴스스페이스",
-        "date": "2026-11-28T02:13:06.000Z"
+        "title": "실거래가와 추세 다른 서울 아파트 조사 가격... 표본조사의 한계",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rdk5Dcm5fT2t6UFZaWTZYMDR4NU56eFhod1puQmhvbF9COWVMaDJjc1hrMm01ZlJOOWw5OGpaeFhSelZHLW81QzlNTUFMX0k4RjFZeGhEUmNjRVBlSkV4bEdPdm9MOEdnZGpJVTJha9IBc0FVX3lxTE9mQ1Y1Mmp1OW53MEUyT3dTQThyUndKU1dZWDNOLW5aY2dIV2tGbWxRS1ViWjZOR2FUTG1CdWVqYS1oeW1OSVM1QTVnOXdfTnR1UkVfWkJKOGg0NXMtMGZ2TS1YVGR2UTk5UHFmc05lUkNyUUE?oc=5",
+        "source": "여성신문",
+        "date": "2026-11-27T00:54:27.000Z"
       },
       {
-        "title": "서울 아파트값 상승세 ‘급제동’…송파 0.50% 하락",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ESkV0cEF2azlOVHZYSF9UMHRpVzBOVmdXRV9HM1hKYWgweGsxY3FmLUEwNXJQN0RaZE5vLS1HS2JLMkNkTWl6NC1XeHhUU1c0bm5LRXlfbFFHbVEzdlJqTXpBQW1RMnfSAWtBVV95cUxNVS03ZGFaajNxb3FuSGVDcmxyWHNMckJRUFNzQWJWUW5fT0xJOUl2UHlIRktIbDBiZW1KcW5aVHB2d3hsczc5VnM3dl80MkZ2NGdrdXFmbEpjVzJnUWZJNUZ3Q2tySWY0WEFuNA?oc=5",
-        "source": "창원특례신문",
-        "date": "2026-11-27T23:42:59.000Z"
+        "title": "영등포구 문래미원 59.4㎡ 10억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTnZyMkpIanRCYzV6Q21iaXR4NlpKbDZxQmRCQTJNZGxqaXFrZUxQWUpYZ3dRc0lscnZQZ2oyZW1XZ3VnN2VOWHRkVzcwdFBxd1JPYVp0TVU?oc=5",
+        "source": "매일경제",
+        "date": "2026-11-27T00:10:40.000Z"
       },
       {
-        "title": "자연 조망 아파트 인기…조망 여부 따라 매매가 3억원 이상 차이",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByczNTdjlTclNiR2psYlNzaXlodFp0R09rbUtRMkJ4b2lPcW9xaDdjVWNGWmRabTZSQ3ZPNTVVYlV3TXk5TnVFdHlyM3FHbEcxYmowcVdfWHFySnJRN1JlbUpMcWJNTFctUDF6S0RFZlltaXFndURBMTdR?oc=5",
-        "source": "로이슈",
-        "date": "2026-11-27T06:47:52.000Z"
-      },
-      {
-        "title": "동탄 아파트 23% 급등…경기 남부 신고가 잇따라 : 부동산",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05Qld5d0paRFNZSU1pcjMtdlhKNHFySEFxSW56aU9CS1NBV1JsbXlhZjI3Y3daVmsza016REhtTWFVNHU4ek9zYnhoQQ?oc=5",
-        "source": "재경일보",
-        "date": "2026-11-27T06:10:02.000Z"
+        "title": "서초구 래미안원베일리 53억 5천만원·52억원 거래… 서울 아파트 실거래가 [MAI부동산]",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xVXNpRHVHZzQ0am5LNS1NY1pVakUyZURuZk4waEZubVdta0N4MWJ6SDBxTzVKSm56ZW1QWmpNZGJZQzc1ZTRjODFCWVRfUHRZTWZsQ3BNdWs?oc=5",
+        "source": "매일경제",
+        "date": "2026-11-27T00:10:18.000Z"
       }
     ],
     "lotto": [
+      {
+        "title": "로또 1252회 당첨번호, '9·19·23·28·33·44'...로또1등 16명 약 17.5억씩",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqY3FkcmNkaXBhVF8yNEtuSUNoTEpGV1hYQlZSZmdud3ZNeENJWFBwRTY3RElqN1F6Y3FIYlBBLTlsUWttaW9SSUdsbmJlc2FUUTc1V3hmX25oc0xZRFBOR1BIM3lqN1ZPNl9SUGJra2xkcDg?oc=5",
+        "source": "스페셜타임스",
+        "date": "2026-11-29T00:00:00.000Z"
+      },
+      {
+        "title": "로또 1252회 당첨번호 17억, '자동보다 非자동 더 터졌네'",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ja0p0WDltdVR3cV9SZnN0RjVydm0xQzBEMFhoLTBjN0NwX1Y0RXNRTF9oR2VOWEl6TDl1c3JSWlBLeHJOdERHWVJ4eEJFSUprb2ZPZVN2cm16UdIBVEFVX3lxTFBOZno0TGRweDNMY040UmNudVNFcG15OGJTTWluYzBETUdkakpiS0hkVkNIM24zcDFfOGdObnBZVmtROVg4SHVwQ3hyOFBoNU16UXdPdA?oc=5",
+        "source": "더팩트",
+        "date": "2026-11-28T22:00:01.000Z"
+      },
+      {
+        "title": "1252회 로또 당첨 번호 공개 '발칵'… 인터넷 수동 3게임·횡성 수동 2게임 싹쓸이, 동일인이라면 52억 대박?",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbVBNQWJrd24yRkFROWZFZmpldDA0UkVleEppUlFnSkxBMXZfQzQySDdJeDN1NXVzSHZPVjZTd0lDUDR2bjhkVEhiVDVCSG5HTlNBQ2RyaUZsQmRIdE5CVnk5WU9INXN4Nk1DOC1nRQ?oc=5",
+        "source": "내외일보",
+        "date": "2026-11-28T20:38:43.000Z"
+      },
       {
         "title": "1252회 로또 1등 16명…각 17억5909만원",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNTI3UVk1SXRYLUFkeWpEWlVWMms1NU1QeGd5VnFJemJyV25PWlBKbTRVV0d5YjRJb1d1QnZqaUd3ZkFwQjRJSVhRVEtEX0hJWkNhWUJLdzNoY3RXZ3lBNGVabTRGQQ?oc=5",
@@ -471,34 +489,16 @@
         "date": "2026-11-28T15:05:00.000Z"
       },
       {
-        "title": "로또 당첨번호 지역 1252회",
+        "title": "로또 당첨금 번호·지역 1252회",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ea2Z5dzhpbWJrM2M3YlZJZHRZTXcyZ3AwMl9vbHBPNkhsLWR1Vy1SSEVJb1c3U0hNYjFjYUV3MURYaUNQTmRSZ2xRWmxUaXdFUUk2OWJKT21hd0NnVDV0SXc0LUU?oc=5",
         "source": "bnt뉴스",
         "date": "2026-11-28T15:00:05.000Z"
       },
       {
-        "title": "로또 1252회 당첨번호, '9·19·23·28·33·44'...로또1등 판매점 로또명당",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZbnB2QUYtdkxKRjdrX05kLUlLZ0dpRzc4Q1pRUXA1a0o0T1MwVng3Q1JlaUt5Y1pkZmlkUnJGSktKTTdmdlVxd2I1QnpZUlpyMG1mZmxneTVkeExYb3RkWHp1cnQxU24tY3lzZXhRZXdaOHc?oc=5",
-        "source": "스페셜타임스",
-        "date": "2026-11-28T15:00:00.000Z"
-      },
-      {
-        "title": "[오늘 로또] 1,252회 추첨 서울 52억·강원 35억…‘잭팟’ 터졌나",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tRUNhUVlnSWY0UXNaWi1TeWY5bjFqYzJhSVU5bGQ5WmpuakRWa1NmSHJLc0s4aEhKdnN1eGQxMkFfd1JjTF9sWUxFWWszZ0UzMlBhaTAwVVgxTHFQUTVSN2o0T2FUeVk0TTBuT9IBcEFVX3lxTE5GZG1QRW51RE8wNVA5dEotbnlnUHZyMjFyM0RTR2xHMnlSSW5aRHkyWjNFOXdQOXVQbTdxS21PZzMyRHJCR2NRQlhPbHVEcm9SdlBMRGwwcDBEbTJRM1JMQXJXOUtZS1Q0ZHZTNmxUcFU?oc=5",
-        "source": "남도일보",
-        "date": "2026-11-28T12:19:52.000Z"
-      },
-      {
-        "title": "1252회 로또 1등 16명…각 17.6억원씩·경기-동행복권 각 3곳 최다 당첨",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZMTVCLUlJNXJma1ZWUk1UX00tU2tSZjFycFdoUGF0ejRReHdyMER0bDJ4cTR4VDdJMEZTdkRiTGxBSVp2ZUt0eTN4RmlnQ3A3Z1YyQWpwOVRqNTZDM3BB?oc=5",
-        "source": "조세일보",
-        "date": "2026-11-28T12:12:30.000Z"
-      },
-      {
-        "title": "1252회 로또 1등 각 17억씩…자동 7명·수동 8명·반자동 1명(종합)",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kd3VVRW9PYnlCTGlhU2IyMUZ3YVN0QXhNSkM5ejluUURFNWhUMkJZUW1iRDhseGctS25qX1ZqZUNDMjlmWXNDemNnWDc2aWNlcEd5aTRCWWpZb0RwZDhhUdIBeEFVX3lxTE9NUW9mX0oyUVIxbTlFM2c5bFdwdHRvWFVzVXpkZVhZamFxMnNzVEN3cFNBMlUxZzFkQlBwcVUtR2NiNDlDZmZOeUVSc2NGeHFfM3RTbGJ2YnhWVnB2aUJZM3JDN0trTThWa1JUY2VMSXBOQXJjQkRCSQ?oc=5",
-        "source": "뉴시스",
-        "date": "2026-11-28T12:11:23.000Z"
+        "title": "로또 1252회, 17억 잭팟…인터넷서 3게임·횡성 한 곳서 2게임 터졌다",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lYlc4bnpKdUMyQ25pVjBPV1dSVXlwSjBBRUM5NExDZ1hCOXRvUE80M08tcWZYaDg1QU9qcDZuRmp4ZUoyQnhBeERnZklVY2NHY2s5ZDF0Qlh4cEVTMC1fcml4Y3Z4WTR2TXc?oc=5",
+        "source": "OBC 뉴스",
+        "date": "2026-11-28T12:55:18.000Z"
       }
     ],
     "car": [
@@ -541,22 +541,10 @@
     ],
     "used-car": [
       {
-        "title": "연 226만대 중고차 시장···소비자가 가장 많이 찾은 플랫폼은?",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EdG04blozSGhDOUdISzVudHJsay1lM3BBZVd3MmJNakdjSW1nRER0UjNTMWRWSFlrOEhrcHZBZ0VGdENJTHFLeVphS200R09iWUY4Zk1uU3NqVlRWQmxvUnNNcFAyMzZqVUdaMw?oc=5",
-        "source": "스마트비즈",
-        "date": "2026-11-27T07:28:43.000Z"
-      },
-      {
         "title": "'중동 의존도 낮춘다'…케이카, 동유럽 중고차 시장 공략",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yT0xTSmI4TE5hWUZER0RnWS14RThHTXNtM2N4WmRQbndZS0haYldJa1lqUkg5V0JHcjQ5T0lzd295QzhTZHR3ZVRLU3JsNGJiZ0c1TTVUdE5lZw?oc=5",
         "source": "파이낸셜뉴스",
         "date": "2026-11-26T23:52:47.000Z"
-      },
-      {
-        "title": "중고차 시장서도 그랜저 인기…KB차차차 KB스타픽 판매 1위",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DRENjSjZ1eW1scWJZdjh1azBwUDJSUVZXdHNUc1owRDA5bVRncVExVnEtOXNQX190YjdqdEVLVXRlWXo5T1RPdm82MUFCRlhBdGZJbDg0X3ZaVkNLbWJMdjV1YmxoNlVOa0hja0NPY21uR0lIT19v?oc=5",
-        "source": "하이뉴스",
-        "date": "2026-11-26T01:40:21.000Z"
       },
       {
         "title": "엔카, 11월 중고차 시세 평균 0.89% 하락 속 국산 경차 반등",
@@ -565,28 +553,40 @@
         "date": "2026-11-24T14:44:37.000Z"
       },
       {
-        "title": "11월 중고차 시세 ‘볼보 XC90 4%대 하락’... 스포티지·경차는 ‘역주행’",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWHlseDhKeUduRVVIaGRZMVl1VHh4cUFGNGdQellUQjc2LUlnN2F3NUxRbFc1dFdtLTFEWG4yQXlmbUpKU1Zzd1ZyYzA3MXFKaTIxVjc5Yms1VHFxdHIyaHVJNmtkSWlLN0h2dldVeks?oc=5",
-        "source": "오토트리뷴",
-        "date": "2026-11-24T07:14:01.000Z"
-      },
-      {
-        "title": "KB캐피탈, ‘ALL NEW KB차차차’ 출시…중고차 안전거래 기능 강화",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TnFnU0lDMjB5OUJxQ25weG5WbV9mUDhYcXlKbFhqdTk3NVROal9PczB2UDJNd0hObnhoeV9BcG5TU2g1bmQzOUQ4LTUxQkxHd1FQd3Q2OXB4YS1FWTF3bHJKRGhtOXY0?oc=5",
-        "source": "공감신문",
-        "date": "2026-11-24T06:11:07.000Z"
-      },
-      {
-        "title": "KB캐피탈, ′KB차차차′ 전면 개편…중고차 계약·결제·명의이전 온라인으로",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8td3FPaXlWUGdmdEhyZ21MRnhUVjMtNndEV3ZiaG15cDl2eHQ0b05SaElIYWtSV1NVMEZ0UFVha1BwdWU1VVNlUEdBc2V5TTl6QWFoamMzUXBNRTZacVFScE9EMVpNTmhJT3oxSGVRUGFiTzEz0gFyQVVfeXFMTnNqeXJwbGFzTUlrMzZOM0o2XzNWSnN3UkE2cXR1cVlRckp0SU5aNXJoaHJCVENuYVRXbzlvQU51djN3Z3ZhZk93VkpYakRfZkVQNV9OOHQ1dWJrUUVHc2FEZlE2MDJPNXhJRDdLMUg5TENn?oc=5",
-        "source": "메가경제",
-        "date": "2026-11-24T05:50:50.000Z"
-      },
-      {
         "title": "KB캐피탈, KB차차차 전면 개편…전자계약·에스크로로 중고차 거래 안전성 강화",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40S0J3TzI1Ql9FQ0dLUHNTSFpIaWpIeW1od2JqN1o4X3NFWUxmUFlKNzRhS1Z1Z2RveENrOTByXzhZR3JXRmc2UFlkUzMzR3hxcDhjdW9qZFZJVkFHc0FtemtOMUFpZ0JO?oc=5",
         "source": "팍스경제TV",
         "date": "2026-11-24T05:21:27.000Z"
+      },
+      {
+        "title": "11월 엔카 중고차 시세 평균 0.89% 하락",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yTUdHeTB3empFZWt5anVIRFRKOXU3a214dXE0bllqLXRBRHhybDMtWkJVOEdHUVBjNElZVmx0NFlSNHJ6RVhiY2ViTFFzTGhQZXJOTll0N1I0dElkUi1pS25Xd2V1MnNBR08xZdIBZkFVX3lxTFBmV3ktMTFnYk9kTUYtLXAwWVY4MHZKNWNESmgzYVhINTlpaUFLUXhrOHd2M1p1Qm1NaDQ1SnhmX2dNcEJLR2loN253dmItTS1KVmR5WGdiMlkzemFINGpJN2t0bTVIZw?oc=5",
+        "source": "동아일보",
+        "date": "2026-11-24T01:43:03.000Z"
+      },
+      {
+        "title": "엔카, 2026년 11월 중고차 시세 공개… ‘수입차 중심 약세’·‘스포티지·경차 역주행’",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51MVJ3ODJMRHpKT01oRTJwT0ZMcHlJV1NOWFFpeGtYZ0tjaFFSOVBKcVhCcGFLSFRKSWVISEJZZFZOUnhOTkxhTUpGTHNoLVVaYXNwRFQ3d1FmR1ZhX3ZwREVEdnZMRWM3?oc=5",
+        "source": "고카넷",
+        "date": "2026-11-24T00:54:23.000Z"
+      },
+      {
+        "title": "“KB차차차 LPG 중고차 판매량 1위 ‘현대 쏘나타’”",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnMxYmE5cVZZTG04eVcwSXo3UjU4TGpLUk5BQ0FGR0RxNzdYb3AtZVE1QjJvWGI4VWlOVDEtY0piSS1CUlotbUpIUmIyYTYzU2pSVWExd1VWQmRvb0MzUjZocnZibmYweF9LVGVlbDBZcmRTSFAtdlBUYlpIaGppVFlqNHE?oc=5",
+        "source": "글로벌이코노믹",
+        "date": "2026-11-16T08:00:00.000Z"
+      },
+      {
+        "title": "헤이딜러, 11월 중고차 시세 발표..올 뉴 투싼 최대 하락폭",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lcS03azNzcmM0V3RpaFE4X0Y0LS1KcTkwcHVXTDVzeEFzWGxKdUE3WkU3TmF4Sk0taTFfS0JfRG14VG5GTUpqQmFQUDVTcWcwLTFJcGtPTXFrSklIVHM2Wk01YU8tUQ?oc=5",
+        "source": "카가이",
+        "date": "2026-11-13T08:00:00.000Z"
+      },
+      {
+        "title": "헤이딜러 “11월 중고차 시장서 오너가 꼽은 ‘조용한 차’ 1위는 넥쏘”",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4dHFFb0xOWkJnYkNWd3VJZEJMTzhBWUZkTm5WQW11YzdYSjM1ODM1OHcxWVF6MmpMRlpmYWxzUmpYc0d0MGsxM3BvcGtDdV9CVEY5dVN4RlBKbEw4RHlhcmgxR0VfTUFf?oc=5",
+        "source": "테크월드",
+        "date": "2026-11-12T08:00:00.000Z"
       }
     ]
   }
