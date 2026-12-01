@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:31:57+09:00",
+  "updatedAt": "2026-12-01T20:47:42+09:00",
   "note": "각 상품권 업체 공식 시세 페이지에서 직접 수집한 값입니다. 실제 거래 조건은 업체 사이트에서 확인하세요.",
   "shops": [
     {
@@ -106,8 +106,8 @@
       "method": null,
       "buy": 480500,
       "buyRate": 3.9,
-      "sell": 481500,
-      "sellRate": 3.7
+      "sell": 481000,
+      "sellRate": 3.8
     },
     {
       "shopId": "choigo",
@@ -118,8 +118,8 @@
       "method": null,
       "buy": 96100,
       "buyRate": 3.9,
-      "sell": 96300,
-      "sellRate": 3.7
+      "sell": 96200,
+      "sellRate": 3.8
     },
     {
       "shopId": "choigo",
@@ -130,8 +130,8 @@
       "method": null,
       "buy": 48050,
       "buyRate": 3.9,
-      "sell": 48150,
-      "sellRate": 3.7
+      "sell": 48100,
+      "sellRate": 3.8
     },
     {
       "shopId": "choigo",
@@ -200,10 +200,10 @@
       "label": "롯데상품권",
       "face": 100000,
       "method": null,
-      "buy": 96400,
-      "buyRate": 3.6,
-      "sell": 96500,
-      "sellRate": 3.5
+      "buy": 96350,
+      "buyRate": 3.65,
+      "sell": 96450,
+      "sellRate": 3.55
     },
     {
       "shopId": "meee",
@@ -214,8 +214,8 @@
       "method": null,
       "buy": 96100,
       "buyRate": 3.9,
-      "sell": 96200,
-      "sellRate": 3.8
+      "sell": 96180,
+      "sellRate": 3.82
     },
     {
       "shopId": "meee",
@@ -224,10 +224,10 @@
       "label": "현대상품권",
       "face": 100000,
       "method": null,
-      "buy": 96500,
-      "buyRate": 3.5,
-      "sell": 96550,
-      "sellRate": 3.45
+      "buy": 96400,
+      "buyRate": 3.6,
+      "sell": 96500,
+      "sellRate": 3.5
     },
     {
       "shopId": "meee",
@@ -248,8 +248,8 @@
       "label": "국민관광",
       "face": 100000,
       "method": null,
-      "buy": 96420,
-      "buyRate": 3.58,
+      "buy": 96450,
+      "buyRate": 3.55,
       "sell": 96600,
       "sellRate": 3.4
     },
@@ -272,8 +272,8 @@
       "label": "롯데 상품권 (10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96400,
-      "buyRate": 3.6,
+      "buy": 96430,
+      "buyRate": 3.57,
       "sell": 96500,
       "sellRate": 3.5
     },
@@ -298,8 +298,8 @@
       "method": null,
       "buy": 96450,
       "buyRate": 3.55,
-      "sell": 96600,
-      "sellRate": 3.4
+      "sell": 96550,
+      "sellRate": 3.45
     },
     {
       "shopId": "worldticket",
@@ -308,8 +308,8 @@
       "label": "국민관광 상품권(10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96300,
-      "buyRate": 3.7,
+      "buy": 96350,
+      "buyRate": 3.65,
       "sell": 96500,
       "sellRate": 3.5
     },
@@ -346,8 +346,8 @@
       "method": null,
       "buy": 94500,
       "buyRate": 5.5,
-      "sell": 96500,
-      "sellRate": 3.5
+      "sell": 95700,
+      "sellRate": 4.3
     },
     {
       "shopId": "xegift",
@@ -356,8 +356,8 @@
       "label": "롯데상품권(50만원)",
       "face": 500000,
       "method": null,
-      "buy": 482100,
-      "buyRate": 3.58,
+      "buy": 482000,
+      "buyRate": 3.6,
       "sell": 482500,
       "sellRate": 3.5
     },
@@ -368,8 +368,8 @@
       "label": "롯데상품권(10만원)",
       "face": 100000,
       "method": null,
-      "buy": 96420,
-      "buyRate": 3.58,
+      "buy": 96400,
+      "buyRate": 3.6,
       "sell": 96500,
       "sellRate": 3.5
     },
@@ -380,8 +380,8 @@
       "label": "롯데상품권(5만원)",
       "face": 50000,
       "method": null,
-      "buy": 48210,
-      "buyRate": 3.58,
+      "buy": 48200,
+      "buyRate": 3.6,
       "sell": 48250,
       "sellRate": 3.5
     },
@@ -392,8 +392,8 @@
       "label": "신세계상품권(50만원)",
       "face": 500000,
       "method": null,
-      "buy": 481000,
-      "buyRate": 3.8,
+      "buy": 480750,
+      "buyRate": 3.85,
       "sell": 481500,
       "sellRate": 3.7
     },
@@ -404,8 +404,8 @@
       "label": "신세계상품권(10만원)",
       "face": 100000,
       "method": null,
-      "buy": 96200,
-      "buyRate": 3.8,
+      "buy": 96150,
+      "buyRate": 3.85,
       "sell": 96300,
       "sellRate": 3.7
     },
@@ -416,8 +416,8 @@
       "label": "신세계상품권(5만원)",
       "face": 50000,
       "method": null,
-      "buy": 48100,
-      "buyRate": 3.8,
+      "buy": 48075,
+      "buyRate": 3.85,
       "sell": 48150,
       "sellRate": 3.7
     },
@@ -428,8 +428,8 @@
       "label": "현대상품권(50/10만원)",
       "face": 100000,
       "method": null,
-      "buy": 96450,
-      "buyRate": 3.55,
+      "buy": 96500,
+      "buyRate": 3.5,
       "sell": 96600,
       "sellRate": 3.6
     },
@@ -478,8 +478,8 @@
       "method": null,
       "buy": 96400,
       "buyRate": 3.6,
-      "sell": 96500,
-      "sellRate": 3.5
+      "sell": 96450,
+      "sellRate": 3.55
     },
     {
       "shopId": "centralgift",
@@ -488,10 +488,10 @@
       "label": "신세계 상품권 10만원 권",
       "face": 100000,
       "method": null,
-      "buy": 96200,
-      "buyRate": 3.8,
-      "sell": 96250,
-      "sellRate": 3.75
+      "buy": 96100,
+      "buyRate": 3.9,
+      "sell": 96200,
+      "sellRate": 3.8
     },
     {
       "shopId": "centralgift",
@@ -502,8 +502,8 @@
       "method": null,
       "buy": 96500,
       "buyRate": 3.5,
-      "sell": 96550,
-      "sellRate": 3.45
+      "sell": 96700,
+      "sellRate": 3.3
     },
     {
       "shopId": "centralgift",
