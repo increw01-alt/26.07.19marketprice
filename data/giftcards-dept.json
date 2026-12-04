@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:35:43+09:00",
+  "updatedAt": "2026-12-05T02:56:49+09:00",
   "note": "각 상품권 업체 공식 시세 페이지에서 직접 수집한 값입니다. 실제 거래 조건은 업체 사이트에서 확인하세요.",
   "shops": [
     {
@@ -272,10 +272,10 @@
       "label": "롯데 상품권 (10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96250,
-      "buyRate": 3.75,
-      "sell": 96300,
-      "sellRate": 3.7
+      "buy": 96300,
+      "buyRate": 3.7,
+      "sell": 96350,
+      "sellRate": 3.65
     },
     {
       "shopId": "worldticket",
@@ -356,8 +356,8 @@
       "label": "롯데상품권(50만원)",
       "face": 500000,
       "method": null,
-      "buy": 481250,
-      "buyRate": 3.75,
+      "buy": 481500,
+      "buyRate": 3.7,
       "sell": 482000,
       "sellRate": 3.6
     },
@@ -368,8 +368,8 @@
       "label": "롯데상품권(10만원)",
       "face": 100000,
       "method": null,
-      "buy": 96250,
-      "buyRate": 3.75,
+      "buy": 96300,
+      "buyRate": 3.7,
       "sell": 96400,
       "sellRate": 3.6
     },
@@ -380,8 +380,8 @@
       "label": "롯데상품권(5만원)",
       "face": 50000,
       "method": null,
-      "buy": 48125,
-      "buyRate": 3.75,
+      "buy": 48150,
+      "buyRate": 3.7,
       "sell": 48200,
       "sellRate": 3.6
     },
