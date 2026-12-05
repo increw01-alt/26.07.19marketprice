@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:01:11+09:00",
+  "updatedAt": "2026-12-06T02:57:05+09:00",
   "gamePrice": 1000,
   "rounds": [
     {
@@ -22537,6 +22537,24 @@
       "firstPrize": 1759099758,
       "firstWinners": 16,
       "firstTotal": 28145596128
+    },
+    {
+      "round": 1253,
+      "date": "2026-12-05",
+      "sales": 115131506000,
+      "games": 115131506,
+      "numbers": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18,
+      "firstPrize": 1681434985,
+      "firstWinners": 16,
+      "firstTotal": 26902959760
     }
   ]
 }

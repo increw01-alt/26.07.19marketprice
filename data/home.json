@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:01:21+09:00",
+  "updatedAt": "2026-12-06T02:57:14+09:00",
   "markets": [
     {
       "id": "kospi",
@@ -112,10 +112,10 @@
       "name": "비트코인",
       "group": "coin",
       "unit": "KRW",
-      "price": 62178000,
-      "change": -708000,
-      "changePct": -1.12584677,
-      "volume": 759127187538.8904,
+      "price": 61195000,
+      "change": -1691000,
+      "changePct": -2.68899278,
+      "volume": 998747743764.5424,
       "spark": [
         107809000,
         108982000,
@@ -156,7 +156,7 @@
         79565000,
         71921000,
         62886000,
-        62123000
+        61162000
       ]
     },
     {
@@ -164,7 +164,7 @@
       "name": "김치프리미엄",
       "group": "macro",
       "unit": "%",
-      "price": 4.3,
+      "price": 4.03,
       "change": null,
       "changePct": null,
       "volume": null,
@@ -387,20 +387,20 @@
     "buy": 96400
   },
   "lotto": {
-    "round": 1252,
-    "date": "2026-11-28",
+    "round": 1253,
+    "date": "2026-12-05",
     "numbers": [
-      9,
-      19,
-      23,
-      28,
-      33,
-      44
+      6,
+      12,
+      16,
+      20,
+      32,
+      41
     ],
-    "bonus": 43,
-    "sales": 118670143000,
+    "bonus": 18,
+    "sales": 115131506000,
     "firstWinners": 16,
-    "firstPrize": 1759099758
+    "firstPrize": 1681434985
   },
   "rate": {
     "price": 3.25,
@@ -438,8 +438,8 @@
       "color": "#c8102e",
       "href": "/giftcard/shinsegae",
       "name": "신세계상품권 10만원권",
-      "value": 96100,
-      "changePct": 0.052056220718375845
+      "value": 96120,
+      "changePct": 0.02081165452653486
     },
     {
       "chip": "롯데",
@@ -455,7 +455,7 @@
       "href": "/giftcard/hyundai",
       "name": "현대상품권 10만원권",
       "value": 96400,
-      "changePct": -0.10362694300518134
+      "changePct": 0
     }
   ],
   "seoul": {
