@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-06T02:57:46+09:00",
+  "updatedAt": "2026-12-06T09:02:02+09:00",
   "deals": [
+    {
+      "title": "iOS 일시무료 Sortitaire",
+      "mall": null,
+      "price": null,
+      "cat": "기타",
+      "link": "https://damoang.net/economy/83926",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-05T23:57:58.000Z"
+    },
+    {
+      "title": "플5 그타6 농협카드 84,190원/와우무배",
+      "mall": "쿠팡",
+      "price": 84190,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109651",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-05T21:46:21.000Z"
+    },
+    {
+      "title": "촉앤감 프리미엄 와이드30m90롤(토스 40960/무배) 적립체감가 38462원",
+      "mall": "깨끗한나라몰",
+      "price": 38462,
+      "cat": "쿠폰·상품권",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754338",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-05T20:26:13.000Z"
+    },
+    {
+      "title": "대상웰라이프 뉴케어 당플랜 클래식 인절미맛(200mlx16팩)",
+      "mall": "CJ온",
+      "price": 24800,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754337",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-05T19:19:41.000Z"
+    },
     {
       "title": "바이오하자드 레퀴엠 / 43% 할인",
       "mall": "스팀",
@@ -176,28 +220,6 @@
       "source": "뽐뿌",
       "sourceId": "ppomppu",
       "date": "2026-12-05T14:01:15.000Z"
-    },
-    {
-      "title": "좋은느낌 순면 프레쉬 라이너 40매 3팩",
-      "mall": "지마켓",
-      "price": 10880,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754323",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-05T13:51:43.000Z"
-    },
-    {
-      "title": "순살 닭다리살 간장 닭갈비 1kg",
-      "mall": "네이버",
-      "price": 7900,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754322",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-05T13:30:21.000Z"
     },
     {
       "title": "PS5/스1/스2 드래곤퀘스트 몬스터즈 4 한정판 224,800원",
@@ -541,17 +563,6 @@
       "date": "2026-12-04T04:59:21.000Z"
     },
     {
-      "title": "롯데온 제휴기념 땡겨요 3천원 할인쿠폰 (~12/31)",
-      "mall": "롯데ON",
-      "price": null,
-      "cat": "쿠폰·상품권",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109622",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-04T04:08:35.000Z"
-    },
-    {
       "title": "국산 고용량 과부하 배선 누전 차단 멀티탭 개별 스위치 4구, 국산 고용량 멀티탭 누전차단 고전력 2구",
       "mall": "네이버",
       "price": null,
@@ -682,17 +693,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-02T20:40:29.000Z"
-    },
-    {
-      "title": "2026-12-03 네이버페이 78원 + 랜덤 포인트",
-      "mall": null,
-      "price": 78,
-      "cat": "쿠폰·상품권",
-      "link": "https://damoang.net/economy/83796",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-02T16:31:53.000Z"
     }
   ]
 }
