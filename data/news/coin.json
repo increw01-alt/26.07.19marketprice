@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-07T02:07:01+09:00",
+  "updatedAt": "2026-12-07T08:21:51+09:00",
   "topic": "coin",
   "items": [
+    {
+      "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 46,642달러, 이더리움 1,449달러",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SY0FnM1dBT2Y2NFg2TjBfZ2tRQXBrNUJYWDBmNXBlVDFxNGJNYTZlMUNPNVl5UE9RbTFqcnJiTWpMN3pzNTlaYVBTUGJGUGhNTGc1N2l6RGxCY0VsM3fSAV5BVV95cUxNUmNBZzNXQU9mNjRYNk4wX2drUUFwazVCWFgwZjVwZVQxcTRiTWE2ZTFDTzVZeVBPUW0xanJyYk1qTDd6czU5WmFQU1BiRlBoTUxnNTdpekRsQmNFbDN3?oc=5",
+      "source": "토큰포스트",
+      "date": "2026-12-06T20:02:20.000Z"
+    },
+    {
+      "title": "[자정 시세브리핑] 암호화폐 시장 상승세… 비트코인 45,850달러, 이더리움 1,423달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRlZmVHJpVXpZTHZLdGltcUZEMHpmLXYwR0tzX1ZVc0pZck12M3lpSnNnUXJLMmx0VzdfY3BjRC1pcEM1RkpDcjRZMDdyMEowZGVvajBpaErSAV5BVV95cUxQZUZ5UFY2Y0k0cTB0WE11b2JlUGdCVWVoT2dpVHhncHlWRW5CQnk3X2lDMDBuTjBnN2x5ZmZ6NVY1WjlodzJIUXdzU0VQZDl2UzZLRWp6MnlRN2pJWDZ3?oc=5",
+      "source": "토큰포스트",
+      "date": "2026-12-06T15:04:07.000Z"
+    },
     {
       "title": "[시세] 비트코인 7일새 27.5% 날아갔다…FTX 때보다 깊다",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fREFJZmFSeDFqSXNNT2ZZemdWeTlhcE9KLUM1YmI1VUVFTUJSMEVwVFJ1d3cwSzNTVVZsMzBtSUQ2cmpWMkxUem13?oc=5",
       "source": "코인리더스",
       "date": "2026-12-06T14:17:12.000Z"
+    },
+    {
+      "title": "[시세] 스텔라루멘(XLM) 16.75% 뛰었다…0.1109달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sYjVuSHRNeDFweXFrN1VfLU5HbVBuUy1oS0lQYk9pbWhBM0NLZlJzYkpJRDlDd1FTVGx6UjhsOVFtTUhGb0EzMzN3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-06T13:09:49.000Z"
     },
     {
       "title": "[시세] 에이브(AAVE) 17% 치솟았다…84.84달러 시험대",
@@ -583,24 +601,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VUXRLRHllUW5PM0tyTS1pRDhVX3pidkxqYTl1X0xLYVllY3BvbGZRTG9oODBSVlRuTGNKUWZfa0Q0b3ZuZUtMbWt3?oc=5",
       "source": "코인리더스",
       "date": "2026-11-30T00:07:11.000Z"
-    },
-    {
-      "title": "[시세] 비트코인(BTC) 거래량 줄었다…6만 112달러 넘을까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRd2poSlJBVENPeHl0V011dVFmLVprUXZ6TUtzX2FYUEdaRkVfWVlGY2hhX0ZTMURSeWZHNEVTei1wWlJRUHI0d2l3?oc=5",
-      "source": "코인리더스",
-      "date": "2026-11-30T00:04:32.000Z"
-    },
-    {
-      "title": "[시세] 솔라나(SOL) BTC보다 더 올랐다…72.12달러 넘을까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQXJEYjBnZ1E4WXZiOGhVSnpwdWtfUWkxeGhQVFotckFISFNSVFN5R0F6d1RCR2JqQkYzNk93Y09qQnJuem5pVlhB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-11-30T00:03:08.000Z"
-    },
-    {
-      "title": "공포지수 11까지 추락…비트코인 6만달러 붕괴 위기인가",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vTVI3T2RlanVpNVZOUGlXMktSZ3lNZ3F1YkZBcHhLR0hvYmljNkg4NU1ES2JseEJUNV9wbDZZeW1tLTZQQ0s0bHlqWDhqN2M2dmJkdjN0Q1ZMb0pNVzJfUFp3eTRteVoyYkNGcXkwUnpqeHPSAXdBVV95cUxOZ1FzSlNxS0l1eHZsMXRpSG5RamtFUTgybWt4bmxMQlFOQmVGSEZLMjhGb3l0RnFRZ0VIZkRRU19rWml0Q1lRN2k1a1Mxa2VKXzQ1bVlpbGE0dkdTeWxYTzAzOFNrdTNaZTMtWjU5VXpZVUFGSGc2MA?oc=5",
-      "source": "핀포인트뉴스",
-      "date": "2026-11-29T20:08:41.000Z"
     }
   ]
 }
