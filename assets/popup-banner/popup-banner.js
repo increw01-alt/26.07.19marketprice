@@ -9,8 +9,7 @@
   const storageKey = script.dataset.storageKey || "kgc-popup-hidden-until";
   const delay = Math.max(0, Number(script.dataset.delay || 650));
   const hideHours = Math.max(1, Number(script.dataset.hours || 24));
-  const href = script.dataset.href ||
-    "https://koreagiftcard.channel.io/home?page=%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%ED%8C%9D%EC%97%85";
+  const htPage = script.dataset.htPage || "홈페이지팝업";
 
   const hiddenUntil = (() => {
     try { return Number(localStorage.getItem(storageKey) || 0); }
@@ -58,8 +57,8 @@
           <span class="kgc-popup__chip">할부구매</span>
         </div>
       </div>
-      <a class="kgc-popup__cta" href="${href}" target="_blank" rel="noopener noreferrer">
-        <span>지금 채널톡 문의하기</span>
+      <a class="kgc-popup__cta" href="#" data-ht-page="${htPage}">
+        <span>지금 1:1 채팅 문의하기</span>
         <span class="kgc-popup__cta-arrow" aria-hidden="true">→</span>
       </a>
     </div>`;
@@ -77,6 +76,7 @@
   };
 
   popup.querySelector(".kgc-popup__close").addEventListener("click", close);
+  popup.querySelector(".kgc-popup__cta").addEventListener("click", close);
   popup.querySelector(".kgc-popup__today").addEventListener("click", () => {
     try { localStorage.setItem(storageKey, String(Date.now() + hideHours * 60 * 60 * 1000)); }
     catch { /* Storage may be disabled; closing still works. */ }
