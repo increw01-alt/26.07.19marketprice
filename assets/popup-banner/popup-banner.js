@@ -46,7 +46,7 @@
         </p>
       </div>
       <div class="kgc-popup__phone" aria-hidden="true">
-        <img src="${asset("assets/popup-card.png")}" alt="">
+        <img src="${asset("assets/popup-card.png?v=20261207a")}" alt="">
       </div>
       <div class="kgc-popup__chips">
         <span class="kgc-popup__chips-label">거래 방식</span>
