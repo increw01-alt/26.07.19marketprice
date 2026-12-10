@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-10T05:54:58+09:00",
+  "updatedAt": "2026-12-10T18:34:13+09:00",
   "topic": "stock",
   "items": [
+    {
+      "title": "[증시 인사이트] 연준 금리인상에도 코스피 상승…시선은 미 CPI로?",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83MUJycmpjYnlBNWg1NGNSVmJwWDRhb0VfS3JDNkZiaXZjZnJMSEswOWYweDMxemFyUm5VSm1PbGV4RVpnaW40UzJReDllRWQ2X3Rz0gFYQVVfeXFMTlZzbklwZ0djcU1sMzc0SmNFSHROOEtfTmFoaEtsYlE2R3dnMEFVVDZEbmgxVHQ2dms3VVp0YmVOc1F5SXB0NVJlZ21qUEtFaDdLV25ySnpNSA?oc=5",
+      "source": "SBS Biz",
+      "date": "2026-12-10T09:20:00.000Z"
+    },
+    {
+      "title": "[증시분석] 미국은 금리 올리고 코스피는 반등…한국 증시, 바닥 다지기인가?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRUVjX2NlSEZLUGhLNVVvVDE3dDhtYjNPQWp4VFdQWS13bm10c3Y2dzJGanNYNHNMR0NmUkRJempIUURBTEVzNWdwSGtyTlQtWDVtaDNGbEFtaHBhMDhjMXFiX0U0M3FSd0lCRHRrWQ?oc=5",
+      "source": "강릉뉴스",
+      "date": "2026-12-10T08:08:22.000Z"
+    },
+    {
+      "title": "[마감시황] 코스피 5351.09…LG이노텍 8.13%↑",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KajZ2ODB0WXdvSVJqTjBWdHZodzY3YzcydWpXdm96ZmdjYjBVdHdKaUtiV1JaMTI2MmlYZDBneGJKeFNMdkpsSUh4ckZhWHlVWnpmSTFDNWUzb0ZpOFBLVkpKUHhUV3c?oc=5",
+      "source": "자본시장뉴스",
+      "date": "2026-12-10T07:55:37.000Z"
+    },
+    {
+      "title": "코스피, 미국 금리 인상 소화하며 5351 마감",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMTVHM3pZTmRscHBkTWMtbU9ZU1BxT0pCQmUzaVViX0xjZERkdW9ldWY4TnRBRjlqeGtDSnBkVlg4ZWNNSnZ2ZDdEcnA3Z3R4TmVBRXh5QzI3NzhmT215LV9zZng2RmpsNlVQdDZn?oc=5",
+      "source": "더리포트",
+      "date": "2026-12-10T07:45:41.000Z"
+    },
+    {
+      "title": "[오늘증시] 코스피, 하루 만에 반등하며 5350선 회복…반도체주 강세에 1.7% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42ekFIYlhHakwwa25sRWNTV1dRQVBNUXlUanl5Unh1YlJYM0NEZEYyTkktZTFRS3hhdGQxNWp3RmQ2QnZmZGQ5T0hyUllqWEdvTWtlRFhfNTAwY21WeXk1bExCU2xiTE8x?oc=5",
+      "source": "Queen 이코노미퀸",
+      "date": "2026-12-10T07:34:54.000Z"
+    },
+    {
+      "title": "국내 증시, 코스피와 코스닥의 동반 상승으로 거래 마감",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNTd6MGtRelNZVXZTLTkwUVRHblJEaDNMMlM3U05Jc3VacW9WRkRrbEtDQzhYU2xTZzRNR0I4bUNpdkxNTWFsZy1BR1ZGajFkY2FleUFMelRoQUxOLTJwM09rUDUySW5G?oc=5",
+      "source": "정경시사 FOCUS",
+      "date": "2026-12-10T07:30:10.000Z"
+    },
+    {
+      "title": "[MD증시] 美 반도체주 랠리에 코스피 1.71% 상승…5350선 마감",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DM0dyc01VSDZUbXFOTGxJUVlMTWIzbktpdTNwb0xOUUktX0d3RGtuc2lRaHhaVk5pLWhCcjJQV1lyTW0zM2dqbXVUQmR6VVg4cTVKbVp0MEZMdEdJRjA4WlNQRjVhQQ?oc=5",
+      "source": "마이데일리",
+      "date": "2026-12-10T07:15:40.000Z"
+    },
+    {
+      "title": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05cmZaNDJhTkhENFFUR0NCVUxEa085Q19EREJQSWIxNldKd0pxMVFsRTQySTFoRWd4dXNGR2lwYXEtRXNGZlNySlV0X1BtTDBCdHhFVHBfcU1EYTN2TlE0cXdCdXdiQnoxdFRFano1R3Q?oc=5",
+      "source": "연합인포맥스",
+      "date": "2026-12-10T07:12:01.000Z"
+    },
     {
       "title": "엔비디아 반등에도 외국인 나흘째 '팔자'…코스피, FOMC·네 마녀의 날 시험대",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15blNZUWpsYVJKdVZKQUl6UmIxT0JucW13NTc4eGpQb0MwYTN0dVpObS1ZVi15MHZ0Y0J3LS1mcXFCNVRaUm1XbUNWOWhXZDFoaF9HdVQ4c29CZjJnWFZEd3k4ZThrakhY?oc=5",
@@ -553,54 +601,6 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HS2U2SHJOTmxhSWxyNkE2UVlKeDlPaHVhLTlXVWJJQWw5Zk1hTHFfMmpqYmVwNTJ5UnJHQlhsZjVBdlBDeW1lbDFqM2JiZEhMNWpaWndCN3JrQkFIWXI3adIBeEFVX3lxTE5mSFhVNWpvQUFzT2t5UHVlYmRhYmxhM0toaUR1Wm02bzc0TENJUk52T056SFk3R2VLXzVyZW5lWkNjeEQxcU5nZ2hxcWJNZjB3TlNnN183MVdGanl6TUtabjg2ZzdycmFHSWRtdzg4SzBucVBFQmk4VA?oc=5",
       "source": "뉴시스",
       "date": "2026-12-04T15:00:00.000Z"
-    },
-    {
-      "title": "젠슨 황 청문회 끝나자 코스피 급락 전환 : 한국증시",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaUlpSRUhSaUMwMkhaVlhxRm1mSG10WHVKMVhhZnFxWVNzWTQwQlNaQkItSEgtZGFUdkx4b3FsalM4MEl1bENkZjJzTQ?oc=5",
-      "source": "재경일보",
-      "date": "2026-12-04T08:57:54.000Z"
-    },
-    {
-      "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nc1ItUF92Xy04NkJLNk0yOW40b1JVbTE0NUQ1ekpQSm94cVBYaU1GaXdJWF9OcE1fUGpWamowaHVwSXBHWTZnbHQ4RjNPRzlHVXc?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-04T08:41:04.000Z"
-    },
-    {
-      "title": "오픈AI 성장 둔화 충격…코스피 5.01% 급락 5241 마감",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BU2VGRFExNjE3SjRUTmlOQjAyY2NmaXNrdVlpU1JJUUh1dU5KYnVjcE5HLUZNeVN1Q0d1WkxlMjJXU3Y3NWtBalAxUVNVUHR1eWZaMmg5N1JJaUJCSHNhZA?oc=5",
-      "source": "https://www.theconnectmoney.com/",
-      "date": "2026-12-04T08:10:00.000Z"
-    },
-    {
-      "title": "국고채 금리 하락 전환…코스피 급락속 위험회피",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0MEN4V0drdU5QWnRIQ0dMS2FDRm5MS1dZTFozYV9xTi1ad203RjJ5Zlo2aHhfLWhzWHZxYXhjUk9TeGdTbWUtTWhfU3RKdVdGMDlSMlBOWUtnZw?oc=5",
-      "source": "한국경제",
-      "date": "2026-12-04T07:51:25.000Z"
-    },
-    {
-      "title": "아픈 AI에 증시도 몸살···코스피 5% 급락",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdGVJa1FDQm1WWlNVYW16ZzNOdlhIUzNQMnBnS3FPRlhTaW9rM1FnVG94NlZIVXlidHNSalhxbEVjSWJuUWcySXp6Q3E3N3BFV0U1bGFYMGtlV0xNajZOVGlBTnZfajItdm10MXRIMlTSAXRBVV95cUxPTnFqNDdzVVZzbGRoTW41bEpFbzVLTWpPQTBrdXVaM25DaWFRVmVpWWdJRXlmMGExYzdGdHd3RXR6Szk5N2JSY1N2WUhtQjZmVWlvUGpfeUhNeWRtRmdvSExOenNIQi1HalJNdlRzQzdNTl9HVw?oc=5",
-      "source": "이뉴스투데이",
-      "date": "2026-12-04T07:43:45.000Z"
-    },
-    {
-      "title": "[증시 인사이트] 오전엔 천국 오후엔 지옥…코스피, 급등락 계속 될까",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxZzN6MnlQMEtzSmszaHBvTHNLSkVKTHYwX1FTdmhOa3YtMlFCSjViY2daa1c4UjVEa3hRcVFPQmFMaXFjY0d3X1Fxc1JtTVFlQWZF0gFYQVVfeXFMTzE4aHNVRWhyUk1PQjZnVGhlU0tWc1lndDJzcmJ6dkNzTE5zdU9NbTdnQnRHNm90eTdlQkg2QXJiN1EtSVhoM003MmVGNmNCcEpTek9CUDBFbQ?oc=5",
-      "source": "SBS Biz",
-      "date": "2026-12-04T07:41:00.000Z"
-    },
-    {
-      "title": "[오늘증시] 오픈AI 성장 둔화 우려에 증시 급락…코스피 5% 넘게 하락, AI주 투자심리 흔들",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Od2ZvWGsteXhIUU1MRG93cUpmcC1HODk1QWk1ajJTTUJaVzl6TlljSUJRZ215eEwteTN6TXNiSWh2a1lqVVJZS3BSTVIwRnJEOXNoSVlBc2cxYTA0Sks1Y0NVYlhMbWt6?oc=5",
-      "source": "Queen 이코노미퀸",
-      "date": "2026-12-04T07:31:05.000Z"
-    },
-    {
-      "title": "[증시분석] 코스피 5.01% 급락해 5,241 마감…코스닥도 5.92% 하락",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PVFc4QnZlZnJsSllKdm5rZlY3cXkyVkVtNDNhd25Xb2dMRy1lQVl6Sk5BemdYUzk2ekxGMDRBNW5tTzViWDZGZHNWNTEtYkw5akMweHpWUTFrcmZYWW9yTHo2STNDV1hmcnZYRjFYNA?oc=5",
-      "source": "강릉뉴스",
-      "date": "2026-12-04T07:27:42.000Z"
     }
   ]
 }
