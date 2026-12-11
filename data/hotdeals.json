@@ -1,203 +1,522 @@
 {
-  "updatedAt": "2026-12-10T18:34:02+09:00",
+  "updatedAt": "2026-12-11T12:25:05+09:00",
   "deals": [
     {
-      "title": "국내산 염통꼬치 800g + 소스 330g",
+      "title": "통영 홍가리비 산지직송 4kg",
+      "mall": "지마켓",
+      "price": 13360,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755753",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T03:11:51.000Z"
+    },
+    {
+      "title": "쿠쿠 안전 섬유필터 자연기화식 가습기 4L CH-Q401EW",
+      "mall": "지마켓",
+      "price": 77900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755752",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T03:06:16.000Z"
+    },
+    {
+      "title": "통팥 갈아 만든 진한 팥물 500g x 5팩",
       "mall": "롯데온",
-      "price": 13990,
-      "cat": "식품",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755575",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:28:00.000Z"
-    },
-    {
-      "title": "브라운 전기면도기 NEW 시리즈7 스킨쉴드 세척충전스테이션",
-      "mall": "하이마트몰",
-      "price": 174660,
-      "cat": "디지털·가전",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755574",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:23:11.000Z"
-    },
-    {
-      "title": "찍먹 나쵸 치폴레마요(84g) 10개+도도한나쵸 치즈(92g) 10개",
-      "mall": "지마켓",
-      "price": 20720,
+      "price": 12140,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755573",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755751",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-10T09:20:25.000Z"
+      "date": "2026-12-11T03:05:33.000Z"
     },
     {
-      "title": "LG전자 2026 그램북 16인치 라이젠 AI 5",
+      "title": "(네멤) 웍스 wx242",
       "mall": "네이버",
-      "price": 1349160,
+      "price": 24230,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755572",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:15:17.000Z"
-    },
-    {
-      "title": "탑텐키즈 기모 상하세트",
-      "mall": "G마켓",
-      "price": 20260,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755571",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:06:58.000Z"
-    },
-    {
-      "title": "아이더 남여공용 푸퍼 다운자켓",
-      "mall": "지마켓",
-      "price": 100820,
-      "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755570",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:06:17.000Z"
-    },
-    {
-      "title": "1+등급 등심 200g x 2팩",
-      "mall": "네이버",
-      "price": 27620,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755569",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:05:07.000Z"
-    },
-    {
-      "title": "얼라이브 슈퍼 에너지젤 PLUS 30P 1박스(총 30P) 소비기한 27.3.17",
-      "mall": "네이버",
-      "price": 17910,
-      "cat": "기타",
-      "link": "https://shopping.naver.com/event/6a",
+      "link": "https://naver.me/xYN8sMJt",
       "direct": true,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-10T09:04:42.000Z"
+      "date": "2026-12-11T03:04:22.000Z"
     },
     {
-      "title": "국내산 통영 제철 홍가리비 8kg",
+      "title": "제주산 세척 월동무 10kg",
       "mall": "G마켓",
-      "price": 21960,
+      "price": 7560,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755567",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755749",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-10T09:03:34.000Z"
+      "date": "2026-12-11T03:01:15.000Z"
     },
     {
-      "title": "2026 첫 노지조생 감귤 대과 5kg",
+      "title": "오즈랜드 유자치즈케익 608g 32봉",
+      "mall": "옥션",
+      "price": 10500,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755748",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:58:26.000Z"
+    },
+    {
+      "title": "볼빅 겨울 베이스레이어 하이넥 기모팬츠 등",
+      "mall": "네이버",
+      "price": 28000,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755747",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:56:30.000Z"
+    },
+    {
+      "title": "쏜리서치 베이직 뉴트리언트 투퍼데이 120캡슐",
+      "mall": "네이버",
+      "price": null,
+      "cat": "건강",
+      "link": "https://naver.me/FvT9Mb9X",
+      "direct": true,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:55:33.000Z"
+    },
+    {
+      "title": "포크밸리 냉장 삼겹살 1kg",
+      "mall": "네이버",
+      "price": 18990,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755745",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:54:03.000Z"
+    },
+    {
+      "title": "대방어 500g 필렛",
       "mall": "11번가",
-      "price": 5740,
+      "price": 17390,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755566",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755744",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-10T09:03:01.000Z"
+      "date": "2026-12-11T02:45:46.000Z"
     },
     {
-      "title": "애슐리 주먹밥 5종 10개입 혼합세트 외 다양",
-      "mall": "네이버",
-      "price": 14990,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755565",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:02:31.000Z"
-    },
-    {
-      "title": "베이스어스 보조배터리 케어셀 초고속 충전 C타입 10000mAh",
-      "mall": "네이버",
-      "price": 19900,
-      "cat": "디지털·가전",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755564",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:01:13.000Z"
-    },
-    {
-      "title": "낫소 웨이트 패딩 방한슬립온",
-      "mall": "롯데온",
-      "price": 10660,
+      "title": "킨록 오버핏 코듀로이 자켓",
+      "mall": "하프클럽",
+      "price": 59630,
       "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755563",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755743",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-10T09:01:09.000Z"
+      "date": "2026-12-11T02:38:25.000Z"
     },
     {
-      "title": "오자닉 호주 포포크림 파파야 멀티 보습밤 25g",
-      "mall": "시너지몰",
-      "price": 5690,
-      "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755562",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T09:00:19.000Z"
-    },
-    {
-      "title": "스테비아 대추방울 토망고 500g X 4팩",
-      "mall": "남도장터",
-      "price": 7680,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755561",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-10T08:55:19.000Z"
-    },
-    {
-      "title": "스위치2 Z-A 확장팩포함/포코피아 확장팩포함 / 가격다양",
-      "mall": "하이마트",
+      "title": "깜짝쿠폰 대상 뉴클 고속 보조배터리 2만미리",
+      "mall": "토스",
       "price": null,
       "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109769",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755742",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:37:40.000Z"
+    },
+    {
+      "title": "구글플레이기프트코드 10만",
+      "mall": "네이버",
+      "price": 93120,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109801",
       "direct": false,
       "source": "루리웹",
       "sourceId": "ruliweb",
-      "date": "2026-12-10T07:32:51.000Z"
+      "date": "2026-12-11T02:37:26.000Z"
     },
     {
-      "title": "메탈 스트럭쳐 RX-93 뉴 건담 구매권 응모 / 1,430,000원",
-      "mall": "반다이몰",
-      "price": 1430000,
+      "title": "떡미당 유기농 밥알쑥찹쌀떡 600g x 2봉",
+      "mall": "네이버",
+      "price": 13690,
       "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109768",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755741",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:35:05.000Z"
+    },
+    {
+      "title": "무안 황토 꿀고구마 특상 4kg",
+      "mall": "G마켓",
+      "price": 8840,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755740",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:29:48.000Z"
+    },
+    {
+      "title": "아이뮤즈 맥세이프 보조배터리, PD-MS5000, 블루, 1개",
+      "mall": "토스",
+      "price": null,
+      "cat": "디지털·가전",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755739",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-11T02:27:20.000Z"
+    },
+    {
+      "title": "역전재판 123 나루호도 에디션",
+      "mall": "iOS",
+      "price": 9800,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109800",
       "direct": false,
       "source": "루리웹",
       "sourceId": "ruliweb",
-      "date": "2026-12-10T07:30:00.000Z"
+      "date": "2026-12-11T02:21:03.000Z"
     },
     {
-      "title": "듀얼센스 GTA6 한정판 화이트 (129,000/3000유배)",
-      "mall": "게임터치몰",
+      "title": "지도표 성경김 맛난김 재래 식탁김 조미 도시락김 12봉 4개",
+      "mall": "네이버",
+      "price": null,
+      "cat": "식품",
+      "link": "https://damoang.net/economy/84226",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-11T02:02:31.000Z"
+    },
+    {
+      "title": "TPE 카매트 자동차 용품 차량 발매트 바닥 1열+2열 에어핏",
+      "mall": "네이버",
+      "price": null,
+      "cat": "생활",
+      "link": "https://damoang.net/economy/84225",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-11T01:38:25.000Z"
+    },
+    {
+      "title": "바이오쇼크 레거시 컬렉션 85%, 8,100원",
+      "mall": "NS",
+      "price": 8100,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109799",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T01:35:01.000Z"
+    },
+    {
+      "title": "마이카방문 1종 추가",
+      "mall": "네이버페이",
       "price": null,
       "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109767",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109798",
       "direct": false,
       "source": "루리웹",
       "sourceId": "ruliweb",
-      "date": "2026-12-10T07:00:25.000Z"
+      "date": "2026-12-11T01:30:11.000Z"
+    },
+    {
+      "title": "알부자집 무항생제 계란 대란 60구",
+      "mall": "네이버",
+      "price": 8670,
+      "cat": "기타",
+      "link": "https://damoang.net/economy/84223",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-11T01:24:55.000Z"
+    },
+    {
+      "title": "럭키박스",
+      "mall": "교촌",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109797",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T01:20:43.000Z"
+    },
+    {
+      "title": "토스쇼핑, 깜짝 쿠폰 50% (최대 8,000원) 타겟O",
+      "mall": "토스",
+      "price": 8000,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109796",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T01:20:05.000Z"
+    },
+    {
+      "title": "라방 랜덤 5원+100원",
+      "mall": "네이버페이",
+      "price": 100,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109795",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T00:51:36.000Z"
+    },
+    {
+      "title": "블리치 리버스 오브 소울즈 [17,450]",
+      "mall": "스팀",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109794",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T00:20:25.000Z"
+    },
+    {
+      "title": "드래곤볼 스파킹! 제로 한계 초돌파 DLC 「NEO」[31,360]",
+      "mall": "스팀",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109793",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T00:12:20.000Z"
+    },
+    {
+      "title": "디지몬 스토리 타임 스트레인저 디럭스 에디션 [49,900]",
+      "mall": "스팀",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109792",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-11T00:08:23.000Z"
+    },
+    {
+      "title": "더 게임 어워드 최대 50% 할인",
+      "mall": "한국PS스토어",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109791",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T22:52:02.000Z"
+    },
+    {
+      "title": "나쵸 치폴레 10개 + 도도한나쵸 치즈 10개",
+      "mall": "지마켓",
+      "price": 20720,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109790",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T22:28:29.000Z"
+    },
+    {
+      "title": "철권8 / 40% 29,880원",
+      "mall": "스팀",
+      "price": 29880,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109789",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T22:27:09.000Z"
+    },
+    {
+      "title": "바이오쇼크 레거시 컬렉션 10,500원",
+      "mall": "PSN",
+      "price": 10500,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109788",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T21:44:57.000Z"
+    },
+    {
+      "title": "렘넌트 2 - 얼티밋 에디션",
+      "mall": "스팀",
+      "price": 7420,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109787",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T21:22:26.000Z"
+    },
+    {
+      "title": "어쌔신 크리드 발할라 - 컴플리트 에디션",
+      "mall": "스팀",
+      "price": 15100,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109786",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T21:08:55.000Z"
+    },
+    {
+      "title": "Horn",
+      "mall": "에픽모바일",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109785",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T17:28:44.000Z"
+    },
+    {
+      "title": "삼성 비스포크 905L 4도어 냉장고",
+      "mall": "쿠팡",
+      "price": 1015280,
+      "cat": "디지털·가전",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109784",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T17:25:14.000Z"
+    },
+    {
+      "title": "(무료) AAR Horror SFX Pack",
+      "mall": "에셋스토어",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109783",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T16:37:12.000Z"
+    },
+    {
+      "title": "스컬 앤 본즈 디럭스 에디션",
+      "mall": "에픽게임즈",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109782",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T16:00:02.000Z"
+    },
+    {
+      "title": "2026-12-11 네이버페이 101원 + 랜덤 포인트",
+      "mall": null,
+      "price": 101,
+      "cat": "쿠폰·상품권",
+      "link": "https://damoang.net/economy/84197",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-10T15:32:16.000Z"
+    },
+    {
+      "title": "일일적립, 클릭 49원, 라이브예고 5원",
+      "mall": "네이버페이",
+      "price": 5,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109781",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T15:18:27.000Z"
+    },
+    {
+      "title": "빙그레 투게더 바닐라 오리지널 900ml 5개",
+      "mall": "오늘의집",
+      "price": 21402,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109780",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T15:12:15.000Z"
+    },
+    {
+      "title": "홀리데이 세일 멤버십 한정 선착순&amp;랜덤 쿠폰 (12/11)",
+      "mall": "네이버쇼핑",
+      "price": null,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109779",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T15:10:08.000Z"
+    },
+    {
+      "title": "배달의민족 랜덤 쿠폰 뽑기 (12/11)",
+      "mall": "토스",
+      "price": null,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109778",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T15:06:45.000Z"
+    },
+    {
+      "title": "레노보 샤오신패드 pro 13 8+256GB",
+      "mall": "지마켓",
+      "price": 357110,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109777",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T15:00:08.000Z"
+    },
+    {
+      "title": "PS5 메타포 리판타지오",
+      "mall": "PlayShop",
+      "price": 19000,
+      "cat": "디지털·가전",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109776",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T14:09:29.000Z"
+    },
+    {
+      "title": "TTPK",
+      "mall": "스토브",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109775",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T13:01:52.000Z"
+    },
+    {
+      "title": "평생알뜰요금제[SKT망]통화300분/데이터8GB",
+      "mall": "아이즈모바일",
+      "price": 770,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/109774",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-10T12:49:25.000Z"
     },
     {
       "title": "영국산 로얄 멸균 저지우유 A2 1L x 12개 11,990원",
@@ -209,83 +528,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-10T06:14:35.000Z"
-    },
-    {
-      "title": "PS5 GTA 6 82,800원",
-      "mall": "카카오",
-      "price": 78800,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109766",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T05:12:09.000Z"
-    },
-    {
-      "title": "(NS2)[쿠폰 적용시]모험가 엘리엇 한정판 184,140원 무배",
-      "mall": "네이버",
-      "price": 184140,
-      "cat": "쿠폰·상품권",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109764",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T03:57:21.000Z"
-    },
-    {
-      "title": "낫싱 cmf 클립 프로 이어폰",
-      "mall": "네이버",
-      "price": 99000,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109763",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T03:02:43.000Z"
-    },
-    {
-      "title": "크리스마스 파티 기획전 / 가격 다양",
-      "mall": "반다이몰",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109762",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T03:01:00.000Z"
-    },
-    {
-      "title": "NS 아오오니 컬렉터즈 에디션 &amp; 2 예약 판매 / 각 37,300원",
-      "mall": "겜우리",
-      "price": 37300,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109761",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T03:00:00.000Z"
-    },
-    {
-      "title": "PC 역전재판 123:나루호도 셀렉션",
-      "mall": "다이렉트게임즈",
-      "price": 6600,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109760",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T02:27:39.000Z"
-    },
-    {
-      "title": "포켓몬 30주년 어서와! 피카츄 라스트 에디션",
-      "mall": "네이버",
-      "price": 78000,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109759",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T02:20:42.000Z"
     },
     {
       "title": "국내산 팥죽 230g 간편죽 파우치형",
@@ -310,17 +552,6 @@
       "date": "2026-12-10T01:42:14.000Z"
     },
     {
-      "title": "삼성 오디세이 32인치 S32DG700게이밍모니터",
-      "mall": "네이버",
-      "price": 599250,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109758",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T01:35:07.000Z"
-    },
-    {
       "title": "뉴케어 당플랜 N200 시리즈 3종 균형영양식 200ml 15개, 30개",
       "mall": "네이버",
       "price": null,
@@ -343,39 +574,6 @@
       "date": "2026-12-10T01:07:21.000Z"
     },
     {
-      "title": "CJ제일제당 알람받기 100원",
-      "mall": "네이버페이",
-      "price": 100,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109757",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T01:05:45.000Z"
-    },
-    {
-      "title": "라방 랜덤 5원",
-      "mall": "네이버페이",
-      "price": 5,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109756",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-10T00:26:02.000Z"
-    },
-    {
-      "title": "트로피코 트릴로지 90% 세일 2360원",
-      "mall": "스팀",
-      "price": 2360,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109755",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T23:43:18.000Z"
-    },
-    {
       "title": "디지털 온누리 상품권 특별할인 10%",
       "mall": null,
       "price": null,
@@ -385,50 +583,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-09T22:35:45.000Z"
-    },
-    {
-      "title": "콜 오브 후아레즈: 건슬링어",
-      "mall": "스팀",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109754",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T18:01:26.000Z"
-    },
-    {
-      "title": "PS 2026 연말정산 PSN 아바타",
-      "mall": "PSN",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109753",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T17:25:05.000Z"
-    },
-    {
-      "title": "도서문화상품권 5만원권",
-      "mall": "네이버",
-      "price": 46500,
-      "cat": "쿠폰·상품권",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109752",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T17:14:01.000Z"
-    },
-    {
-      "title": "서울우유 1급A우유, 2.3L, 1개",
-      "mall": "로켓프레시",
-      "price": 3810,
-      "cat": "식품",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109751",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T16:17:40.000Z"
     },
     {
       "title": "2026-12-10 네이버페이 303원 + 랜덤 포인트",
@@ -442,94 +596,6 @@
       "date": "2026-12-09T16:00:02.000Z"
     },
     {
-      "title": "일일적립, 클릭 255원, 라이브예고 21원",
-      "mall": "네이버페이",
-      "price": 21,
-      "cat": "쿠폰·상품권",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109750",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T15:34:04.000Z"
-    },
-    {
-      "title": "스파클 2LX18병 +선착순 쿠폰? (6900원/무료배송) (12/10)",
-      "mall": "토스",
-      "price": 6900,
-      "cat": "쿠폰·상품권",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109748",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T15:26:49.000Z"
-    },
-    {
-      "title": "드래곤볼 파이터즈 [2,980]",
-      "mall": "닌텐도스토어",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109747",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T15:10:07.000Z"
-    },
-    {
-      "title": "이달의 해피밀-먼작귀(치이카와) 콜라보 1차 판매시작(12/10~)",
-      "mall": "맥도날드",
-      "price": null,
-      "cat": "식품",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109746",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T15:00:26.000Z"
-    },
-    {
-      "title": "다잉라이트2 스테이휴먼/91%할인/6,900원",
-      "mall": "다이렉트게임즈",
-      "price": 6900,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109745",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T10:22:04.000Z"
-    },
-    {
-      "title": "PS5 포털 플레이어 미드나이트 블랙",
-      "mall": "무신사",
-      "price": 354000,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109744",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T09:44:07.000Z"
-    },
-    {
-      "title": "하이마트 G304 32,900원",
-      "mall": null,
-      "price": 32900,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109743",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T09:15:05.000Z"
-    },
-    {
-      "title": "센소다인 오리지날 플러스 5개",
-      "mall": "GS샵",
-      "price": 10320,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109742",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T09:01:44.000Z"
-    },
-    {
       "title": "iOS 일시무료 Search & Wiki",
       "mall": null,
       "price": null,
@@ -539,28 +605,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-09T08:29:29.000Z"
-    },
-    {
-      "title": "종근당 멀티비타민 츄어블 100정",
-      "mall": "삼성월렛",
-      "price": 7200,
-      "cat": "건강",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109741",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T07:37:31.000Z"
-    },
-    {
-      "title": "프리미엄 반다이 대축제 1차 오픈 / 가격 다양",
-      "mall": "반다이몰",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/109740",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-09T07:05:00.000Z"
     },
     {
       "title": "메이튼 차량용 3구 릴 충전 케이블 헤드레스트형",
@@ -649,50 +693,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-08T21:42:38.000Z"
-    },
-    {
-      "title": "iOS 일시무료 DrawingPad",
-      "mall": null,
-      "price": null,
-      "cat": "기타",
-      "link": "https://damoang.net/economy/84097",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-08T21:34:02.000Z"
-    },
-    {
-      "title": "2026-12-09 네이버페이 70원 + 랜덤 포인트",
-      "mall": null,
-      "price": 70,
-      "cat": "쿠폰·상품권",
-      "link": "https://damoang.net/economy/84092",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-08T17:07:25.000Z"
-    },
-    {
-      "title": "유리 발수코팅제 레인 불렛 50ml, 유리발수코팅 글라스 크리스탈 50ml 유리발수코팅제",
-      "mall": "네이버",
-      "price": null,
-      "cat": "기타",
-      "link": "https://damoang.net/economy/84061",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-08T02:15:32.000Z"
-    },
-    {
-      "title": "아이폰 녹음용 앱 - 돌비 공식 앱입니다.",
-      "mall": null,
-      "price": null,
-      "cat": "디지털·가전",
-      "link": "https://damoang.net/economy/84059",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-08T02:08:42.000Z"
     }
   ]
 }
