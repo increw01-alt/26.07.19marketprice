@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:51:31+09:00",
+  "updatedAt": "2026-12-14T02:37:09+09:00",
   "markets": [
     {
       "id": "kospi",
@@ -112,10 +112,10 @@
       "name": "비트코인",
       "group": "coin",
       "unit": "KRW",
-      "price": 64652000,
-      "change": 263000,
-      "changePct": 0.40845486,
-      "volume": 63828322322.14201,
+      "price": 64703000,
+      "change": 314000,
+      "changePct": 0.48766094,
+      "volume": 81043248789.64638,
       "spark": [
         108327000,
         103257000,
@@ -156,7 +156,7 @@
         63652000,
         63716000,
         64389000,
-        64652000
+        64703000
       ]
     },
     {
@@ -164,7 +164,7 @@
       "name": "김치프리미엄",
       "group": "macro",
       "unit": "%",
-      "price": 1.98,
+      "price": 2.11,
       "change": null,
       "changePct": null,
       "volume": null,
@@ -176,7 +176,7 @@
       "group": "fx",
       "unit": "KRW",
       "price": 1323.7,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "change": -2.2100341796874545,
       "changePct": -0.16668055318359182,
       "volume": null,
@@ -384,7 +384,7 @@
   ],
   "giftcard": {
     "shop": "신세계",
-    "buy": 96400
+    "buy": 96450
   },
   "lotto": {
     "round": 1254,
@@ -438,16 +438,16 @@
       "color": "#c8102e",
       "href": "/giftcard/shinsegae",
       "name": "신세계상품권 10만원권",
-      "value": 96400,
-      "changePct": -0.05184033177812338
+      "value": 96450,
+      "changePct": 0.05186721991701245
     },
     {
       "chip": "롯데",
       "color": "#da291c",
       "href": "/giftcard/lotte",
       "name": "롯데상품권 10만원권",
-      "value": 96400,
-      "changePct": 0.05189413596263622
+      "value": 96450,
+      "changePct": 0.05186721991701245
     },
     {
       "chip": "현대",
