@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:03:37+09:00",
+  "updatedAt": "2026-12-13T11:51:31+09:00",
   "markets": [
     {
       "id": "kospi",
@@ -112,12 +112,11 @@
       "name": "비트코인",
       "group": "coin",
       "unit": "KRW",
-      "price": 64473000,
-      "change": 757000,
-      "changePct": 1.1880846299999999,
-      "volume": 99243213827.62292,
+      "price": 64652000,
+      "change": 263000,
+      "changePct": 0.40845486,
+      "volume": 63828322322.14201,
       "spark": [
-        104312000,
         108327000,
         103257000,
         103381000,
@@ -156,7 +155,8 @@
         68073000,
         63652000,
         63716000,
-        64473000
+        64389000,
+        64652000
       ]
     },
     {
@@ -164,7 +164,7 @@
       "name": "김치프리미엄",
       "group": "macro",
       "unit": "%",
-      "price": 2.22,
+      "price": 1.98,
       "change": null,
       "changePct": null,
       "volume": null,
@@ -384,23 +384,23 @@
   ],
   "giftcard": {
     "shop": "신세계",
-    "buy": 96450
+    "buy": 96400
   },
   "lotto": {
-    "round": 1253,
-    "date": "2026-12-05",
+    "round": 1254,
+    "date": "2026-12-12",
     "numbers": [
-      6,
-      12,
-      16,
-      20,
-      32,
-      41
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
     ],
-    "bonus": 18,
-    "sales": 115131506000,
-    "firstWinners": 16,
-    "firstPrize": 1681434985
+    "bonus": 23,
+    "sales": 118150581000,
+    "firstWinners": 20,
+    "firstPrize": 1465062394
   },
   "rate": {
     "price": 3.25,
@@ -438,16 +438,16 @@
       "color": "#c8102e",
       "href": "/giftcard/shinsegae",
       "name": "신세계상품권 10만원권",
-      "value": 96450,
-      "changePct": 0.05186721991701245
+      "value": 96400,
+      "changePct": -0.05184033177812338
     },
     {
       "chip": "롯데",
       "color": "#da291c",
       "href": "/giftcard/lotte",
       "name": "롯데상품권 10만원권",
-      "value": 96350,
-      "changePct": 0.15592515592515593
+      "value": 96400,
+      "changePct": 0.05189413596263622
     },
     {
       "chip": "현대",
