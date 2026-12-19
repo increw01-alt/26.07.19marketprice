@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T03:24:13+09:00",
+  "updatedAt": "2026-12-20T07:06:36+09:00",
   "deals": [
+    {
+      "title": "북앤라이프 도서문화상품권 5만원권",
+      "mall": "네이버",
+      "price": 46350,
+      "cat": "쿠폰·상품권",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757675",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-19T18:47:04.000Z"
+    },
     {
       "title": "오전 11시 노랑통닭 후라이드 선착순 50% 할인 쿠폰(12/20)",
       "mall": "배달의민족",
@@ -209,39 +220,6 @@
       "source": "뽐뿌",
       "sourceId": "ppomppu",
       "date": "2026-12-19T13:30:28.000Z"
-    },
-    {
-      "title": "폴햄 덤블 플리스 집업 외 여러 종",
-      "mall": "지마켓",
-      "price": 27660,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757659",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-19T13:23:54.000Z"
-    },
-    {
-      "title": "용산 플레이샵 오프라인 아듀2026 균일가행사",
-      "mall": "플레이샵",
-      "price": null,
-      "cat": "기타",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/110042",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-19T12:29:42.000Z"
-    },
-    {
-      "title": "PS5] 에이스 컴뱃 8 : 시브의 날개 54,800원",
-      "mall": "쿠팡",
-      "price": 54800,
-      "cat": "디지털·가전",
-      "link": "https://bbs.ruliweb.com/market/board/1020/read/110041",
-      "direct": false,
-      "source": "루리웹",
-      "sourceId": "ruliweb",
-      "date": "2026-12-19T12:20:12.000Z"
     },
     {
       "title": "롯지 미국 250주년 기념 무쇠팬 10.25인치 $14.95/$19.64",
@@ -563,6 +541,17 @@
       "date": "2026-12-18T15:38:59.000Z"
     },
     {
+      "title": "연말, 크리스마스, 드라마 장르 특가 할인전",
+      "mall": "애플TV스토어",
+      "price": null,
+      "cat": "기타",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/110017",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-18T15:32:51.000Z"
+    },
+    {
       "title": "2026-12-19 네이버페이 109원 + 랜덤 포인트",
       "mall": null,
       "price": 109,
@@ -572,6 +561,17 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-18T15:31:56.000Z"
+    },
+    {
+      "title": "국민카드 1만원 결제시 7천원 할인 해피앱 쿠폰 (12/19)",
+      "mall": "던킨도너츠",
+      "price": null,
+      "cat": "쿠폰·상품권",
+      "link": "https://bbs.ruliweb.com/market/board/1020/read/110016",
+      "direct": false,
+      "source": "루리웹",
+      "sourceId": "ruliweb",
+      "date": "2026-12-18T15:18:17.000Z"
     },
     {
       "title": "스팀 겨울세일 시작 (~ 태평양표준시 1/4 오전 10시)",
