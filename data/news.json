@@ -1,107 +1,143 @@
 {
-  "updatedAt": "2026-12-20T09:56:10+09:00",
+  "updatedAt": "2026-12-20T15:17:43+09:00",
   "topics": {
     "coin": [
+      {
+        "title": "[시세] 도지코인(DOGE) 반등 뒤 제자리…0.0516달러 넘을까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82QmxwRlBkZ055bndBVGp5TjVwUmxTUEJxd2lIT3VvUV96T2lPaEo0RjdGVEdydXF3bXBzWXV1Q3BfcHNpWWIyWkNR?oc=5",
+        "source": "코인리더스",
+        "date": "2026-12-20T06:09:57.000Z"
+      },
+      {
+        "title": "[시세] 비트코인(BTC) 4만 6,447달러로 밀려났다…ETF 자금이 가를 반등",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Rd1BHM2NJRFluRDg3Z0hpUm91T1dtRS1lQlRoV2FyOTZ1Y2hGWE5fUGVqek9IaDV4S1VDTGkwZWZINnZmQU9zVHRB?oc=5",
+        "source": "코인리더스",
+        "date": "2026-12-20T06:08:30.000Z"
+      },
+      {
+        "title": "[시세] 이더리움(ETH) 1% 넘게 밀려났다…1,545달러 지킬까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42VDNpSlMwU3dNelJ1XzVYX3NVNGZ4bmxBUlFEWmpFTnpsOV8xNHZPbk85emNIMTNiMi02dnMzZ3NLQTl4eXVDXzNB?oc=5",
+        "source": "코인리더스",
+        "date": "2026-12-20T06:06:58.000Z"
+      },
+      {
+        "title": "[시세] 시바이누(SHIB) 반등 반납…0.000003296달러 넘을까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNWUo2N1dIWlFVTjJsajh3dmlmTUFpakxEVGtERVRVNnNIcEVic3I2bG9wN3Q1cXlHYkpZazcwbno5LTFPR0tBZFRR?oc=5",
+        "source": "코인리더스",
+        "date": "2026-12-20T06:02:52.000Z"
+      },
+      {
+        "title": "[시세] 카르다노(ADA) 3% 밀렸다…0.1335달러 되찾을까",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vR0hTZFhMTVhiUWtlemxHemw2czB2MURPN216OWwzVm40amNHWGtUSHlRQ20wLWhhZmtUUGxVQ055TnZVVUQ2TU1B?oc=5",
+        "source": "코인리더스",
+        "date": "2026-12-20T06:01:19.000Z"
+      },
+      {
+        "title": "[오후 시세브리핑] 암호화폐 시장 약세… 비트코인 46,573달러, 이더리움 1,547달러",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12cVV5Z0dzZ3V5NE9zR2pPSnY4WEZwYklzWDd2c2NhNVg3akwzY2UxQTdrcmtIYWhsWXpycDJ5TGt2UDV4a3l6LVFaZ2F6SUZsZXNjSjFjNkbSAV5BVV95cUxQbXREMkw2RVlpcFVTN0NtNW1ILUkxTG9ST0JnRG4tWjlxdkxMaFM4SzNQb1BqMGhmWWRoN0h2UTBqaXhoZTFuVUdGeGJUQWJOTlcxTHZUQWY4MUZxaUZn?oc=5",
+        "source": "토큰포스트",
+        "date": "2026-12-20T03:01:55.000Z"
+      },
+      {
+        "title": "[12월 20일 코인 가격] 비트코인 0.46%↓, 비체인 10.81% 급등",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96TGhScXdIZmNUbVViTHZ0dEk1VjVOUUFJc3NqaVFNZ19iTlNGV1MxVElfOG52ZTlyZmV0aDZ5WFIxaXA5OVR6UVdnNXRpT0R1bkdWR2VVcUxqek5nNUtHMUVUdlhtWXRr?oc=5",
+        "source": "IT타임스",
+        "date": "2026-12-20T02:50:18.000Z"
+      },
       {
         "title": "[시세] 라이트코인(LTC) 4.97% 상승…43.77달러 지킬까",
         "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WcUgzSjNBcl9pSWxHVzJXV3BpckFaaE1pWEQwYVhDZG0yempCVXl6eTRPX3Y2Vno1MGdkRWpmSVIwQmV6YWhnZEVn?oc=5",
         "source": "코인리더스",
         "date": "2026-12-20T00:14:37.000Z"
-      },
-      {
-        "title": "[시세] 펌프펀(PUMP) 선물 돈 몰렸다…0.0029달러 넘을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsSnNQSzNMNnhOUExOUXJuS1g0MFlqTUpaTlRjVFpZX2gtYzdzUXZJOVJRNGd5VzhsQ0QxS1lFSjFQSXBLbnloWVpn?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:13:13.000Z"
-      },
-      {
-        "title": "[시세] 모네로(XMR) 5.98% 반등…380.79달러 선",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50RUZaZnhaTUJYT1phMGJteEJWX2hycHppbWdJbFg0TmNEMFdPajhrSFlsbmNBQVFGNWoxZjdJYW9BMFlkLWNxc2Zn?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:11:48.000Z"
-      },
-      {
-        "title": "[시세] 시바이누(SHIB) 반등…0.000003399달러 넘을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrLVlpeHIwYzM1V3FzeEJhQjIwOS10OVEzcUpTQzdGYkJIZVpGcmNJODF0RktmWnRFT0M5RnNUNTBxNkFucl9wWXF3?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:10:26.000Z"
-      },
-      {
-        "title": "[시세] 카르다노(ADA) 숏 청산 타고 반등…0.1359달러 시험대",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IdEFnQTh6VDFCcWFsM1VJejBDM2hRYk0yY0p1bEFRNk9Qamx4WFFpak9FV3VwdUNhNWx4eC0tcG0yRGx6czJjczFn?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:09:00.000Z"
-      },
-      {
-        "title": "[시세] 비트코인(BTC) 숏 털렸다…4만 5,000달러 지킬까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wQW1zanpmRkwtZmRLWXh6VHRaSUpKYkRDWXVJdUVIN1BjOWhDMVRGRDdoeWJMamIxRW9Jd3ZQb2ItSl9NRjNiQkRB?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:07:41.000Z"
-      },
-      {
-        "title": "[시세] 리플(XRP) 3.02% 뛰었다…0.7932달러, 시장 반등 업고",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBCdTJrdDZRQnYtcjIzSGRFM1RGRTRXRW84aE9KOEI1Q1FzUVBXZndXNllwaWRSeE9RYXZldzNqVUQtSU54TGlFV2l3?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:06:15.000Z"
-      },
-      {
-        "title": "[시세] 솔라나(SOL) 4.46% 뛰었다…64.26달러 넘을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KT0xUcXpmR2YxZ0JNN21nNXlIWlNnSlNYVEZLTVoyLThsSlVsaEtjdDI4LUFfM011Mzh4OTR1WXFKNHFxQ2hpN3BB?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-20T00:03:08.000Z"
       }
     ],
     "stock": [
       {
-        "title": "[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nYVM1cU5CNnZncTlRdG9Ibmd6Rk9QVWFjLU90YVVTRlZjQ0E3WEY3cHhpV1l4alo4LU5hV3ZzTV9OVWNMRmZ5OGZFZ1A0UUJwTUx3bE9zUFJlMkU2VFo0MGxhaG5WQXduUTRGS1RpZm5Hdw?oc=5",
-        "source": "톱스타뉴스",
-        "date": "2026-12-20T00:36:42.000Z"
+        "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUzRLLVdJWEdRYW5UMDhJQVFHV1V0Z0NyZnoxaFVNQVBUTjh6NmxBeEktVXdLbWZYRlNLT0tDWEF2aUJsQzNSc0N3aVFMU3NLMzFYMGtzMVdWekNNTHNFb1BqN1JaWXND0gFuQVVfeXFMTWwxeno2SE5fRmQtV0cwbXIySkxrbzg3RndiM0thbHVodFcteHpqWDc4MXVTRjlOckxrMUVaZU1Dejd6TFJONGwzM3BxaHdJSmNpVDBFMnZiMl9aQ3ItNWNaeXpNcTBtSFN2RTkzOEE?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-20T05:29:47.000Z"
       },
       {
-        "title": "코스피 외국인 11거래일 매도…산타랠리 기대는 뉴욕증시만",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHpFaW56WG9fMWptRDZtbE5QbU1KMjZHVDlNQ25lakRzcGtpVTFucmp4TktkY1ZSaFpHZkIyVUFxVXcyY0MxM3ZNVnFFNS1scWN3SW9iT2hQalRkZ3JqYWZ5REtFZXMx?oc=5",
-        "source": "자본시장뉴스",
-        "date": "2026-12-20T00:35:00.000Z"
+        "title": "5100선 되찾은 코스피, '산타랠리' 올까…韓 수출·美 물가 주목 [주간 증시 전망]",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54MmJKMDIwY2JYTElNSTQ2MllReFZLbGFCeXE0NWxtMG5DcUNfcUpfMHNDQVdHUkxzV2dWQWRhQW9TSUgyQzNyWVVHRnlReDBTMWRRTTNhVjY2QQ?oc=5",
+        "source": "파이낸셜뉴스",
+        "date": "2026-12-20T04:20:12.000Z"
       },
       {
-        "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
-        "source": "디지털데일리",
-        "date": "2026-12-20T00:00:00.000Z"
+        "title": "외인 매도세 주춤한데…코스피, 반등 넘어 '산타랠리' 탈까",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xcEI4bk1uandWdVpoN2pHM1VoOFVIVUFsck8wZzJQMmtnVVljSzNNRE5GMVFMb3VPbWI5Sk4tQ1lwWlROYWVsc0EybDNTTHdENG00NHVVQWo5SEZQdHB3NVktWV80Y2E4Ulo1LThTVUY?oc=5",
+        "source": "신아일보",
+        "date": "2026-12-20T04:18:52.000Z"
       },
       {
-        "title": "[증시전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iRFVfVU4zcE03andIcGxJbDIwdWlpbEU0UWdkbDJXUWdYd0ptUU1lSEhfdlJiV2NqY2otUzdpTWoxMWRQMlhPbl9NQlVxd3Vaalp1WDVwaHc5dFdCVTVzaGVYMDkxalpMZlNsRXp0YkNTblk?oc=5",
-        "source": "디지털투데이",
-        "date": "2026-12-19T23:52:07.000Z"
+        "title": "코스피 기타법인 순매수 90조원 전망…자사주 매입 역대급",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXbmtIZjJqbGNibkg0b0tkVnhFNjJXV1ppR3VoWjZsMU9vTmpIWGNvbWRDaXJNcEN2UXNHRWZOSC1ydUtOZDBub0R5Zm5ZclUzUTVfbGRqNGtOTElBa0tzeUVUcE9qSlN5dWhPRnB3ajPSAXRBVV95cUxNdW9FUHdVVnVxN3FOZjM5TDFXX25fcVFRUHZOOEg0YkNMVVdvQUNnUDhXRE90SnVNRHFKYmUtYlZ2MmFaSERLbEpybXloM1RXeFIwblN0LTZMWWtCQ1ZpalBjVnRLMXVLT1BZdS0tcXJoRXNwbw?oc=5",
+        "source": "산경투데이",
+        "date": "2026-12-20T04:04:56.000Z"
       },
       {
-        "title": "[2026 증시 실록] 4월호 국내편 | 코스피 한 달 30% 반등…휴전 기대 위에 '57조 삼성전자'",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ibkd6NThrZDhWRjNoV3dDZS1rc0FFc05CdFQ1eVZKVk9XOXZpQlkwNTBhTWlWb21zS1JJTjNlUERYSHpSWGVqc2ViUEdQZjA5SGdsYUpodzUxRmVyYTdIMg?oc=5",
-        "source": "https://www.theconnectmoney.com/",
-        "date": "2026-12-19T23:15:00.000Z"
+        "title": "외국인 12조원 매도 공세…내년 코스피 반등 최대 변수",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQb0oyZkZIYndJNURqWG9JdklCNmhLT2xoSDYtYzlUcjVOUm51OWk0YzZmUUlTWU51RHZjMjFhWnYtbjZpWUpoR0JGQWNid2c4VUtqTlo3Ry1zUmZBNlUyTzdSZmx3UHpDLVAyZGxLbGjSAXRBVV95cUxOTFhKbzN1RGhOVlpKYUJlaXpzYWxyY0t4NUZESFUxS1MyTUNMdU00QlpGbEpQWkpDWmZwQWlhV3piRGthTjJKeWhBZjdYelZ4djdRSGFFdXFNVXRTUVRIdUhlZHhLQ0ZpemxIVjlIbzdMWTJYMg?oc=5",
+        "source": "산경투데이",
+        "date": "2026-12-20T03:29:43.000Z"
       },
       {
-        "title": "5150선 회복한 코스피…연말 ‘산타랠리’ 가능할까 [선데이 머니카페]",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wTW5EaHE4UEktM0pQbzJ1ZEMxTzlhNTF0YXBsS0djLUNxRWdPSlNNTmhoTE1wZkw4ZUJaRTQxblhXUVQwZWRpbFR2SVFEZHA1cmfSAVNBVV95cUxNTV93NFl4WXNjN3ZYZV84dDhOVklKbU44VzEwWTRkRkRhTmFDenFWbEVqNDdrMkx4cFc5QjNQaHBKa29VZkptNTc3UjJOSzZ6T2s5TQ?oc=5",
-        "source": "서울경제",
-        "date": "2026-12-19T22:00:02.000Z"
+        "title": "[주간증시전망] 성탄절 앞둔 코스피…美 물가·외국인 반도체주 매매 주목",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYlk2b2ZlQnd0TnVsUGtBMmRUNzFkQjU3Z2g4ejM4WFlkQ2JTZjhQb0dBZEI4MXA1cEh3cVZLNEEzZ0ZUbEVWYXhMQ1RrcHg2b0tnVHlTVlM2dw?oc=5",
+        "source": "브릿지경제",
+        "date": "2026-12-20T03:14:00.000Z"
       },
       {
-        "title": "[주간증시전망]굵직한 이벤트 넘긴 코스피…뒤늦은 '산타랠리' 펼쳐질까",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FSTJwMy0tLVZoTnFXMW50MTk4NmxDRzhHMjAzajljT0xBU0FKb242SS1LWjF0cUtQcDE3Q25Ra2hYcmhray1WMTlmYVdVZm5hYWZPVlotcjFTcVJmQThmX9IBeEFVX3lxTE9pTEhxZVE1ZnJHWlRyX2dmTHc0eHo5bnJuUWp3dFpFR05YR1M3TkJtVXpuRVo0MGVOeVBGeHI0Y0tDVV9uVk40YXRxS2FyXzM0d1VCbXdSeFp2Y1UtOUNNaFBGaGl4Uk1DcUc1cUtRUzRqdXVtM21WcA?oc=5",
-        "source": "뉴시스",
-        "date": "2026-12-19T22:00:00.000Z"
+        "title": "[주간증시전망] '산타랠리' 시험대 오른 코스피…한국 수출·美 PCE 주목",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG84UFN3aXFkV0JuMFRXTF9FOG95QU9oTDlrbjZKYUlCYkRhUFlzVzY3RmZrTC0tLTVRa1RnWnBQTUtGTURhejJmUDN5TXIybHQzb3hKNFQ3dl95RHljeTR4T25WeE92aXNzS1dyZk1BVVg2VlRteU42MHZkLUx2STB1UQ?oc=5",
+        "source": "글로벌이코노믹",
+        "date": "2026-12-20T03:00:00.000Z"
       },
       {
-        "title": "지금이 저가매수 타이밍?…코스피 4800~5800 [주간 증시 전망]",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdkpNQzlzMDhvOVo3c25CN0pUdGxHM2NzelFja0p0RExnRmdxRFlpcldQVWNFUUdNbWhvYThpc1NfenAwcDMybjJ3ZGl0MndkXzAwTDM5Ymp6SGx3bmxnUG96WjRNcDl6Q2ctejVvMTh5SkZmQTdOOG0wdEdJSmU1anJVWVozUVRpclRneXc1RE9OaHRoOGRpUDFRRWNZdldHRnRiczcwbW5tb3lhTnZYdGhLRlBVWWR0Q2pxejVSb1p2U1ctQWFWQnlXSjZoc2ZUcTZIVS1oNWdVSGtyZnVlYmJpcmp4VkdtQi1qMkh0bklCY1ZVeVBvdA?oc=5",
-        "source": "데일리안",
-        "date": "2026-12-19T22:00:00.000Z"
+        "title": "[주간증시전망] 산타랠리 기로에 선 코스피…외국인 복귀가 관건",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNjRVR1ozQkc1dWRrUlFiaVpBOTFNOWNpNkJFbG1YbzU4YmNwZkZRZVMxY05GT3gzUXVpcG1JcGJpanRIMEV2ck9QQ2hfTWZiT2FucWVmTXJpMVRqUHNSTTFkWDRiLUl1?oc=5",
+        "source": "www.ebn.co.kr",
+        "date": "2026-12-20T02:38:48.000Z"
       }
     ],
     "kosdaq": [
+      {
+        "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zYmRRNS11MlZTRTVkWG9rRWpMYlc1TEpSMUEtNlg5RHdVUUNvNzVKRHZUSmNqZTFrS3Y1NTltdHhQQ25MZFp2aDJ6VEZDTGhoanVLd1RsMlpqZGY1UnpvTmlwWnhFVmRaWmVXUjhQRmg?oc=5",
+        "source": "연합인포맥스",
+        "date": "2026-12-20T04:00:00.000Z"
+      },
+      {
+        "title": "기관 '올릭스'·외인 '심텍'·개인 '로보티즈' 1위 [주간 코스닥 순매수- 2026년 12월14일~12월18일]",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lR2NfTW16VUJJUDhQbjgxTmJfazNaQmdaUUtYRXNkZk1nY0VDZTdJSHV1cFBaUjc2ckNNc0R0OW9VMDNYeThhbjI5TkV4dTJRWF9WRlRmbUNYOFVHZldWTDQ2YU52UEgtQWVqOUxudG1jUnFnclZRLWstZw?oc=5",
+        "source": "한국금융신문",
+        "date": "2026-12-20T03:00:00.000Z"
+      },
+      {
+        "title": "외국인 6조 매도에도 코스닥이 이겼다 (보안 + 로봇)",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3M1dWN1czVaQk81anpjbUlhc2tRcmJLRkxEcDduaG1xUVRfQnZha2JTZkJ1UXhvLUpHRzg4N2NlMEFhVUo0UWxEMjNaVVpjWEdOaDBvZm1tQW9OLS1kNmNaS2JONGpGM1FxYUlndUFjc1NFM2puVXBhY1JsdHB0RUJ0SQ?oc=5",
+        "source": "네이버 프리미엄콘텐츠",
+        "date": "2026-12-20T02:41:00.000Z"
+      },
+      {
+        "title": "코스닥 거래소 독립 의견 나오는데…자본시장위 살펴보나",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWjlqLUdxUUNGN2w1OXNKV2xfTjF1WmNuM3dTV0g3dUY2a0FnRmNOS1h6VThoMkpubVRXVzhOMGRSSFFROVV1RGVSam12aFRDOWF5NHl1Z1RzZWliODBFdkQ2TDhXeUJz0gFuQVVfeXFMTUc4c1Q1cDBvak1DMks1OFBZeTNldUxZM01ULTFjc19NWUlYUW1jS1pSV0UtZ0lVWHpzMkFfMW1WWEtjSUQ1djMzcEJFS1p2RkxEaWlMWDRKTXA3d1J5U2MzR1o4SFhfVHRoNHlHREE?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-20T01:31:29.000Z"
+      },
+      {
+        "title": "한 주 수익률 상위 5개 ETF 뜯어보니…코스닥株 주목",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rdzY3RXRTUVcxNU80ZkxuWHZXaXlpUXctWEIxQVlHZXNQT21peFV1SVpQQWFqR09oTXNRRk45YTdocE15V050T3VMd25feEdLV2pRM1FUR0dwTzM1TXdhNS1XMTdHeGVTRFpvc1h2dEVvVG8?oc=5",
+        "source": "마켓인",
+        "date": "2026-12-20T00:56:22.000Z"
+      },
+      {
+        "title": "한 주 수익률 상위 5개 ETF 뜯어보니…코스닥株 주목[펀드와치]",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTJfVkxzNVlBQTVqWE9sRExEbmRmcGQyek5BUXNCT20wdlg2SXpjVXdJdE00Y2kwOGgzYy1jcWxBWVpOcWJhZHBFem5UOG1jS2xKR3J6VlpCSURzeVJMWmtFS2VDOEpXVmgyOVhvN3BrYXhnOWNVY3Nic1VfVmZqSg?oc=5",
+        "source": "이데일리",
+        "date": "2026-12-20T00:56:22.000Z"
+      },
       {
         "title": "인터엑스·데스틴파워·엠디에스코리아 등 4곳 코스닥 입성",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWdy02amZQdG44cFVwSVpySFdrNjYtc2lpS1JnbXhfM0UxcGZ5Rlg2V1RzMjlMNGxjaENLTV9qS0hINzA5RVY4X3Nha1BpMDFHSVhXTk1IVHJNb1hKcHJfbW96YzFDMnF4b0FZYzdfdlNJLVk?oc=5",
@@ -113,45 +149,33 @@
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3hyN2wzZndWN0l2dXJEZ2NzQ1FJYi1IaXNKRld0VWFEUkhqeTA4RjUxWG9KNmZSb1NYN09TM1loZjRialE3ZVAwal9lZzRzNTdTem13N1ROSXBVODh6NGFpT0l3bENyTURwVi1HQnFBbkxtendTRlh0NWZIUWRiMQ?oc=5",
         "source": "이데일리",
         "date": "2026-12-20T00:00:03.000Z"
-      },
-      {
-        "title": "[이주의 상장ETF] 데이터센터·코스닥·은행채·회사채·나스닥·메모리·S&P500·코어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mRURndF81Y2pIbUY0a0xxYU1QUENGMzNxLU43aFdqSFZBODk4RUZDWDVXYllUbVRiZVFOR3hkXy1VanRPX3RCYXJMMUJmc0phUGdyR3oySHFTN1hLdWVCYUpfb3Jya3AwcUlvZk9PT0bSAXRBVV95cUxOOF9uOXo5c0J6SXV4TGQxR0dDcmNiWlBRNndNNWdoQWNEMGFMMHNfQmRqZS16TjB5cnVuaURRSzVmUmxJT2ZRODg5WnFEbVY0ZEVBSXpwakR6MWl0STFfQ3lucG1CNFZ6bUdWQ1BsNWRKcWhQVQ?oc=5",
-        "source": "IT조선",
-        "date": "2026-12-19T21:20:00.000Z"
-      },
-      {
-        "title": "코스닥 새내기株 다비오, 상장 첫날 80%대 상승",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBNGdKdndKSHIyYjR5bThsNjE0N3RXZGN2cXFUQ191cldqektaMDNNOFExS2l5VFFNb05GSEJaRUw2R2ItMGd4cWFUakVNRDU5ckJKeFZiZ1RpaGh3UnZzaVN5dkcwSXlo0gFuQVVfeXFMTmNsMmFxQ0JFQkhSX01qbnRSYnN4US05b1RlSWZUOVJPUWlvLTNEV3dlNnZfTkxWWG16N2JGWjVZV3FtbFM1QVpSQUswaXp4UGkxZGFDUU14aE1zMVF4MEU2NDBpZFEtYUh1LVo4dHc?oc=5",
-        "source": "머니투데이",
-        "date": "2026-12-19T09:05:36.000Z"
-      },
-      {
-        "title": "[마켓360] 외국인 코스피 11일째 매도…코스닥엔 매수",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aN3dvQ2Jaa3NTMUktSG5RWUFGVVJ0RDJ3OF8yRGtNYUF1ai1xcHljd3pWRmp1S0MwWG5vcmd3VHBGV0tmLTVzNFdRTWt2eXI1b3ZsSmJHbjdxUXhNNUY0bWFIOWc0YUV0?oc=5",
-        "source": "https://www.newsphere.kr/",
-        "date": "2026-12-19T07:35:32.000Z"
-      },
-      {
-        "title": "내주 인터엑스 등 4개사 코스닥 상장…3곳 공모가 희망 범위 하회",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFZNVlZDM0RfT29DR1BsX3p0YXZUOVBjb2pvejA0ZjFMV1g4a1pRMWdsaWlwVUhrcHlqdXBlS19sOGo5T0NoQmVsaXlxLVFsNXFUbEN1MmpRUHVOMXI4NkFGRzM?oc=5",
-        "source": "서울경제TV",
-        "date": "2026-12-19T00:50:57.000Z"
-      },
-      {
-        "title": "성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xdVJieGFqOUlkZm1MQk40S002UzFlQ1g4RWhfWVNUVFpZT192ZnpRZUU2d0h4endNS0FUMkU4UThLYTlFdXlCaENTam9MWGk0OFNpXw?oc=5",
-        "source": "이투데이",
-        "date": "2026-12-19T00:00:00.000Z"
-      },
-      {
-        "title": "코스닥150 커버드콜·AI 반도체 등 ETF 8종목 22일 상장",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rQjUtZktmbENpdTB6Nm1xVTJiXzVPbFM4aUZBNVcyUnRmVDhMcGN3S0hQbmMzTDgxcHBuV1RnUVJDYjk5Zk9CbE8yUktiZmIxLTBwUm02SE82X2FJZDItTHdsUWppUXF6ekxlNTlsWnM?oc=5",
-        "source": "코리아리포트",
-        "date": "2026-12-18T11:41:21.000Z"
       }
     ],
     "fx": [
+      {
+        "title": "[주간환율전망] 네고 물량에 눌린 강달러···1330원선 하향 전망",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUUY2Yk1CNXpNTW5fcU5UdTgwNFVfcFplUEItaUQyb2IxMVpodWlwWVpIRWpHLWtjVTlvWlJ6WlNFQ0hqRC1BM3JaS0ZMa19hYldmaV9tVUdYNllMZExNcDBXOEdDdmVIR1E?oc=5",
+        "source": "서울파이낸스",
+        "date": "2026-12-20T05:00:00.000Z"
+      },
+      {
+        "title": "외환 전망｜1340원대 환율, 美 연속 금리인상 시험대",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMY0FpSVJNbDFTVWx6cEpuS2ppLVBvanFUQUZHNTlidFM2Vjk4ZkJHaXp5cWwyMlhuMVlZZ051OWtyUDYzSDlGSjl4TXU0bkRKSVdEVVR4S2lqYXVNbkFRbmRJX1B1MVBsZmc?oc=5",
+        "source": "OBC 뉴스",
+        "date": "2026-12-20T04:30:50.000Z"
+      },
+      {
+        "title": "\"달러 약세에도 원화는 2027년 추가 약세 유력…반도체·신용이 변수\"",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3TElsSWZ4Z09BQnVZbmNGdl9NZDVrenNTTm9TSDhmT0kxTm1raXNMMU5ha0FLMWxOdGdrd2x3bHJGX2FhaDdsSWJZVXBtaVNtblpvSU1ZUVkyRHhVRUFBWtIBeEFVX3lxTE5LOC01LTZUMC01YlJqR3dEZUJwRUY5UVlhaGpkQnBkUUM3dXZPRzhSQ1lSOFpYMWl0cmNVdG1wWi1IeHpGbl92d0lIUThHbFd1dExkZXFUTTBDdURWeWxLZVgyM1hHa1FRdW55bV8zOXhTQ3ZaM3locA?oc=5",
+        "source": "뉴시스",
+        "date": "2026-12-20T04:11:00.000Z"
+      },
+      {
+        "title": "원·달러 환율 출렁인 이유, 美 증시 펀드 하나 때문이었다?",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUFmR2JucjVIN09VVUNiSHFCdndkczQ3ZU5YWVMyYUhvdWZDazR4dm5zczNES2NnY0VBb1M5WG5FLTVmNjMwWmo2Rk1rWWI0TDJEanRBbkx3NUNKeG80Wng2cXkyQkFzeV8xcHJVOG1YSGF0ZDR2NmxZeU5pRXFmM0xiVEhSZTBSMDF3?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-20T01:05:25.000Z"
+      },
       {
         "title": "일본보다 저렴해진 면세점…환율 하락에 내국인 발길 돌아온다",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNXQ3ZTZYQUdVRFNCbjA4czRzN080X0ZMVGhMeDVQc1BJaUFEYVhhd0RWdGpVQ2p4eEVYUmh0ZnNfZ1RsTWtoSGV5cklRa213cmZUM1lqdjN0cEtNVWVZblotOWc?oc=5",
@@ -175,44 +199,20 @@
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdC1JaGFrS1Qzb2RYM1NpVmVxMi1nR2FnSDcxQjY1WlQtQWh2RUZwNS1OS1IwZ1hxbWxRa05acl9kV3BrbTdsaXo4enF0RF80SGc?oc=5",
         "source": "매일경제 마켓",
         "date": "2026-12-19T22:16:00.000Z"
-      },
-      {
-        "title": "1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망]",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09yOE5xVkxadGNBZlZXSnRlcWJhXzVld3RaZ3hRcWZjTF9sYTRyTVVLZ05GemlhWDB0bUh1V3hUckx1N0dQS1dVZU9VVnZsS0FRWXlYMDMwbE9LQUdZVjdQLVBlekdKSll2Y3JQOEZ5QlJBTnJKblBVWmZLSk5fUw?oc=5",
-        "source": "이데일리",
-        "date": "2026-12-19T20:00:03.000Z"
-      },
-      {
-        "title": "2027년 원/달러화 1,300원 내외에서 안정적 흐름... 강달러 하반기 완화 예상",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ST3g1RnNLcUlJYURLQkRTcWtLZVpVQXVGaVNEU0IyQ1hINVFMQWw5N29QcUF4bzc1aFF0V19LbjRCSXJRQmlOQWhuRkp1UXV5SjZOZVRXSUk4NHFfS045djNR?oc=5",
-        "source": "CNC NEWS",
-        "date": "2026-12-19T08:26:18.000Z"
-      },
-      {
-        "title": "[외환] 강달러에 2주 연속 상승…1,340원 중반대",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CdnBTY3dtZi1FQmxZN0VMVUJSTHFBdzExb242cWRSbFRYanNfM1FNTEt2aVlPcnRGQVRMaFZuSGU3OUotLWJ3LVdZc3hzendGajdzOEhnYXh0aWtyNTkzSEZpYXJZQjdKR00wMTRVNVdHdw?oc=5",
-        "source": "KB Think",
-        "date": "2026-12-18T22:36:01.000Z"
-      },
-      {
-        "title": "달러-원, 뉴욕장서 1,340원 중반대 거래",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fV09nVlpnanNQb0NRXzlhNGktaUo3YURhanpVOTNYN2dGZl9pS3NIVW5PaHNNYjU4Z3VXTlBqdXpvV3ZadHhBUGEzNFZZbWZwWlZmb0MyTmQ4Y1dSVVY2V1AyUkFtV1dZdUg5NEMxbFJjUQ?oc=5",
-        "source": "KB Think",
-        "date": "2026-12-18T12:09:24.000Z"
       }
     ],
     "metal": [
+      {
+        "title": "오늘(12월 20일) 금 가격 업데이트: 금값이 3,700달러 지지선을 이탈하며 월가에서 큰 폭의 하락세가 나타났고, 금의 회복력이 새로운 도전에 직면했습니다.",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdzlvWW9kZGdmLWs0WXY3TVBVSVFIbXE3NFNKSGdrbEJvY29FZW5vV0dNYVJpeDR3eTdrdjJ3Z3F6TjZha0NSTlhRdDlDQ0VSc011Q1p2SEtTdVRIMjdRS1paU0ZueldvYm5qVzhHcWxZTmlDdDlwTHoxRXhOUjVNV1RJZkVyQ3k3T00yNVhxcXoxcWVLTzBVTG5aZ1g4bkJsaURiOHRvRlFUVVd5QmdCdjZyOUs3SHFiZ3FRT09VV3k4VElOcG9kS25ZcUxWWjZzNXdYdkhtYWRCZHFyS0YzUHYtd3pYQlpFUmhxa1Vn?oc=5",
+        "source": "Vietnam.vn",
+        "date": "2026-12-20T05:25:13.000Z"
+      },
       {
         "title": "주간 금시세(금값) 전망... 연말 금가격 덮친 3대 악재 정체는",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5abXdJbFlIYXgyaDYtWGxxLW43M3NDbnVkcGVHZWhzMlJ2LU9BczZxdUViUlBMZEZUSlA2ejZRclY2eXZRRHVIRDlBVWczMUhWQ3JFcWJ3?oc=5",
         "source": "위키트리",
         "date": "2026-12-20T00:39:00.000Z"
-      },
-      {
-        "title": "[오늘 금시세] 12월 18일 순금 1돈 얼마?",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaEpFS3dJNlJjMHY0TDZXcjVJX3NuU3Rzak81V0h3OEZlbGJRUzNXNFdleFppYXh6cXUzaTBQdXc4R3JCc2prTVpvbEY5NjBSMVNMVWFiVTdpVTRpSWJrYTJTbWQ2SExUdFE?oc=5",
-        "source": "금강일보",
-        "date": "2026-12-20T00:09:09.000Z"
       },
       {
         "title": "[오늘의금시세] 금값시세 한 돈 69만원…국제금값 반등 변수는 미국 물가",
@@ -221,10 +221,22 @@
         "date": "2026-12-19T23:17:52.000Z"
       },
       {
+        "title": "[속보] 국제 금시세(금값), 4,000달러선 회복…미국 중간선거 민주당 승리 전망에 향방 주목",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lZ0lrUDRPS3VOYVhIRkdRQXJjZTNFREQ0dE95ZkdqUnJDZk5meU1kb3pLekdXQkRiYlg5SktCbzdfLTFxaEdBdjRZdWdpOVVhd1ExUUJEVDdxUy1wY2lPS2x6Yw?oc=5",
+        "source": "CBC뉴스",
+        "date": "2026-12-19T21:16:50.000Z"
+      },
+      {
         "title": "금(금값, 금시세) 18K 14K 등 가격은?…주말 흐름 '이목'",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUZEc254TTl1VW0tVmY2b3A0ZG94UTNLbmRxSURiUjdud0o3bkNTckFFN01MTHdoMmNPcllXM2s0ek45RF80d2RoM2xmRXhoSkhabDdRZ2RGTndUZmtQT29UZmpGdl8x?oc=5",
         "source": "CBC뉴스",
         "date": "2026-12-19T15:00:00.000Z"
+      },
+      {
+        "title": "[속보] 국제 금값(금시세) '풀썩', 온스당 3600달러선 아래로…시세 하락 흐름 속 12월 미국 금리 향방 '촉각'",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NbkF0RzNybzYtX3Nod0QtUnk5aGlsMkFuUENIZHJyalVIbG9oY0VhY3NHQll3Vk1nOVpIRm42czIwdURfNTJOSTVWS0IzX0E1WEgwcWpUSldUU1VQMHhxbjJqZw?oc=5",
+        "source": "CBC뉴스",
+        "date": "2026-12-19T13:21:43.000Z"
       },
       {
         "title": "금(금값, 금시세) 미국 국채금리 하락 속 향후 고용지표 등 향방 주목",
@@ -237,18 +249,6 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00OEY2czRCVkRKSk9vRXFNTGtWNGl5YW5BeXAxOVRXUEREUWQ3bUNxNnNvUnItVXM2ZElmemhVTmpvYlpQaWp3TGZlSkZuTGstM0VCY3NzTnFuYTJsaEpCNVJLLVdKeVhSQy1mSA?oc=5",
         "source": "게임톡",
         "date": "2026-12-19T05:59:39.000Z"
-      },
-      {
-        "title": "오늘 금시세, 금값 소폭 하락하고 백금·은 가격 상승",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PXy1ldGFqUGhVY2ZrRjZCY3VGc2lKa1ZIZG5XN0s0MmRsUmlnYjlVcjBHLVh3UXFFZnN1YjlqQ2g1R054QUNnRTdwNU5fcjBkak12c1liMWpiTGdUV3VEcXVxal91cEJ6THYzVHB1TmN2Zw?oc=5",
-        "source": "중앙이코노미뉴스",
-        "date": "2026-12-19T03:50:16.000Z"
-      },
-      {
-        "title": "[오늘의금시세] 금값시세 주간 결산…순금 70만원 찍고 하락, 국제금값 선물 1.83%↓",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13RU5SQnYtM3JqSjdUeVlDZjNuM2pDeU1YSWdFaDRaZDhMWERkVnJDYnlWRWNudzBzV0FrS2dIdzk3M1kzYXk4NXNuQ3FYQ3p1ZVZwX2xvRjgzY0Q2OFVXRm4wR09meGlqNTZOdEZYV29XQQ?oc=5",
-        "source": "톱스타뉴스",
-        "date": "2026-12-19T01:37:31.000Z"
       }
     ],
     "energy": [
@@ -309,6 +309,12 @@
         "date": "2026-12-11T00:41:41.000Z"
       },
       {
+        "title": "달러당 161엔 뚫린 엔화…美·日 ‘금리 인상 경쟁’에 164엔대 전망도",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wQlRaNkVyU25hcW1pdTVIeDh1aUhncF9jY1VhRGlnWXExTEZzcF9hcVlPZGhEVXp0UVZxelRWX1k3dVRWUVhhQlNxeEtXMVFOSTY2UFVR?oc=5",
+        "source": "헤럴드경제",
+        "date": "2026-12-07T02:22:24.000Z"
+      },
+      {
         "title": "원·달러 환율, 1326.0원…달러, 美 경제지표 개선에 강세",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VVGNzQVM2dURXVGFMTFBZR2ZTZlZuM1lSdkc5TkF1MTczOUJNY0lKdWtKVGhpcld1eS1zOTc3Vl9UNjBhdEc2MDBqX2dkZ20xc1gzRVcxanhsbnJoS05Z?oc=5",
         "source": "조세일보",
@@ -343,20 +349,14 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdklvT0hfZUtvcGM1M3hDVkZKVW94ZnhuUzd5QTF4SEFyWFYzVFd3NUk1bGlsallUSHpTTlp3MmZaOVJoTDZfb3ZtQUFqRHN1M0plMWNaaVBBSG03TjF3QUZxT3NvWkF5R1pHdmxHNXQ0dw?oc=5",
         "source": "데일리머니",
         "date": "2026-11-27T08:00:00.000Z"
-      },
-      {
-        "title": "[환율 전망] 불안한 시장, 한은 금통위에 대한 작은 기대",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eGNPWG5kUHV4Y3ltSlRRaEtpaGxzTlBRWWdwRXZGMEk4bEVfR24xX2tCYVk3VExwYlhMaWIxdTFMXzNOZWd1UktXeEQ5QUtNb1NZV004WWlIRkU1d1FGZQ?oc=5",
-        "source": "KB Think",
-        "date": "2026-11-26T08:00:00.000Z"
       }
     ],
     "giftcard": [
       {
-        "title": "‘상품권 카드깡’ 오해 씻어낸다… 정식 제휴·통신판매업 신고 마친 ‘굿딜핀’",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02eE9qZ3VoNG9UbG1Hc2hNblF2ZThYbThHY3hRRlE0cml5eGdqMjZPOG83WVZVRjdLbnNPYUZqZ3VuWlVwcmZlSkE5dDdFNFBWZDc4?oc=5",
-        "source": "유스연합",
-        "date": "2026-12-18T07:56:37.000Z"
+        "title": "스마트핀, 모바일 상품권 시장 성숙기에 발맞춰 카카오톡 기프티콘 및 금액권 매입 시스템 고도화",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pTl9pY0luNjZ1ZW12dlZJc19FTzdoSk5faFpVdkw4M3FFNmdtaXB6ZFJ6QUt0WjRMclR3WlZ3WmpwVjBlRjZ2dTdn?oc=5",
+        "source": "얼리어답터뉴스",
+        "date": "2026-12-18T04:40:05.000Z"
       },
       {
         "title": "스마트핀, 쿠팡기프트카드 매입 서비스 이용 시 안전한 거래를 위한 기준 안내",
@@ -403,16 +403,22 @@
     ],
     "realestate": [
       {
+        "title": "97주 만에 꺾인 서울 아파트값…강남권 넘어 외곽도 '흔들'",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vWE5xa1FINDlFWGRqVWp5czQwWVUya2lMVDhPWmFyTnE3OEM2cWxxR1FzNEppSDZ5Y2RRanZYMEthZnp2cHhvSjdHdDJ3Sk52WkpxcnNoVFU0d9IBVEFVX3lxTE02OXlzUGxhT3lqbV9hc0hwSDA4RWNIYWdrODhrcjFXQ2xySThHRUQybFdLMFZWanl1T2dFOWQ2VUFRV2tINUowRlRQTXFNcjZCR3JvNA?oc=5",
+        "source": "더팩트",
+        "date": "2026-12-20T05:32:37.000Z"
+      },
+      {
+        "title": "대전 아파트값 올랐다는데… 웃은 건 서구뿐",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53Sk5nVmNudG1TdkVxSl9XZk5URDBfNUJ3aHFIa19PUTZqczJ1dHgwUmRXVWthdThnLUlsWG5BUmhZcnl6d1A2SDNlRDFieExib05zazNLdEs1MnVIOEFiYTRCd0N5a3FJdHRfTW5kWnNEZw?oc=5",
+        "source": "굿모닝충청",
+        "date": "2026-12-20T05:19:27.000Z"
+      },
+      {
         "title": "서울 아파트 중위 거래가 9억원…압구정 현대는 97억원에 팔렸다",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XWWpqczB4cXptQW9LUHNBZ2lfNEZjM2FzWkxaWTlFOUh3ckNhcUY1bjdaT2tMMGctVmJNSHQ0V3dmUzY2aTZOTFdVcHJ3cjZtQmJBQTIzOHlMbEZnRk9SNHNnXy0?oc=5",
         "source": "베타뉴스",
         "date": "2026-12-19T10:42:39.000Z"
-      },
-      {
-        "title": "재초환 부담에 은마 30억 깨졌다",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14a0ZoU3JZTHhfVmNIMVZreDBBWmVHVlJvTmN2dHhfdTZ0dWxvbDFHb2lrNFZKZHpfZmpHbzlxRHY3UDBxSHRZUWl4ZHdxSXg0SXhpWEhjYmNJSUdQU1FtcdIBeEFVX3lxTE5KNlhPT3JMMFpISnkzMnl4bUVma214MnJzVXg0eWdiOExicVhvb3NsYlZIT0hjdWYtSVhfZTFfWndKWk9sMjJLdTBadWMxYTRaOEE2UkpIQW41d2JLaV82bjhCUzF3NlFGWDJfbjE4MmFfM1k1LWRDbg?oc=5",
-        "source": "뉴시스",
-        "date": "2026-12-19T03:00:00.000Z"
       },
       {
         "title": "다 올랐나?…서울 아파트값 하락 10개구로",
@@ -427,28 +433,22 @@
         "date": "2026-12-18T15:00:04.000Z"
       },
       {
-        "title": "집 고를 때 ‘지하철역부터’⋯역세권 아파트 인기 여전",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZF9feW45cGU2UlpSTGRNWG1lMEYtWWRBaDdNQzVSSGllYl9Na2ROMm9oMUN0LVZJYzhwUlBDcjdwUGgyd2U0T3JwR015QUhlSXhZMQ?oc=5",
-        "source": "이투데이",
-        "date": "2026-12-18T08:00:00.000Z"
-      },
-      {
         "title": "하남 감일지구 아파트 시세와 개발 전망, 감일2지구가 가져올 변화는?",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHenFjQzZ1SGFTa2ZBc0w1VjFOUmZHX1hONzFrLTlER0JoM1lqWWNtZnNEZWJ2QWpGVW9jTDFwRDVQWGxtUTJ0anE3cEdfalBtVWc?oc=5",
         "source": "네이버페이 머니스토리",
         "date": "2026-12-18T06:25:23.000Z"
       },
       {
-        "title": "전세 줄고 월세 뛰고…전국 아파트 ‘월세 100만원’ 시대",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5laDBvM0ZvOG9hbGxtV0F6eFMtVDlpeFJvS3p6VXVqcDdHU1pOTmFyLUloS0JBOXJEZXlvRUFOcmw4b0RvX0hVb1R3LVhRUmlkdDNOeHU3U2FLMkpUaFd3aG1FRzNXREdPUTFOTUxuQQ?oc=5",
-        "source": "시사저널",
-        "date": "2026-12-18T05:54:41.000Z"
-      },
-      {
         "title": "\"이 정도 내려야 팔려요\"…반포·압구정 '급급매' 시장[르포]",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tLU5RQnVXZlBqcGJnNi1VOGE3M0p3T2E3V0NTSVZUZEZNSVFZajQxXzM5U3RzbFBiR2xkNmwzWlhteHVFbXhPZzR4cw?oc=5",
         "source": "아이뉴스24",
         "date": "2026-12-18T05:00:00.000Z"
+      },
+      {
+        "title": "압구정동 한양4 84억원 거래…2026년 12월 16일 서울 아파트 실거래가 [MAI부동산]",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fUUJ6Vi1VV0ZxRXRVak44NGt1TFVQOTd3ZE5JR3FpMEpIWlR5QnduY3JGS2picUR6WHNaaXJodUJIajV0SDBCcTdpd0R1a1I4S3ZCZ3hJa0g?oc=5",
+        "source": "매일경제",
+        "date": "2026-12-16T23:56:15.000Z"
       }
     ],
     "lotto": [
