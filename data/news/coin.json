@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-23T06:28:12+09:00",
+  "updatedAt": "2026-12-23T11:18:09+09:00",
   "topic": "coin",
   "items": [
+    {
+      "title": "양자컴퓨터 공포 걷히자…비트코인 4만7000달러 회복세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRcjBqS3BUQnZ1RFpZZFUxQ0ZTaHhKcHM3UWRHQ2FNQVRNYjE0U2lHT0E2ZTBFbmtJZXpSRjlSRVAzdEdaeTdjTGRXUUdZbnNWYkY1elhXajQ3R2tmRTdYbUpzSXBxOG50U2c?oc=5",
+      "source": "nbn 시사경제",
+      "date": "2026-12-23T02:02:25.000Z"
+    },
+    {
+      "title": "Folio 시세: FOLIO/USD 달러 가격 차트 & 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NcThzd0kxX1pGQW9UQ3dYempQZXdlQkl4X2VKYVdzSXFfaFhJYTRFQ05PTmkxSFJwc2kxLUc1UkpKVmhjbS02UTBwU3VZVFhKSnM1aW9fYk14T0Z1OUF0X0wtaw?oc=5",
+      "source": "Coingecko",
+      "date": "2026-12-23T01:25:03.000Z"
+    },
+    {
+      "title": "[시세] 오케이비(OKB) 4.13% 뛰었다…77.98달러 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wTEl6VWdqeUlXRzRtVW1jaWZDeXJ2LW1KdlViTnMxOWZnR2ROSDRrX3cwVS1RUEhGdFdJUFFpdDRQZmE0RHVyVUhB?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:15:55.000Z"
+    },
+    {
+      "title": "[시세] 비트코인캐시(BCH) 4.61% 튀었다…173~175달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2bEE5OVYwcG1PeUlHQzNLTFNnelp1U3N0XzVzZjJBZ2dUVDFQRkk1bG94N3R0bnJ5VlhGcTRySW9iclgtb0ViMk9B?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:14:30.000Z"
+    },
+    {
+      "title": "[시세] 바이낸스코인(BNB) 4.48% 뛰었다…460.97달러 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zVjZfaWNQcmQ2WWlSRFRiQlRWbHA5bWRwRllnMU1IVG1QZXAtOTlXazMxTzhiQWxGNTE4TE9DYUtqM0ZqcjMxaUZ3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:12:58.000Z"
+    },
+    {
+      "title": "[시세] 카르다노(ADA) 3.29% 되살아났다…0.1275달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zdmZKMUJvNVRqemgydUtpaG1xc1A4Yk5MYnV3Y2dUUzhydWpweUx0dmlnWUJ5UXlmd2RCWEg0V3I4TVJPSVdmRnRB?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:11:31.000Z"
+    },
+    {
+      "title": "[시세] 리플(XRP) 3.34% 반등…0.7790달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nT2tSUWkzOWNhR1J0Qk5CRlllU0oyc0RyT0d2VDlXUEZFNTFTYkUxN1dPTHB4bHhLRHBFUDZjbUpkQ1lOTlVYQmx3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:09:59.000Z"
+    },
+    {
+      "title": "[시세] 시바이누(SHIB) 뛰었다…0.000003140달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMcWVJXzFfb21PUWZqQWdsY2JHRDZjWFRYekZJMTJqeDdfZzZmdTFPVWY3anI1V3E1OE9JSmZQdXdJNm9kNXhtNHR3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-23T00:08:36.000Z"
+    },
     {
       "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 45,427달러, 이더리움 1,482달러",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51TFlUbjJLb1JaY3ZjbkJ5SV9SbEgzYV92LWpPX1lJeDFuNDlETnpZVFVGVVdKQ056NE5vVzkyS2lXVU0xeVJFTU5RU3NGVWFuQjlzR0FsRTXSAV5BVV95cUxNclpOcG9NRVBycTZxXzZ5UzdhVjFJeEpzRjR4UXBrU2xOZzB0cmR1ZlNnSzFuUG1RNHFJYlpnVXA4a281WGtNVGJBQnlHa3R0Q1E1Si15NnJrQUVkU09n?oc=5",
@@ -553,54 +601,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UMWZDVkota1pMUEtHOHVEcGRMdGZETjcwM0ExUE42OVpaamJsR2RROV9NUHFaaDN6T09iTjVsSW8xbUYyenF6TUxB?oc=5",
       "source": "코인리더스",
       "date": "2026-12-19T06:11:01.000Z"
-    },
-    {
-      "title": "[시세] 리플(XRP) 0.7928달러 뛰었다…시장 반등 탔다",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44Tm51cnNUNlRnT2ZXV3o3YnoxSGZITTF1ZXVZVVpsSU1WNHZ4RTdySGp4NlRjZU4xTFdISG1ibVVaTlRWYktGOXhB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T06:09:43.000Z"
-    },
-    {
-      "title": "[시세] 시바이누(SHIB) 반등…0.000003399달러 넘을까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNSzZZcHdMNjBMRVhsZWpuMExjYkd3eF84UFozX0FISllSaGNxSDQ0T25EX0lvNExEanh2aXVlcmRFeHV5TTE4aXFB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T06:08:19.000Z"
-    },
-    {
-      "title": "[시세] 비트코인(BTC) 숏 털렸다…4만 6,000달러 지킬까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBUVc4TmxUajEwX1owODdCaVhXTnlUTDFteFB2T2pNSkJlNmdVSWVna0VwcmJ3azdRRG1FMkhpTjZQZTJlY2JmeTBB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T06:06:55.000Z"
-    },
-    {
-      "title": "[시세] 카르다노(ADA) 6.74% 뛰었다…0.1353달러 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RcUxmeXZmSkdkS2FrZS1Cak1qVmZtNko0T3JFbTBaTnJRYWUxcU4yMjF4YmV0Q1BfS1BGLVpIeXREVVJxS3RPY3FB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T06:05:32.000Z"
-    },
-    {
-      "title": "[시세] 베니스 토큰(VVV) 8% 올라 28.21달러…1월 5일 발행량 감축이 변수",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uWkhtR2FoS3gyejZLTDBhYzF6X0tJcmg4VVBfdDBrMFBxQmt1SzdRc2tTbEtXVnE3dXBQSWxERW5Xem5QNnBxR1BB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T00:13:49.000Z"
-    },
-    {
-      "title": "[시세] 리플(XRP) 1.18% 상승 0.7700달러…ETF 자금 흐름이 변수",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBvWjdtcmZxc2VRd2RLd0FUQ1BCWEhLNHJjaDY0STZybFd0TGl2OVJRUFpwcV96S0xMVDdxZzZ1RlZ0VmdaOThuMGNn?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T00:11:02.000Z"
-    },
-    {
-      "title": "[시세] 시바이누(SHIB) 1.53% 반등…0.000003230달러 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wZ08xZXdLZ1FXeTlza0VTVkFOWFBQaUhWVDZHQWhzQWZBdUtkaWJTeE1ISGhnV0IwcjR0SjVaaDQwVWVtVUNEV01B?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T00:09:29.000Z"
-    },
-    {
-      "title": "[시세] 비트코인(BTC) ETF 이탈…4만 5,680달러 버틸까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVVRNRy15ZE9YTWdLVDNBZWRxYWN0Yjg2VlpER2Zta2V2VTBJbDUyaFNWZFZrVnFCczZqd0hXOXJ4TW5CM0owaEV3?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-19T00:08:04.000Z"
     }
   ]
 }
