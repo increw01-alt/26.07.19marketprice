@@ -1,170 +1,181 @@
 {
-  "updatedAt": "2026-12-25T19:29:20+09:00",
+  "updatedAt": "2026-12-26T02:44:44+09:00",
   "deals": [
     {
-      "title": "네파 공용 프리미아 구스롱 벤치파카",
-      "mall": "SSG",
-      "price": 143090,
+      "title": "(100매) 허글리 KF94 컬러 새부리형 마스크 데일리핏 슬림핏 라이트핏 덴탈마스크",
+      "mall": null,
+      "price": 7800,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758915",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758958",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-25T10:20:38.000Z"
+      "date": "2026-12-25T17:18:00.000Z"
     },
     {
-      "title": "하동관 맑고진한 하동가 곰탕600g 5팩",
+      "title": "초록매실 제로 1.5Lx12개",
+      "mall": "네이버",
+      "price": 16900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758956",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T16:02:51.000Z"
+    },
+    {
+      "title": "간장 깐새우장 2kg 60미",
+      "mall": "G마켓",
+      "price": 22190,
+      "cat": "식품",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758955",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T16:01:11.000Z"
+    },
+    {
+      "title": "DEATHLOOP 재배포",
+      "mall": "에픽게임즈",
+      "price": null,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758954",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T16:00:03.000Z"
+    },
+    {
+      "title": "빙그레 투게더 바닐라 오리지널 900ml 5통",
+      "mall": "오늘의집",
+      "price": 22865,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758953",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:58:22.000Z"
+    },
+    {
+      "title": "포스트 크리치오 / 크리치오 쿠키 3개 골라담기 + 증정",
+      "mall": "옥션",
+      "price": 12940,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758952",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:38:08.000Z"
+    },
+    {
+      "title": "듀얼 손난로",
+      "mall": "네이버",
+      "price": 9900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758951",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:33:32.000Z"
+    },
+    {
+      "title": "2026-12-26 네이버페이 42원 + 랜덤 포인트",
+      "mall": null,
+      "price": 42,
+      "cat": "쿠폰·상품권",
+      "link": "https://damoang.net/economy/84865",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-25T15:31:28.000Z"
+    },
+    {
+      "title": "도브 포밍 바디워시 540g 2개",
+      "mall": "오늘의집",
+      "price": 14904,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758950",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:26:43.000Z"
+    },
+    {
+      "title": "특대꽁치 A급 햇과메기 구룡포 과메기 5미10쪽 실속야채+초장",
+      "mall": "오아시스",
+      "price": 13900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758949",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:20:44.000Z"
+    },
+    {
+      "title": "퍼실 딥클린 라벤더 2.0L 6개 + 프릴 300ml",
+      "mall": "오늘의집",
+      "price": 40174,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758948",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:17:06.000Z"
+    },
+    {
+      "title": "쌈싸먹는김 들기름 곱창김 11g 20봉",
+      "mall": "지마켓",
+      "price": 15840,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758947",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:16:16.000Z"
+    },
+    {
+      "title": "아벤느 이드랑스 에센스 인 로션 200ml 2개+로션 100ml+클렌징 워터 100ml 증정",
+      "mall": "롯데온",
+      "price": 28190,
+      "cat": "패션·뷰티",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758946",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:15:22.000Z"
+    },
+    {
+      "title": "노르웨이 딥스킨 생연어 1kg",
+      "mall": "팔도감",
+      "price": 31702,
+      "cat": "패션·뷰티",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758945",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-25T15:10:47.000Z"
+    },
+    {
+      "title": "캐치웰 CX PRO 매직타워 N 자동먼지비움 무선청소기",
       "mall": "톡딜",
-      "price": 26500,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758914",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T10:16:06.000Z"
-    },
-    {
-      "title": "NBA 남녀공용 앰블럼 바시티 자켓",
-      "mall": "지마켓",
-      "price": 32650,
-      "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758913",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T10:15:12.000Z"
-    },
-    {
-      "title": "낫소 패딩신발 털슬리퍼",
-      "mall": "롯데온",
-      "price": 10440,
-      "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758912",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T09:53:28.000Z"
-    },
-    {
-      "title": "리메인세컨드 원턱 와이드 기모 스웨트 팬츠 2팩",
-      "mall": "무신사",
-      "price": 28500,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758911",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T09:51:20.000Z"
-    },
-    {
-      "title": "자이언트 킹 대왕 등심 스테이크 300g 2팩 + 버터증정",
-      "mall": "롯데온",
-      "price": 17610,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758910",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T09:19:15.000Z"
-    },
-    {
-      "title": "식품용 니트릴장갑 블랙 화이트 300매",
-      "mall": "카카오",
-      "price": 13110,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758909",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T09:10:10.000Z"
-    },
-    {
-      "title": "통영 어리굴젓 400g",
-      "mall": "카카오",
-      "price": 11900,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758908",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T08:47:08.000Z"
-    },
-    {
-      "title": "60분러시 홈리아 BLDC 무선청소기 더스트제로 220BL",
-      "mall": "11번가",
-      "price": 89900,
+      "price": 250170,
       "cat": "디지털·가전",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758907",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758944",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-25T08:30:03.000Z"
+      "date": "2026-12-25T15:10:14.000Z"
     },
     {
-      "title": "스너글 초고농축 섬유유연제 2L+2.6L+ 증정",
-      "mall": "카카오",
-      "price": 18810,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758906",
+      "title": "슈펜 메리제인/패딩슈즈",
+      "mall": "패션플러스",
+      "price": 10430,
+      "cat": "패션·뷰티",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758943",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-25T08:26:46.000Z"
-    },
-    {
-      "title": "국내 생산 KF-94 마스크 100매",
-      "mall": "지마켓",
-      "price": 6840,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758905",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T08:14:17.000Z"
-    },
-    {
-      "title": "대웅 포트 100도 가열 가습기 1.7L",
-      "mall": "카카오",
-      "price": 49900,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758904",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T08:10:02.000Z"
-    },
-    {
-      "title": "동인동식 간장 돼지갈비찜 1kg+1kg",
-      "mall": "카카오톡",
-      "price": 16910,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758903",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T08:06:37.000Z"
-    },
-    {
-      "title": "카스 올제로 라임 330ml 24캔",
-      "mall": "지마켓",
-      "price": 15900,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758902",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T07:58:10.000Z"
-    },
-    {
-      "title": "노스페이스 무브 라이트 EX 하이브리드 다운 코트 NC1DS52A_BLK",
-      "mall": "롯데온",
-      "price": 213190,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758901",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-25T07:44:24.000Z"
+      "date": "2026-12-25T15:09:44.000Z"
     },
     {
       "title": "Questyle M15i 퍼플 USB DAC $100.51",
@@ -374,17 +385,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-22T23:12:44.000Z"
-    },
-    {
-      "title": "마장동 한우이츠 한우 사골 우족 잡뼈 사태 스지 도가니 곰탕용 몸보신",
-      "mall": "네이버",
-      "price": null,
-      "cat": "식품",
-      "link": "https://damoang.net/economy/84750",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-22T23:12:15.000Z"
     }
   ]
 }

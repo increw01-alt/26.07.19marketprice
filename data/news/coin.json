@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-25T19:29:30+09:00",
+  "updatedAt": "2026-12-26T02:44:54+09:00",
   "topic": "coin",
   "items": [
+    {
+      "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,439달러, 이더리움 1,574달러",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Bc3Fsd2prRVA5UE1WY2V2SUxZb0g4cm91NEdvZW9rblFlck1NVktlaGhtU1RrM3NoT2pKblhoQkwzRXcwVmNFbU4wamUzZzRNQnhpYW1SMF_SAV5BVV95cUxPenM2NjhRUkNMckFEdGZsclY0aFAyWDJtVlZqd1JHaEN2M3UzOFdWalNyQ2ZmNklwNFZhQmZrOVM4bHloVHRZVXd4cUdld21ZQmlva09rQV9GcHhvNGpR?oc=5",
+      "source": "토큰포스트",
+      "date": "2026-12-25T15:04:35.000Z"
+    },
+    {
+      "title": "[시세] 수이(SUI) 3% 상승…무역휴전 훈풍에 0.5972달러",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yenNwb2g5eEswRzFSbzhXXzVfWDJVclF5WmtveXMzUXQ4dHBFUF92d2hjbTg5clhFMlBMU3B3N3FRVGFYZ0xEOS1n?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-25T13:08:13.000Z"
+    },
+    {
+      "title": "[시세] 에이브(AAVE) 3.53% 뛰었다…98.01달러, 휴전 훈풍 탔다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqRkFNNS1wRWZ6M1ZkNWI3SVpZMHh4UG9NSDlLZzZXZVNuQWJEMW1iczRuOXF0dWlKR29JQkFWVk9mRC10WkctNVdB?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-25T13:06:57.000Z"
+    },
+    {
+      "title": "[시세] 펌프펀(PUMP) 숏 털렸다…0.0031달러 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUNkxXZVU4VDhlcFNHc0FJdlVrclVUMjdZc1Zzc255WXlTbFRCYjRRWDB4TDJuRkFWX2pscDJtb1NkMWtiVXhmYlp3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-25T13:05:33.000Z"
+    },
+    {
+      "title": "[시세] 밈코어(M) 4% 뛰었다…0.5021달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vOU13WXV5MFl4SEhqNXlUSll3ZGVoVmk1cWZMekF2TXhocTRsakRXT2RkNm9lbVVFSE8tb2NOWHRDVHJVeHNOVEhn?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-25T13:04:12.000Z"
+    },
+    {
+      "title": "[시세] 모네로(XMR) 5.13% 뛰었다…382.23달러 지킬까",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PWi1MZGg1VjFpcl8tR19VMklub0gyMXZWX3cweHZKX2dTRVFyMUh5b09HcGhfamZrdVA2Sjd2a0huVTJzZHBPTUt3?oc=5",
+      "source": "코인리더스",
+      "date": "2026-12-25T13:02:57.000Z"
+    },
+    {
+      "title": "하이퍼리퀴드 주소, 비트코인 롱 종료로 1억3000만원 이익",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWVJvcXlPa2hmbDBXdUpQbVFFNTdMUV81aFFETEh4dFNub3ZkZGw2cGhLRVc4NXB6MFRZUFlCYVRaS3Z0dl9QdXFLYVN1TkU3SWlwaFRkSHZDRWd5WHhVX9IBZkFVX3lxTE1UQnhtWldYbzdENGJ6TVctTnhyWEFPLUVTbzVSdGtqVUNuU0FnMzFYeXo5YzlMZnN2WjdjU0RDWENmR2V4Mk42S1dsSlVHWkhDY3lTVm5PSlV2UDU3alNwTlcxSkZTdw?oc=5",
+      "source": "토큰포스트",
+      "date": "2026-12-25T11:54:03.000Z"
+    },
+    {
+      "title": "비트코인, MVRV 지표 21일 연속 음수",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83b0gxYUd6Njk4SWRDemhCalNidllNWFIycEF6cGZwTmdLWXlDU3hYSHA5bU9pdWxUM2NJamhOcUFtSHYtZVE5Rjd2Z2dzSXk2SGRINTcxdC1rTmJHSkJueNIBZkFVX3lxTE9UaDVBRzZfeHNBLVdZLTlKZzdFZjd2dTE1alNqUUZwZG9WN1dxaU82SXpIZGdVVHdLd1Z0a3RqRy1FZVprd21SdFB1TGJVVWR1WUI3cmpRR2VMakladF9ZMXNDbjR2UQ?oc=5",
+      "source": "토큰포스트",
+      "date": "2026-12-25T11:50:30.000Z"
+    },
     {
       "title": "비트코인 시세…크리스마스 랠리에 급등하며 5만달러 돌파",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONU9WUTlGbV8yWDRLTEJ4dVRrWUR4S0NRVkdDaTBFbWw0SGhHczJycGhLUDNQenUzSWN1MlVGZVVhRHZ0a180enNaU01UdUtDQU9LdHlrREtwaU1wd3g1YlFKWktOVlVsaEtJVWc5UFJULTBfYmpGT2RKdW1lb1FwZFBBTU45QnhxSHFOWUlxTWpyTGhOdzQyVW1KUGZOU28tb01SVXhyTDl5bXpZLUNwbFlTR3k0UQ?oc=5",
@@ -553,54 +601,6 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JLWdGMk5KT29QNTdnUWFIZGdHSy0tODZsajJDbGU4SGJzQWJCMDlJYm1rWEhLdjJRUUE2WDR2N0k1ZGNTTXJYMTlB?oc=5",
       "source": "코인리더스",
       "date": "2026-12-22T00:06:23.000Z"
-    },
-    {
-      "title": "[시세] 리플(XRP) 3.08% 밀렸다…0.7536달러 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ocmV0TURCcTNmNWVSMEhIdkZPN2tmWjRoLThpOGNWYWd6N2s3aklkMk9TcVVkeGlsTkVCTGZlN01kcldNNV9yRlJB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-22T00:04:47.000Z"
-    },
-    {
-      "title": "[자정 시세브리핑] 암호화폐 시장 하락세… 비트코인 45,089달러, 이더리움 1,479달러",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXUEw1YlBoeGxMZG84R0xXZ0QyT0wyQ3RZX29FRUxpQ3lhbTBIUzFBaEZNTTdZcklQN0JUVVV4R3NiakRsYmpiR3d2VnhZaGQzWF9RX081MmXSAV5BVV95cUxPeWFhekRIaVNxME4tSlhNTXktbkUxelN4eVROV3MzMU1rYlc4WXdGNFlSXzEzSXpRS3l4SkNqWTZVLXlKVDZlcW5uaUxvUHdjTWFrTl9hNkNUdVBMOTlR?oc=5",
-      "source": "토큰포스트",
-      "date": "2026-12-21T15:04:18.000Z"
-    },
-    {
-      "title": "[시세] 퀀트(QNT) 4.54% 밀려났다…123.42달러 회복할까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jNDd3cHhLU2tkc0xQWHpxZDVORWpOVkFxNUROYzJTM0pIS1hIbkdqci1EWEFrN2pLUGFOX0V6Y2xwNjU3NU5XTjNn?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:12:36.000Z"
-    },
-    {
-      "title": "[시세] 수이(SUI) 4.77% 밀려났다…0.5906달러 회복할까",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8waWR0RjN4QzdwY0ZxMWpRejk5cDh4M1EwNWItOFZtTFJVY3RxV3h0aWFKSmFTclJWWWF4M3l1TzFIckF3T2UtclZB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:11:18.000Z"
-    },
-    {
-      "title": "[시세] 니어프로토콜(NEAR) 2.25달러 밀렸다…공격 악재 겹쳐",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wclI4WWk0Y21hOGdqYTlHZkNBUWdrUWkxOUduU1ZmNUhwN2RNcjZTNFVTeHN5ejNuNWpoYVVCeTFoTFduTGYzaUlR?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:09:49.000Z"
-    },
-    {
-      "title": "[시세] 비트코인캐시(BCH) 5.09% 하락…173.75달러 지지 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41eHdObXlZLU9aT0hRaG5CRTRKWTNPUUd5SGE2WjRGLWdqX1pvdHJwWXl4U0czYmI5R0Z6WndhaTlnYlhSSmJoZ0lR?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:08:24.000Z"
-    },
-    {
-      "title": "[시세] 스텔라루멘(XLM) 5.46% 하락…0.1119달러, ETF 자금 흐름 변수",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zQ3RhTUxibTVkTUdaVjRwZzdRYmRqXy00Nzkzd2JodURHYlJaZkdjNl94RjkyNkdVZFFFaHBxY2M2NTlfYk9FZ0RB?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:06:53.000Z"
-    },
-    {
-      "title": "[시세] 펌프펀(PUMP) 5.91% 하락…0.0027달러에 금리·ETF 이중 악재",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4aEdnOVhDN29ZTV9PX2NEVW1FZm84TXdndDlfMTNtNDlfMG9VeTVLNHhCTzl0RXoxOW9LRHA0MzBUTkhCTGQzRmdR?oc=5",
-      "source": "코인리더스",
-      "date": "2026-12-21T13:05:31.000Z"
     }
   ]
 }
