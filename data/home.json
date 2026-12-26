@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:22:24+09:00",
+  "updatedAt": "2026-12-27T05:52:11+09:00",
   "markets": [
     {
       "id": "kospi",
@@ -112,10 +112,10 @@
       "name": "비트코인",
       "group": "coin",
       "unit": "KRW",
-      "price": 66720000,
-      "change": -533000,
-      "changePct": -0.7925297,
-      "volume": 84822887502.09026,
+      "price": 66772000,
+      "change": -481000,
+      "changePct": -0.71520973,
+      "volume": 83936962702.38016,
       "spark": [
         88341000,
         85820000,
@@ -156,7 +156,7 @@
         63589000,
         66164000,
         67253000,
-        66720000
+        66772000
       ]
     },
     {
@@ -164,7 +164,7 @@
       "name": "김치프리미엄",
       "group": "macro",
       "unit": "%",
-      "price": 1.4,
+      "price": 1.44,
       "change": null,
       "changePct": null,
       "volume": null,
@@ -280,10 +280,10 @@
       "name": "WTI 원유",
       "group": "energy",
       "unit": "USD/bbl",
-      "price": 80.93,
+      "price": 80.63,
       "date": "2026-12-24",
-      "change": -0.36000091552733693,
-      "changePct": -0.44286002149444254,
+      "change": -0.6600009155273483,
+      "changePct": -0.8119091008661563,
       "volume": null,
       "spark": [
         102,

@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-27T01:23:26+09:00",
+  "updatedAt": "2026-12-27T05:53:12+09:00",
   "deals": [
+    {
+      "title": "퀘이커 오트 그래놀라 + 골든넛츠 클래식 오트 시리얼 2개",
+      "mall": "네이버",
+      "price": 9900,
+      "cat": "식품",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759078",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-26T19:51:37.000Z"
+    },
+    {
+      "title": "BHC 콰삭킹+뿌링치즈볼+코카-콜라제로1.25L",
+      "mall": "카카오",
+      "price": 21500,
+      "cat": "식품",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759077",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-26T19:04:39.000Z"
+    },
+    {
+      "title": "투썸플레이스 떠먹는 스초생 2ea + 자바칩 프라페 R 2잔",
+      "mall": "카카오",
+      "price": 19290,
+      "cat": "쿠폰·상품권",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759076",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-26T18:40:09.000Z"
+    },
     {
       "title": "로비안느 블루라이트 차단 패션 뿔테안경",
       "mall": "쿠팡",
@@ -143,39 +176,6 @@
       "source": "뽐뿌",
       "sourceId": "ppomppu",
       "date": "2026-12-26T15:15:44.000Z"
-    },
-    {
-      "title": "순살 가득 뼈없는 소갈비탕 600g x 8팩",
-      "mall": "홈앤쇼핑",
-      "price": 36018,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759063",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-26T15:11:16.000Z"
-    },
-    {
-      "title": "매직캔 호환 반값 리필봉투 250 런드리향 20개",
-      "mall": "오늘의집",
-      "price": 19350,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759062",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-26T15:10:08.000Z"
-    },
-    {
-      "title": "까스텔바작 아우터/니트/팬츠",
-      "mall": "패션플러스",
-      "price": 28540,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759061",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-26T15:09:09.000Z"
     },
     {
       "title": "iOS 일시무료 PhotoWoven",
