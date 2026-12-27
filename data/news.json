@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-28T04:45:54+09:00",
+  "updatedAt": "2026-12-28T08:52:17+09:00",
   "topics": {
     "coin": [
+      {
+        "title": "비트코인, 1시간 새 1.39% 급락…4만9477달러",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpV3BCeTFROXFOdmFTbG1TcTVmclFVLXJXSnZ0Q3ppV2xFY0psZnhIbkZINkI3RGlVMjhfX0QzRC1fYmYxTHhlZ2V2VG5PRmJSRnRoN0d0UTTSAV5BVV95cUxNNURTS0ZyWHZWV09CME1PUGI4eDJob05fX0ZmbW1tWkszWTc1NHlsU1hJN0VOUTdWQkFHWEFXa3RqT2NOazlneHBEZDdMM1lVSlp0ancxMW5WdUlCSFJB?oc=5",
+        "source": "토큰포스트",
+        "date": "2026-12-27T21:28:34.000Z"
+      },
+      {
+        "title": "비트코인, 5만USDT 아래…24시간 상승률 0.97%",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9udUhVaU5iV1Vmb2ZOS2NDVlM5LVZHYW1aeGw2ck1GLV9ubzFfTjRqOURlb1ZNMk83ajB5bTVuWHdtbzJMeVlWRGtzazVBcE02YXhCemNTN3RwRk03UE5sb9IBZkFVX3lxTFBYTmY3NXkwc2dod2dFV2pJbGtkYUJZbmQxTVl0b2VpN3VOTXlOYW1RZUxEMkItaEgxZ0RNZ19EeVl6aEFiU01nemNzaDdoeFowTW8wODZ0eUVNOHJka0gtV3pZOUJEQQ?oc=5",
+        "source": "토큰포스트",
+        "date": "2026-12-27T20:57:47.000Z"
+      },
+      {
+        "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 50,043달러, 이더리움 1,604달러",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53OHRUQ1BkZjdkOUdtVDhNNFF4MHJsb0tXZGFpN2R6dW1BTnkwcG1raDJlUkZoODB4cXlzUTlLWUQzSzJPRWlKQ2l6MGF4czZlTDJqV1B3eTPSAV5BVV95cUxQWGZORFNReVBMX05ERXJrbjdXNlB6NnZOX0l4TkZCSnd5RVFQTEh2YjhsQnlTTUFEZThidnpTYmxGOFIxTmFwcGZnTEZTWk92ajBCemtrU3BUd0tER1ZB?oc=5",
+        "source": "토큰포스트",
+        "date": "2026-12-27T20:02:24.000Z"
+      },
       {
         "title": "[자정 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,772달러, 이더리움 1,592달러",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lM0xrYllKWTc3NmNCcXdBeUV5SEExdEJ1dHMwZTJHYVhYR3NVSlhRYjZRZWRTZFNBLXRhR3pGay1JVVRRMXFSR3hMMGtYc25wY1AwQW9xOUjSAV5BVV95cUxORFZ1d3ZJX1QtTktDSmd0ejFVbGw5RkZPU3VyS1hfc3phdXBzOVN4RlhZeEJnNXhsNnVqdGtOVG5TR1NKMUFSWVZQR25vWVVlekJsNlBTc0VRS21ScVFR?oc=5",
@@ -31,88 +49,82 @@
         "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzeXpYR2ZzOC0yMlhyaVpYWjhrc3BkUDAyclI1UzE2WWxHTnZBbkkyZ2J3amFhU1NfdEdTcjdKMTNQc3lERDI2eFp3?oc=5",
         "source": "코인리더스",
         "date": "2026-12-27T06:12:47.000Z"
-      },
-      {
-        "title": "[시세] 유니스왑(UNI) 대형 매수에 3% 뛰었다…4.56달러 넘을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBabmtkMzFiNVV1WXQ5VEVLSjMwME9BVDNCRVlpY0RzN213R1dVV2t3blVGZDVOaS1ma0d0R04zUjBIOXNvbGZ1QVNB?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-27T06:11:25.000Z"
-      },
-      {
-        "title": "[시세] 리플(XRP) 거래 식었다…0.8074달러 되찾을까",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiMGxTWkZvbE1aS3NtaW9Fb3Z4TW5BbU1GRzBCOE9QRTFBNnNxU2d3a2pXLUFUY3dYOVBzTmZYVWRrWDdpdVJGZzhB?oc=5",
-        "source": "코인리더스",
-        "date": "2026-12-27T06:09:59.000Z"
-      },
-      {
-        "title": "매수세가 $49,211 지지선 부근에서 하락을 제한하며 BTC 보합세",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVZvXzQ1ZEYyejV4VEw5Zm1SV1pTX0lyZTlXQV9NT0FLY2Z0RUxCOUQ3WFNPTkJwMTJUelZrTWlXVG1rTDZuanQ3V1F5WVloc2FZMUd0ZDFIWDFRQk9WMmI2UURjQXRqd2Q1MWtkOTF1MDdabWJoUlduNWVZNG03MndFcVlqM2lwX3VMZUpwdnhWcWFlalEyVUZSa0dvWmVzTmtOZVI4RQ?oc=5",
-        "source": "Traders Union",
-        "date": "2026-12-27T06:08:53.000Z"
       }
     ],
     "stock": [
+      {
+        "title": "코스피 내년말 목표치 9000→7500 하향…외인 순매수가 관건-현대차",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVUpBVnQzc1RBTHctdjRsZDBlN2h2RVJFaGozTDRmTVVHZGZkZUNnQ1JTSmcyYjI1cUNZUkc5V0RjQ25GaFk3bTNmVjNiZ2piRDZUSTBRUEctaDhvUXlaNktfc3o1d1Iy0gFuQVVfeXFMTUNreVRtQ0NKLXBNdWtDQ25QTlBuSXY2bFlBTkh4dHJnMWZRZ3JQaHFRel9MSzRfRlhiODFjZ05pcy1kMklpTk9taFN5VDNsMXhkc3ZzZllwLUc2X0pILWRRMXlyZDJfQktIeUR3bmc?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-27T23:30:32.000Z"
+      },
+      {
+        "title": "코스피 폐장까지 3거래일…배당 매수·양도세 회피 매도 공방",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMHE4a2Vaa1lUUVlHbUNLX2hTQXoxNUtoVXhsWW9UTG9TUTdRLXpiaHhwanVWTVRTYTZCcFZUc19EcEQ3djh5cmUxRFl3VVFZMmhtZHBYRG5VTTJvbEsyNWJZYWVpZGQyX0x4OURvVWzSAXRBVV95cUxQZnNTX3A2ejRqemJOa0lsTFJQZFZRdnhMdFpIc1JxMkx6RlJLRU4zV0JodmluVmxDOVFiLXJBTWhrYVdCdEVGZHRIeVRfOTFZRHNMeDFWQVJrU0puWnJ3ZF9iYVphQ1FFX3NDR1BKa2NJQWNkOQ?oc=5",
+        "source": "산경투데이",
+        "date": "2026-12-27T23:26:08.000Z"
+      },
+      {
+        "title": "[굿모닝 증시]\"코스피 연말 박스권 공방전…5050~5450선 전망\"",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zSngxVGNBWk9jSHFCVkRIQ1dRSFFYd183M2M5dUQ5UURnM3hZWGxRWXJNdVprU1hmM0RFdG4zbXNtd2Q5dVJYQy1teVNHQXlwNXBjaTRWY2lhdzE1X0NCdA?oc=5",
+        "source": "아시아경제",
+        "date": "2026-12-27T23:09:27.000Z"
+      },
+      {
+        "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWHViLW9MS29kTDBUcVN6LVZxNS1wUWE2dkJBbEttWFI2ejAtSFFaUDFRY3NIa3JQWE51YVZ6cGdCVGlkS0MzbDZKWEdqYUxmUUxtV3hyUW9MQlnSAWBBVV95cUxPZC1LSTdpT3lhQk1PRFlQTXN4YXNVbnoycU5lZmtOaXlOUHVWVWhsWWI1UEhtbjhIS3ZSZE1id1NSTmtHSWF0YVdZMGt0RXZJMWlKMTFQVXZVSXJRVGJ5eTQ?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-27T23:06:29.000Z"
+      },
+      {
+        "title": "[오늘의 증시]코스피, 배당락 앞두고 수급 변동성 경계…美·中 관계도 변수",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZmxGUHVYWFNrUTdJZTBNSmV3LUZIaWxfWjVZVU9adUNTdmJiMHZDbUJIYzVldXhHWnNfc0Z2TlFsMWt1QWpnTWhEemxyaG5MSkJKOHgyMmNJZWZPaUtwYtIBeEFVX3lxTE9meTEzZ1B6SWRiVG9pS0ZaUmdFY3IwdUdPbXNOQWNYVWtMTVB5bVgyTUNzQmNkOUtEekNNd1VVRzlFenQ4RHRXRXdRdlVGYXJFN1ZCUjlRZnJPYmQ4a21laFFZMDBNdjhmTzBqY1p4SGxRbHduWEJvNg?oc=5",
+        "source": "뉴시스",
+        "date": "2026-12-27T22:53:43.000Z"
+      },
+      {
+        "title": "[주간증시전망] 코스피 사흘 남았다…배당락·반도체법 고비",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZFFEZlhtLWtRQXN5Wmx2bXk0UFNLRWo0X1h2OEtsVVI2aG9zOV9tS212a3lnMUpUUXBxd3BJQ3M4OVpyYnNnMGh6dVQ1V0g5c3RNaEJlVWx5VkNqVjNobjZLSjNYVlFL?oc=5",
+        "source": "자본시장뉴스",
+        "date": "2026-12-27T22:35:00.000Z"
+      },
+      {
+        "title": "올해 증시 단 3일…코스피, 배당락·반도체 규제 '이중 부담'",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95UXc2QVc4d2tHMVN6NzRZeHFTa1c4bmRGTlVyNE1qQzJzSFBrRkdBQTlORDBjUWdkVWQxRURZQUxLQmJUX0ZHaERROTFVQ0V0Y2pHQUlIRjRNSGhQSVE1NEFZQXhHNE55?oc=5",
+        "source": "www.ebn.co.kr",
+        "date": "2026-12-27T21:43:33.000Z"
+      },
       {
         "title": "성탄 연휴 끝낸 코스피, 올해 마지막 3거래일 5200선 지킬까",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYnRlS2FVc3FsTTYxbDRvNENCZXZiVU1ra3NoNDl2LS1zblgtZkcwT05XQnh4RXJvemtfR3FhQVJKZFVmeDZrT3FSTzNmcHpNSEo3YUwtM3pEZTVka1k1X2Zrd1ZsekI0SHNjOWo5UQ?oc=5",
         "source": "전남일보|진일보",
         "date": "2026-12-27T15:15:00.000Z"
-      },
-      {
-        "title": "반도체에 울고 웃은 개미들...외신도 주목한 ‘롤러코스피’",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWE1EbHNpVmtUZUpkM1lSV2xpYzRWWFlKTmFTZGpYLURUN2hnb0VmcDZFUWpOVkNxRUFpa3I5cWNvNnZ2NUN5Q3FuSkd4UlkyWk1LZklxdmFqUnJyTk9aOE1Ddk9UWGI3ZXFEU21B?oc=5",
-        "source": "아시아투데이",
-        "date": "2026-12-27T08:08:49.000Z"
-      },
-      {
-        "title": "[주간증시전망] 5200선 되찾은 코스피···배당락·美中 반도체 갈등 '변수'",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fRFdmeS1qcjBhaGlaT1ZFZ0VKZkxncE54Umw3dDZKcVh4OVQ0cWpRQmx5dy1jMDR1a2NJTFA2Yk45U0M4WHRWdnhYRU1NRklsZUN1bzFjRmtRQUpCN21OZ1VJWUlMQjE4cUE?oc=5",
-        "source": "서울파이낸스",
-        "date": "2026-12-27T08:00:00.000Z"
-      },
-      {
-        "title": "연말 반등 발판…코스피 다시 날개 펼까",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sODNnci1vYUlMdF9HSk5sMzN3dVZyTjVQNjRkclNpWDUzZ014LWRnR0ZoUzB3Q05CdGZZbzV6Qy1vMG1CeFdLanNoa1VpYTMtN211bGdacHNvTUJpUkEtbGg1U0lsYlFRTjlEb3M2RDY?oc=5",
-        "source": "인천일보",
-        "date": "2026-12-27T07:56:00.000Z"
-      },
-      {
-        "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYWdpenEwZEY4RFk1djVmRXNmVkF1VXJpV0hRX1lBZHlEWVotMmd6RDFlM1k3UV82bU5iRXhlaHNUYVRtckgxZ2JIb0x6UTdhdmxjQ2NlYjNuRVJpekZvVmRhMU45ZGhSYlNReURR?oc=5",
-        "source": "데일리25",
-        "date": "2026-12-27T07:00:07.000Z"
-      },
-      {
-        "title": "‘9천피’ 찍고 ‘5천피’로…천당·지옥 오간 2026 코스피",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLWtIUnhiQU50TTU0T2lZY180NkhpREV4bmdyQmJhS3FpNElTMHU2SDZfeFVqelA4OXFWVWFpVi1JWFpuRWFGRXpaZlYwcDVPM1RKc0lzNW81dE1wbThDeWcyNXEyRDB1?oc=5",
-        "source": "공감신문",
-        "date": "2026-12-27T04:43:04.000Z"
-      },
-      {
-        "title": "\"환희가 절망과 공포로\"…FT가 짚은 코스피 광풍의 그늘",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oX1RnMzFNM3JKQ3Qwc1VTOF9sU1dZZXViaG5NcVRJQXhiSkh5cHo2ZExZdDBoSnFzY3BfT09hcEktNU9NaDNTak5RRWE2Sy1XZmsta1BweXI5ejhaYklVc9IBeEFVX3lxTFBhSVVZU2U4X09wWlhZWWdEXzFJczN0THJodGlacjdVaGZKVTlUU1AwaDZvcFZBVW1nbU1POXA4aEQzaFVvMWxHMEY5MnRhYkNBZEpkNnM0bHROX3hqWFk0TnNMeUhRcnB3OGxlS1JkS1ItenprUnRKaA?oc=5",
-        "source": "뉴시스",
-        "date": "2026-12-27T03:16:14.000Z"
-      },
-      {
-        "title": "“지금이 가장 저렴하다”는 李대통령…코스피, 내년에 웃을까 [머니+]",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRZHBuWmFfWW5td1dEeHF1YmhaYkQxVmRBVVNqRk9UVGdJZ0lKS1FReWQ1NWtfQ0Z2M3lvUGYtWVNVM19icHlGanhRbnpRSTZEQm1EMDBiejYzTEk?oc=5",
-        "source": "에너지경제신문",
-        "date": "2026-12-27T02:24:00.000Z"
       }
     ],
     "kosdaq": [
+      {
+        "title": "역대급 벤처투자에도 양극화 여전…벤처업계가 꼽은 올해 10대 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wS0RtVmJnZVVDQnJFVEU2T1plcmxWNzBLWks1RFBELUptQ2tZRTU4Q3dnR2FvYVdMQnp2bU01cUVrZENualVBbkc4VVBXanJxdUk1S2k0MTJmbzZqVmFtZ3YzYTA?oc=5",
+        "source": "매일일보",
+        "date": "2026-12-27T23:21:16.000Z"
+      },
+      {
+        "title": "제값 못받는 코스닥…한달새 9곳 줄줄이 공모철회",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVXljTW1ZVEVXT0ZsdXN1ZVE4R29jcm1WRGdvVGJCOHR6MnRmbF9xYWVfZDZ5eWxwalRoV0NDcHIyWmpkeFhFLUxpYkc2cmxUSVlUdlppbEFRT0xlZjNMUQ?oc=5",
+        "source": "아시아경제",
+        "date": "2026-12-27T23:05:00.000Z"
+      },
+      {
+        "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53Tmx4WmxJRVBWRXFPQmpscUlHVUJmSnNRcHl4YjFHU2haTHYxMUZtMUdDcU9aa012LWlPeW9kejVmMENZWGRUT2cta1hIbXVQV0E?oc=5",
+        "source": "매일경제 마켓",
+        "date": "2026-12-27T21:13:02.000Z"
+      },
       {
         "title": "주가 급락에 유상증자 삐걱…코스닥 6곳 발행가 ‘반토막’ [이런국장 저런주식]",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xdm5VSGUtTlo4VVRWQ0FLWWRScy1zaUc0ZTNrMFl5cWJ0WHZpWUxudEh5a0ZlVHd0T2ZkUmJOS0VMWWNyTmoyX092NGlFOWN6c3fSAVNBVV95cUxOLXFnbmQ4em9PSzVWVkhoZXBpZDdrNEhBRjc4MFBHcWU4TFlESDlHUXRMcVVQS0NUYnhsUERQdWNMa3ZUR3R3bkZ1WWJNQWJQbkp3aw?oc=5",
         "source": "서울경제",
         "date": "2026-12-27T08:42:37.000Z"
-      },
-      {
-        "title": "9000 찍고 급락 롤러코스피 … 가온전선·안랩 수익률 1위",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xcS0zLU1nVkZlaW90OEgwUXlrNE1zWkd1QmNVbW54NkxfMVpidmREVzZadldEOUFEVDk1eVR0bVNlUTczVUpCajRicjBnVGZBTUE?oc=5",
-        "source": "매일경제",
-        "date": "2026-12-27T07:54:03.000Z"
       },
       {
         "title": "'코스닥의 계절' 무색…대차거래는 KODEX 코스닥150 하락 베팅",
@@ -127,12 +139,6 @@
         "date": "2026-12-27T03:00:00.000Z"
       },
       {
-        "title": "기관 '피에스케이홀딩스'·외인 '레인보우로보틱스'·개인 '인터엑스' 1위 [주간 코스닥 순매수- 2026년 12월21일~12월24일]",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vc0lOQ2piTHVoYzIwTkNyc0NTb3gxTWVwM2doWHhYNFBLNXpEM21kU256bUxYdE9XYUZWQ3ZpVWh1MTFqMUpoUFpYRXRyNHE2bkdLb0V6MmZ5S0VmX280WHBNVEhwMmdXU3ZUY3hYdUhBZ0QyQ29udDE0cDU?oc=5",
-        "source": "한국금융신문",
-        "date": "2026-12-27T03:00:00.000Z"
-      },
-      {
         "title": "[위클리 재테크 레터] 코스피는 올랐는데 코스닥은 뚝…서울 집값 4주째 하락, 연말 내 돈 점검",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TcWR4Tlprcm50bEJNQmR6R2FaWFJyTExRQzFhVkhOX0VhNlIwT1EyX3ZrY2R5em9rNnFxOVdvZEZyM0t4akZsbnJKMENRYllMNXFXUThoRXJUaVBvX2FobA?oc=5",
         "source": "https://www.theconnectmoney.com/",
@@ -143,15 +149,33 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWjRKSWhVcS01Z1l6RnlFaGJuOE14Sm1IaF85RUVhTjhBV0hydWJYOExpMGljZEhrQ2FzVUZ2Sng5QXFHXzN0X0ExOVBrdHB6Xy04TGo4dEVLMHprcUVZVUlzS3pqVzRWdU1vSDNKTEw?oc=5",
         "source": "오피니언뉴스",
         "date": "2026-12-27T00:00:00.000Z"
-      },
-      {
-        "title": "(주간증시전망)배당락 부담에 '산타랠리' 주춤…코스닥 순환매 주목",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DYlFyU2dyRVpYb2J3Q0dYUnNxUjg3T0RSSlpCN3NxeGlHdmduUkFZekRmQjA4N0ZYVkRuNlFtNXlReFZnUTBNcFctYUlVeERpdmtVT1FKMV9zeElGekgtUw?oc=5",
-        "source": "뉴스토마토",
-        "date": "2026-12-26T21:03:01.000Z"
       }
     ],
     "fx": [
+      {
+        "title": "미·중 무역휴전 연장에 환율 1330원대 중반 전망[외환브리핑]",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hEazhEMWFMVC1PLTc0cnNMbHhiT0N6UnRVUFJPVE5sRjVFMl9NSlJraGlFb0l3WGFrWmhYN2tHRThqYUFra05leHltOGl6VXJDZGNQaXkyTFJDMUdHSVdxRnoxRWQ4aHZId3VDWUkzc3pocnN1UEtQUFFoQnF4Rg?oc=5",
+        "source": "이데일리",
+        "date": "2026-12-27T23:21:48.000Z"
+      },
+      {
+        "title": "서울환시 연말연시 시간표는…이례적 자정 폐장·9시 개장",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTk1JWFlLQWFUajhZVDVnYzB2NnZfN2FLMjVWbzRHQWhXVldKT19lUEZ1eWI3YmJTbkdMc1ljME8tb0lXcXU3RWk3VldYajNISDM2eEFnZ2J3N1NJTlZhVmVzZ1doeDYzYkxJcXYzRDVNUQ?oc=5",
+        "source": "KB Think",
+        "date": "2026-12-27T23:21:42.000Z"
+      },
+      {
+        "title": "네고 물량 vs 배당 역송금 '연말장 변수'⋯\"1330원 중반서 등락\" [환율전망]",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LMFprUVkzZHlPTmFseU16aWpUMHgwRmJyaWhtT1NlbDlSaE43ZTVnR0dhc3JRMmJISDVrRkZLd2NFYlVSbng4blpoQjZPYkJTRGhndQ?oc=5",
+        "source": "이투데이",
+        "date": "2026-12-27T22:58:00.000Z"
+      },
+      {
+        "title": "[주간환율전망] SK하이닉스 배당 환전…1350원이 상단",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzR1RlpXOGpVMGlKUVd5YWVMbzdLOTR2UHdtOXRBc0pmWTZNelZBSW50SjJtMDl4dk1NcFFqVmc3OHE4NDF0RU9WZkY1dlBfSFY3Y2R4b1FSN3FJV21ISW9WUVN3MUdi?oc=5",
+        "source": "자본시장뉴스",
+        "date": "2026-12-27T22:30:00.000Z"
+      },
       {
         "title": "2027년 해외여행, 환전·해외결제 절약 방법 7가지",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpVWY0Sktlbk9XaDJIQk5jR2NydzFPTk5KRUZuLW5wa0EyNGNFaWxSREhNQWIzUEh3UXdHb3VfaTA5OHdmbVR4NXVhejdlSGN4MVNzZlhGUlRWUEQ3UnZndkdaVnhva25sWW5UXzZrMA?oc=5",
@@ -175,30 +199,6 @@
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4TFMzbktOVHUxa2xfdUc3UlpIOWdmczBHbW1UaXdSY1RYeUdUQkVJLWk3T0RPcldCWDlHUXM5X1liUjZ5cFMyM0F6LXhKX2RTbkFxRXpOR3prcXk0VUl3VlMxczRnOVFPdWppb2djekJ0Y3NYbkI4MU5R?oc=5",
         "source": "서울신문",
         "date": "2026-12-27T14:40:15.000Z"
-      },
-      {
-        "title": "SK하이닉스 14조 배당…연말 환율 1340원 시험대",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSUg3U1kzdU15NmNvM3R3cHJJUlAxcXJ3dVE3NlhfUHRaMFVva0hNR0xQU0xESWwyajlZdEFQaUpHbjRTX1A5N0pfTTNNTTIzWHhGWGdDWmtVdGlJSHRGcndodHdFa2M1ZVE?oc=5",
-        "source": "OBC 뉴스",
-        "date": "2026-12-27T09:33:03.000Z"
-      },
-      {
-        "title": "[주간환율전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MURLVmlCaWp1YjI2MVJkekROMFZva0tfVTdsSE11M1paM0hmUGYxcEV6dnFyRG8xLXEtRUVxTnlOMXhZdnFnZjZWbGxIR21MWS1yMFQ5eXZ4cTZMbGxacU5FcGNqd1RCMUE?oc=5",
-        "source": "서울파이낸스",
-        "date": "2026-12-27T08:00:00.000Z"
-      },
-      {
-        "title": "내년 원·달러 환율 1200원대 진입할까?",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpSHAzQVh3S082VEZ1cV9aWUduR2tGRHgwOWVYYkU0ZnNFN2MwWVhublVVYnREX1RiM0hXTThLQ2RCdWdVcVV5RF9uYw?oc=5",
-        "source": "뉴스1",
-        "date": "2026-12-27T04:16:30.000Z"
-      },
-      {
-        "title": "[IF투자전략] 원·달러 환율 1200원 시대가 온다면… 대한항공과 현대차의 다른 셈법",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93VFRXT19kUlJabEQtc1prQW9jaGNoa2p2ODF5Z0tFMFlCbzVSWW1oNGVGZi1PVFlieDhMVWFYRlhkWFhQdzRvb3pZRjE1ZzRiWTh2NERRREJaRkN5dEMyQQ?oc=5",
-        "source": "https://www.theconnectmoney.com/",
-        "date": "2026-12-27T03:27:00.000Z"
       }
     ],
     "metal": [
@@ -468,7 +468,7 @@
         "title": "1256회 로또, 1등 15명 20억씩…대박 판매점은?",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93UlNLMkxNQWlmTGxHZWlkWlF6S1dFVkdPeGM0SkdXajhIRklBOE9QMXVVTm5TMkxpcFBUUEFkeV9KbW5XRDJ6R0t5MjFSRjI4ZzRXcFpOZVU?oc=5",
         "source": "경북신문",
-        "date": "2026-12-26T20:54:00.000Z"
+        "date": "2026-12-26T21:02:02.000Z"
       },
       {
         "title": "로또1256 1등 15명…자동 선택이 12명",
@@ -507,6 +507,12 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yeUlDVHNOd1k5OHJsQ2hjWkxhQnNReHNPcGRxRkpBNHNrZDZ0THFCM0UweFBDRlVDRjFRYU5QM2xSeDRzeWpYTjNVeTJpQXAydEVpdnJmUXdjOUU0V0pfNDVJOHotYVNO?oc=5",
         "source": "자본시장뉴스",
         "date": "2026-12-27T07:45:00.000Z"
+      },
+      {
+        "title": "[2026 완성차 5사 성적표/①]현대차, 인도·미국 '통 큰 투자'에도 판매·미래차 속도전 과제(B+)",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WNTN1bkZka1B6bHN0M0kyZ0dVYlpZMzh1cU5nQThVbjV6MGR1Z1dib2d0VDBwblR3bkRmeC1teE42Vm1SMTlWdTJrV3dweFBkZ0R6ZGZPUkZkb3ljbTJ2RWdTZUk5QWJScTk3MHo5SQ?oc=5",
+        "source": "비즈니스플러스",
+        "date": "2026-12-24T08:00:00.000Z"
       },
       {
         "title": "2025년 8월 완성차 5사 판매 실적, SUV와 친환경차가 성장세 견인",
@@ -565,12 +571,6 @@
         "date": "2026-12-23T01:02:45.000Z"
       },
       {
-        "title": "\"16분 만에 팔리는 인기 모델까지\" 2026년 중고차 거래 트렌드...국산 1위는?",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzLVZzV25KZi1FX29QWnZTVUhkYjlEZ0RsZ2VGdXJCb200Z0tUSmhBYzR3RU1HRVFiZ0ZVWi0zNC1GaTNpWTNUQW5Uamt4WmZJYlIwbEJ4SDRrOGc3VHpzRm9uOElMNmhsYjR1Yg?oc=5",
-        "source": "오토버프",
-        "date": "2026-12-23T00:56:05.000Z"
-      },
-      {
         "title": "올해 엔카 중고차 거래 1위 카니발·벤츠 E클래스…전동화 차량 비중 19%",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByWVVLZk5jWFAycVdNLUZhVWdKSV9vRi1ydDlHU1ZPNGtCTkg4Nl9DQ214YzNSUUVUenlMeWRMeHVjYXJmbHU4cF90Y0V3c01DOE9LcjZWOWh3czZHN1BSMEJkM3UtdXhJTHfSAW5BVV95cUxPQkhaSzNaRkFabVdrTURUZlRtLUp4QVdPWDZYN1ZhZC12ZVBvZTZaV3pxcTA4X3FlakxPdmtKZDkyMHRZYmpXMmVsUjEzLVc1dUFLendmOFROYk03UnVWRE1aa21FQkhkdGVnUHltZw?oc=5",
         "source": "지피코리아",
@@ -581,6 +581,12 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56aGtDNGJkOEcxMUdiWE4zMjdNTm1LTXdKdm42OHdZc3pidndTNGU5cnB6anJZdlVQcDFuVWNVeTlkR1lTOXdGa1ZlWWttZXpkOUh0RS1HV3FZcF9nWURvcUJuZnNpNXlsbVFyM0l1VXnSAXRBVV95cUxOMUFRLTNBaV9oSnQ4Y2hhd3Q5aEllTmh5cjFvdnYtRWJSWlEycjh4UnM1cGlMUlhPRW94a2x4SHRacHQtYkdQeEtVVUNWeWZjanBlWFVZQzNqWWRsc2JNSzBsMEJ1LWJaSzBEd19uMzZ1Mks0SQ?oc=5",
         "source": "더페어",
         "date": "2026-12-16T23:41:18.000Z"
+      },
+      {
+        "title": "중고차 시장 40조원 시대…케이카 브랜드평판 선두 지켰다",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkSlp0NEd0akxXdlVvTlRNX05jOTJ3UVg4QkwzUjlYZ05uelpPZGozOVJiMm5KTDN0OWpzbklvQVk0VWh5ZE40UFJELUNvYlJDUzM4cjgtcUd4QzVNdE9KZTJ3LUhYbXhQVXpJQUNVS19OTXPSAXdBVV95cUxPYVJUdUxIZTFiczBxaEhLZG8ySUotOWc2UkFFWnBVdFBNOTJWbFI2NENndUtxMHhObG94d3BiZW5nSVN1WHA4SUUySGpLM0FKNW13MmNHcjlndkpWakJ1UGpydXlzOVB0UWNZLTN2bFNmaER1b2Y5UQ?oc=5",
+        "source": "핀포인트뉴스",
+        "date": "2026-12-14T08:00:00.000Z"
       }
     ]
   }
