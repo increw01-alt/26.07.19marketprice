@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:26:14+09:00",
+  "updatedAt": "2026-12-29T02:46:21+09:00",
   "note": "각 상품권 업체 공식 시세 페이지에서 직접 수집한 값입니다. 실제 거래 조건은 업체 사이트에서 확인하세요.",
   "shops": [
     {
@@ -583,10 +583,10 @@
       "label": "신세계 상품권 10만원 권",
       "face": 100000,
       "method": null,
-      "buy": 96850,
-      "buyRate": 3.15,
-      "sell": 96900,
-      "sellRate": 3.1
+      "buy": 96900,
+      "buyRate": 3.1,
+      "sell": 97000,
+      "sellRate": 3
     },
     {
       "shopId": "centralgift",
@@ -643,8 +643,8 @@
       "label": "신세계 백화점(10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96750,
-      "buyRate": 3.25,
+      "buy": 96800,
+      "buyRate": 3.2,
       "sell": 97000,
       "sellRate": 3
     },
@@ -657,8 +657,8 @@
       "method": null,
       "buy": 96500,
       "buyRate": 3.5,
-      "sell": 96600,
-      "sellRate": 3.4
+      "sell": 96700,
+      "sellRate": 3.3
     },
     {
       "shopId": "giftdept",
@@ -679,10 +679,10 @@
       "label": "국민관광 상품권(10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96500,
-      "buyRate": 3.5,
-      "sell": 96700,
-      "sellRate": 3.3
+      "buy": 96600,
+      "buyRate": 3.4,
+      "sell": 96900,
+      "sellRate": 3.1
     }
   ]
 }
