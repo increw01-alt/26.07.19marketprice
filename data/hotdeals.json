@@ -1,16 +1,225 @@
 {
-  "updatedAt": "2026-12-29T02:47:07+09:00",
+  "updatedAt": "2026-12-29T10:53:20+09:00",
   "deals": [
     {
-      "title": "제주 서귀포 레드향 로얄과 2kg",
-      "mall": "카카오",
-      "price": 15700,
+      "title": "beyerdynamic DT 990 Pro X 48 ohm",
+      "mall": "Newegg US",
+      "price": null,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759420",
+      "link": "https://damoang.net/economy/85005",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-29T01:48:29.000Z"
+    },
+    {
+      "title": "인베노 남여공용 스웨이드 퍼 블로퍼",
+      "mall": "29cm",
+      "price": 19460,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759446",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2026-12-28T16:14:36.000Z"
+      "date": "2026-12-29T01:45:14.000Z"
+    },
+    {
+      "title": "반건시 산청 곶감 1.5kg 50개",
+      "mall": "네이버",
+      "price": 22900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759445",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:42:43.000Z"
+    },
+    {
+      "title": "하루견과 The오리지널 20g 60봉",
+      "mall": "토스쇼핑",
+      "price": 29120,
+      "cat": "식품",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759444",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:40:28.000Z"
+    },
+    {
+      "title": "히트락 올트라이탄 보관용기 체험팩 350ml/450ml 3개",
+      "mall": "GS샵",
+      "price": 9900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759443",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:39:20.000Z"
+    },
+    {
+      "title": "남성 스포츠양말 5켤레",
+      "mall": "네이버",
+      "price": 4870,
+      "cat": "패션·뷰티",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759442",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:35:36.000Z"
+    },
+    {
+      "title": "프롬비 이지컷 프로 LED 보풀제거기 외 다양",
+      "mall": "자사몰",
+      "price": 9800,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759441",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:29:45.000Z"
+    },
+    {
+      "title": "에르고휴먼 H1 센트럴 블랙 프리오더",
+      "mall": "퓨처테리어",
+      "price": 612000,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759440",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:23:41.000Z"
+    },
+    {
+      "title": "붕어싸만코 /빵또아 20개 + 부라보콘/요맘때콘 10개 30개",
+      "mall": "G마켓",
+      "price": 26290,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759439",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:20:53.000Z"
+    },
+    {
+      "title": "원양산 통오징어 손질오징어 급냉 2미 270g 5팩 (총10미)",
+      "mall": "롯데온",
+      "price": 18940,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759437",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:16:53.000Z"
+    },
+    {
+      "title": "아이엠듀 대용량 초음파 가습기 13L",
+      "mall": "네이버",
+      "price": 39900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759436",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:12:17.000Z"
+    },
+    {
+      "title": "국내산 갑오징어 1kg+1kg 총2kg",
+      "mall": "지마켓",
+      "price": 17990,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759435",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:09:46.000Z"
+    },
+    {
+      "title": "BOSE 보스 QC 헤드폰 2세대",
+      "mall": "11번가",
+      "price": 309000,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759434",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:08:53.000Z"
+    },
+    {
+      "title": "푸룬주스 1.89L x 2병 + 증정",
+      "mall": "11번가",
+      "price": 25800,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759433",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:08:50.000Z"
+    },
+    {
+      "title": "슬릭앤이지 잡스티",
+      "mall": "29CM",
+      "price": 29400,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759432",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:08:45.000Z"
+    },
+    {
+      "title": "못말리는 신짱 120g 16봉. 13590원 무배. 시크릿쿠폰",
+      "mall": "지마켓",
+      "price": 13590,
+      "cat": "쿠폰·상품권",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759431",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2026-12-29T01:05:51.000Z"
+    },
+    {
+      "title": "소바바 치킨 순살 375g 5봉 2+2+1 선택 (황금홀릭, 소이허니, 양념, 마쏘킥, 레드핫)",
+      "mall": "네이버",
+      "price": null,
+      "cat": "식품",
+      "link": "https://damoang.net/economy/85001",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-29T00:04:57.000Z"
+    },
+    {
+      "title": "오뚜기 UNO 핫도그 15개 2가지 맛 선택, 총 30개 (오리지널 치즈 후랑크 카레)",
+      "mall": "네이버",
+      "price": null,
+      "cat": "기타",
+      "link": "https://damoang.net/economy/85000",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-28T23:57:51.000Z"
+    },
+    {
+      "title": "나를위한 오직한줌 견과류 선물세트 20g, 30봉 한줌견과 하루견과",
+      "mall": "네이버",
+      "price": null,
+      "cat": "식품",
+      "link": "https://damoang.net/economy/84999",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-28T23:54:23.000Z"
+    },
+    {
+      "title": "농협 쌀국수 시원멸치맛/얼큰한맛 92g 10개 (사각)",
+      "mall": "네이버",
+      "price": null,
+      "cat": "기타",
+      "link": "https://damoang.net/economy/84998",
+      "direct": false,
+      "source": "다모앙",
+      "sourceId": "damoang",
+      "date": "2026-12-28T23:50:13.000Z"
     },
     {
       "title": "Alien: Isolation 무료배포",
@@ -24,39 +233,6 @@
       "date": "2026-12-28T16:08:26.000Z"
     },
     {
-      "title": "Alien: Isolation 재배포",
-      "mall": "에픽게임즈",
-      "price": null,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759419",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T16:00:10.000Z"
-    },
-    {
-      "title": "써코니 가이드 19 와이드 블랙",
-      "mall": "29CM",
-      "price": 89290,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759418",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:43:23.000Z"
-    },
-    {
-      "title": "워머팟 프로 미니 온풍기",
-      "mall": "루메나",
-      "price": 59000,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759417",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:41:52.000Z"
-    },
-    {
       "title": "2026-12-29 네이버페이 57원 + 랜덤 포인트",
       "mall": null,
       "price": 57,
@@ -66,127 +242,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-28T15:36:50.000Z"
-    },
-    {
-      "title": "대건명가 돼지국밥 630g 6팩",
-      "mall": "네이버",
-      "price": 23400,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759416",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:33:38.000Z"
-    },
-    {
-      "title": "JAJU 남 플란넬 파자마 세트 다크 차콜",
-      "mall": "29CM",
-      "price": 28330,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759415",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:28:19.000Z"
-    },
-    {
-      "title": "두꺼운 프리미엄 70평량 고평량 물티슈 70매 20팩",
-      "mall": "롯데온",
-      "price": 18810,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759414",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:27:43.000Z"
-    },
-    {
-      "title": "노르웨이 생연어회 1kg",
-      "mall": "지마켓",
-      "price": 31820,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759413",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:24:15.000Z"
-    },
-    {
-      "title": "폴라도레 인체공학 경추 베개 1+1",
-      "mall": "쿠팡",
-      "price": 18900,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759411",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:14:18.000Z"
-    },
-    {
-      "title": "하기스 매직컴포트 밴드/팬티 기저귀 3박스",
-      "mall": "G마켓",
-      "price": 94320,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759410",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:13:42.000Z"
-    },
-    {
-      "title": "초고당도 감귤 10kg 중대과",
-      "mall": "G마켓",
-      "price": 10540,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759409",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:10:28.000Z"
-    },
-    {
-      "title": "스파오 후아유 니트 셔츠 맨투맨 외 연말 특가",
-      "mall": "옥션",
-      "price": 8750,
-      "cat": "패션·뷰티",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759408",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T15:08:00.000Z"
-    },
-    {
-      "title": "쿠첸 브레인 풀스텐 듀얼프레셔 6인용 IH전기압력밥솥 CRH-TWS0610W",
-      "mall": "G마켓",
-      "price": null,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759407",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T13:45:32.000Z"
-    },
-    {
-      "title": "리본핏 덴마크 구강유산균 60정",
-      "mall": "G마켓",
-      "price": 12920,
-      "cat": "건강",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759406",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T13:41:17.000Z"
-    },
-    {
-      "title": "수비드 닭가슴살/스테이크 유통기한 임박",
-      "mall": "네이버",
-      "price": 590,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759405",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2026-12-28T13:30:14.000Z"
     },
     {
       "title": "[네이버 오뚜기 크러스트 피자 4종 고르곤졸라+시그니처 익스트림+페퍼로니 디럭스피자+미트콤보",
@@ -330,61 +385,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2026-12-26T22:09:36.000Z"
-    },
-    {
-      "title": "2026-12-27 네이버페이 36원 + 랜덤 포인트",
-      "mall": null,
-      "price": 36,
-      "cat": "쿠폰·상품권",
-      "link": "https://damoang.net/economy/84898",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-26T16:00:12.000Z"
-    },
-    {
-      "title": "iOS 일시무료 PhotoWoven",
-      "mall": null,
-      "price": null,
-      "cat": "기타",
-      "link": "https://damoang.net/economy/84892",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-26T08:03:39.000Z"
-    },
-    {
-      "title": "애플TV 영화 할인 목록 업데이트",
-      "mall": null,
-      "price": null,
-      "cat": "디지털·가전",
-      "link": "https://damoang.net/economy/84890",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-26T06:54:02.000Z"
-    },
-    {
-      "title": "DEATHLOOP 무료배포",
-      "mall": "에픽게임즈",
-      "price": null,
-      "cat": "기타",
-      "link": "https://damoang.net/economy/84872",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-25T23:41:27.000Z"
-    },
-    {
-      "title": "2026-12-26 네이버페이 42원 + 랜덤 포인트",
-      "mall": null,
-      "price": 42,
-      "cat": "쿠폰·상품권",
-      "link": "https://damoang.net/economy/84865",
-      "direct": false,
-      "source": "다모앙",
-      "sourceId": "damoang",
-      "date": "2026-12-25T15:31:28.000Z"
     }
   ]
 }
