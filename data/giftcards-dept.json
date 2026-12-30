@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:35:38+09:00",
+  "updatedAt": "2026-12-30T15:21:06+09:00",
   "note": "각 상품권 업체 공식 시세 페이지에서 직접 수집한 값입니다. 실제 거래 조건은 업체 사이트에서 확인하세요.",
   "shops": [
     {
@@ -199,8 +199,8 @@
       "label": "신세계 상품권 (50만원)",
       "face": 500000,
       "method": null,
-      "buy": 484250,
-      "buyRate": 3.15,
+      "buy": 484000,
+      "buyRate": 3.2,
       "sell": 485000,
       "sellRate": 3
     },
@@ -211,8 +211,8 @@
       "label": "신세계 상품권 (10만원)",
       "face": 100000,
       "method": null,
-      "buy": 96850,
-      "buyRate": 3.15,
+      "buy": 96800,
+      "buyRate": 3.2,
       "sell": 97000,
       "sellRate": 3
     },
@@ -223,8 +223,8 @@
       "label": "신세계 상품권 (5만원)",
       "face": 50000,
       "method": null,
-      "buy": 48425,
-      "buyRate": 3.15,
+      "buy": 48400,
+      "buyRate": 3.2,
       "sell": 48500,
       "sellRate": 3
     },
@@ -295,10 +295,10 @@
       "label": "롯데상품권",
       "face": 100000,
       "method": null,
-      "buy": 96500,
-      "buyRate": 3.5,
-      "sell": 96650,
-      "sellRate": 3.35
+      "buy": 96450,
+      "buyRate": 3.55,
+      "sell": 96550,
+      "sellRate": 3.45
     },
     {
       "shopId": "meee",
@@ -321,8 +321,8 @@
       "method": null,
       "buy": 96500,
       "buyRate": 3.5,
-      "sell": 96800,
-      "sellRate": 3.2
+      "sell": 96700,
+      "sellRate": 3.3
     },
     {
       "shopId": "meee",
@@ -369,8 +369,8 @@
       "method": null,
       "buy": 96500,
       "buyRate": 3.5,
-      "sell": 96700,
-      "sellRate": 3.3
+      "sell": 96650,
+      "sellRate": 3.35
     },
     {
       "shopId": "worldticket",
@@ -595,10 +595,10 @@
       "label": "현대 상품권 10만원 권",
       "face": 100000,
       "method": null,
-      "buy": 96600,
-      "buyRate": 3.4,
-      "sell": 96700,
-      "sellRate": 3.3
+      "buy": 96550,
+      "buyRate": 3.45,
+      "sell": 96600,
+      "sellRate": 3.4
     },
     {
       "shopId": "centralgift",
@@ -633,8 +633,8 @@
       "method": null,
       "buy": 96500,
       "buyRate": 3.5,
-      "sell": 96700,
-      "sellRate": 3.3
+      "sell": 96600,
+      "sellRate": 3.4
     },
     {
       "shopId": "giftdept",
@@ -643,8 +643,8 @@
       "label": "신세계 백화점(10만원권)",
       "face": 100000,
       "method": null,
-      "buy": 96900,
-      "buyRate": 3.1,
+      "buy": 96800,
+      "buyRate": 3.2,
       "sell": 97000,
       "sellRate": 3
     },
