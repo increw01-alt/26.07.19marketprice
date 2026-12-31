@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "provisional",
-  "updatedAt": "2026-10-27T06:49:11.451Z",
-  "latestMonth": "2026-09",
+  "updatedAt": "2026-12-31T08:34:22.590Z",
+  "latestMonth": "2026-11",
   "displayMonths": 24,
   "basis": {
     "domestic": "KAMA 국내 완성차 내수 출고량",
@@ -14,7 +14,7 @@
     {
       "name": "한국수입자동차협회(KAIDA) 시장점유율",
       "url": "https://www.kaida.co.kr/ko/statistics/kaidaShareList.do",
-      "checkedAt": "2026-12-30T08:37:31.377Z"
+      "checkedAt": "2026-12-31T08:34:22.590Z"
     },
     {
       "name": "한국교통안전공단 자동차종합정보 신규등록정보 서비스",
@@ -254,7 +254,21 @@
       "imported": 34904,
       "total": 123607,
       "importShare": 28.2
+    },
+    {
+      "month": "2026-10",
+      "domestic": 92527,
+      "imported": 31117,
+      "total": 123644,
+      "importShare": 25.2
+    },
+    {
+      "month": "2026-11",
+      "domestic": 99958,
+      "imported": 33025,
+      "total": 132983,
+      "importShare": 24.8
     }
   ],
-  "checkedAt": "2026-12-30T08:37:31.377Z"
+  "checkedAt": "2026-12-31T08:34:22.590Z"
 }
