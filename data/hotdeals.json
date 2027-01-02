@@ -1,93 +1,170 @@
 {
-  "updatedAt": "2027-01-02T07:45:23+09:00",
+  "updatedAt": "2027-01-02T12:29:26+09:00",
   "deals": [
     {
-      "title": "알뜰요금제 평생 11GB+일2GB+3Mbps+밀리의서재",
-      "mall": "비즈인",
-      "price": 19000,
+      "title": "이너홈 식품용 니트릴장갑 200매",
+      "mall": "네이버",
+      "price": 12900,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760081",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760112",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T16:51:38.000Z"
+      "date": "2027-01-02T03:19:31.000Z"
     },
     {
-      "title": "쏘굿 위트빅스 아몬드 우유 1L X 3,키링증정포함",
+      "title": "아산맑은쌀 삼광미 특등급 10kg (33,200원/무료) 삼카 30,880원",
       "mall": "G마켓",
-      "price": 9270,
-      "cat": "식품",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760079",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:57:44.000Z"
-    },
-    {
-      "title": "통화 350분, 데이터 15GB",
-      "mall": "아이즈모바일",
-      "price": 3300,
+      "price": 30880,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760078",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760111",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T15:54:48.000Z"
+      "date": "2027-01-02T03:15:06.000Z"
     },
     {
-      "title": "(네멤) 고등어밥상 핑크라벨 500g 12,900원, 오렌지라벨 13,630원 (다양/네멤무배)",
-      "mall": "네이버",
-      "price": 13630,
-      "cat": "식품",
-      "link": "https://naver.me/xWTc9XSh",
-      "direct": true,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:51:10.000Z"
-    },
-    {
-      "title": "상하목장 유기농 멸균 우유 125ml 48개",
+      "title": "콜게이트 캐비티 프로텍션 고불소치약 쿨민트 175G 6개",
       "mall": "롯데온",
-      "price": 32640,
+      "price": 21070,
+      "cat": "생활",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760110",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T03:07:49.000Z"
+    },
+    {
+      "title": "2026년산 수향미 10kg",
+      "mall": "옥션",
+      "price": 38600,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760109",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T03:04:20.000Z"
+    },
+    {
+      "title": "고기듬뿍 우거지 감자탕 5kg + 라면사리",
+      "mall": "옥션",
+      "price": 17600,
       "cat": "식품",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760076",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760108",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T15:36:04.000Z"
+      "date": "2027-01-02T03:01:09.000Z"
     },
     {
-      "title": "껍질째 먹는 꿀 세척사과 5kg",
-      "mall": "지마켓",
-      "price": 16290,
+      "title": "대천김 들기름 캔김 30g 5캔",
+      "mall": "롯데온",
+      "price": 15590,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760075",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760107",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T15:29:17.000Z"
+      "date": "2027-01-02T02:57:39.000Z"
     },
     {
-      "title": "비타도스 비타민C 1000mg 50정",
+      "title": "밀키스 제로 250ml 30캔",
+      "mall": "롯데온",
+      "price": 12920,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760106",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:50:18.000Z"
+    },
+    {
+      "title": "오리온 고래밥 초코송이 미쯔 초코칩 미니 32팩",
+      "mall": "롯데온",
+      "price": 14420,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760105",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:47:11.000Z"
+    },
+    {
+      "title": "예일키즈 27SS 립스탑 스트링 백팩",
       "mall": "네이버",
-      "price": 3460,
-      "cat": "건강",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760074",
+      "price": 52110,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760104",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T15:27:03.000Z"
+      "date": "2027-01-02T02:43:19.000Z"
     },
     {
-      "title": "훈제 점보 통닭다리 특대형 250g x 10팩",
-      "mall": "지마켓",
-      "price": 27450,
+      "title": "국내산 전라도 봄동 겉절이 2kg",
+      "mall": "G마켓",
+      "price": 11180,
       "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760073",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760103",
       "direct": false,
       "source": "뽐뿌",
       "sourceId": "ppomppu",
-      "date": "2027-01-01T15:26:59.000Z"
+      "date": "2027-01-02T02:42:59.000Z"
+    },
+    {
+      "title": "나이키 애슬레틱스 남성 프렌치 테리 쇼츠",
+      "mall": "롯데온",
+      "price": 21320,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760102",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:34:24.000Z"
+    },
+    {
+      "title": "제주 고당도 효돈감귤 (월첫특가) 로얄과 10kg",
+      "mall": "옥션",
+      "price": 13480,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760101",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:22:16.000Z"
+    },
+    {
+      "title": "아메리칸솔루션 그랜드마스터 카사벤토 6kg 2봉",
+      "mall": "자사몰",
+      "price": 29070,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760100",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:14:39.000Z"
+    },
+    {
+      "title": "칼집 통 갈매기살 500g+500g 총 1kg",
+      "mall": "네이버",
+      "price": 13900,
+      "cat": "기타",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760099",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:10:22.000Z"
+    },
+    {
+      "title": "국내산 냉장 한돈 갈비찜용 1kg+1kg",
+      "mall": "옥션",
+      "price": 21250,
+      "cat": "식품",
+      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760098",
+      "direct": false,
+      "source": "뽐뿌",
+      "sourceId": "ppomppu",
+      "date": "2027-01-02T02:08:15.000Z"
     },
     {
       "title": "2027-01-02 네이버페이 41원 + 랜덤 포인트",
@@ -99,83 +176,6 @@
       "source": "다모앙",
       "sourceId": "damoang",
       "date": "2027-01-01T15:18:30.000Z"
-    },
-    {
-      "title": "루테인 2.0 6개월분",
-      "mall": "옥션",
-      "price": 15310,
-      "cat": "건강",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760072",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:16:16.000Z"
-    },
-    {
-      "title": "햇 대봉감 10kg 31~40과",
-      "mall": "지마켓",
-      "price": 19540,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760071",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:13:40.000Z"
-    },
-    {
-      "title": "국내생산 프리미엄 리오셀 카본매트",
-      "mall": "오늘의집",
-      "price": 19900,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760070",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:06:56.000Z"
-    },
-    {
-      "title": "서귀포 농장직송 제주감귤 중대과 10kg",
-      "mall": "지마켓",
-      "price": null,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760069",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:06:45.000Z"
-    },
-    {
-      "title": "제주 콜라비 정품 로얄과 5kg",
-      "mall": "11번가",
-      "price": 8100,
-      "cat": "식품",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760068",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:05:44.000Z"
-    },
-    {
-      "title": "골든 맥주 효모 샴푸 1000ml 2개+200ml",
-      "mall": "지마켓",
-      "price": 17250,
-      "cat": "생활",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760067",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T15:02:45.000Z"
-    },
-    {
-      "title": "LED 차이슨 BLDC 13단계 온도조절 드라이기",
-      "mall": "옥션",
-      "price": 31700,
-      "cat": "기타",
-      "link": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760066",
-      "direct": false,
-      "source": "뽐뿌",
-      "sourceId": "ppomppu",
-      "date": "2027-01-01T14:55:08.000Z"
     },
     {
       "title": "도톰한 3겹 뽑아쓰는 키친타올 100매 4개+4개+1개 100%천연펄프",
